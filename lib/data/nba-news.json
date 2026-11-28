@@ -4,9 +4,420 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-11-27T19:45:27.773Z",
-  "count": 81,
+  "generatedAt": "2026-11-28T18:37:31.406Z",
+  "count": 101,
   "items": [
+    {
+      "id": "50619152",
+      "slug": "mike-brown-wants-more-consistency-on-offense-after-knicks-lose-close-one-50619152",
+      "title": "Mike Brown wants more consistency on offense after Knicks lose close one to Heat",
+      "summary": "Knicks coach Mike Brown knows his team has been \"playing with fire\" by falling behind early and coming back to win late, but after Friday's defeat to the Heat, he acknowledged that isn't sustainable and wants more consistency on offense.",
+      "published": "2026-11-28T18:00:22.000Z",
+      "updated": "2026-11-28T18:00:22.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1128/r1752349_600x400_3-2.jpg",
+        "alt": "Mike Brown  [600x400]",
+        "credit": "Pamela Smith/Getty Images"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50619298",
+      "slug": "source-sixers-joel-embiid-lebron-james-jaylen-brown-all-out-against-rock-50619298",
+      "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+      "summary": "The Sixers will be significantly short-handed against the Rockets with Joel Embiid, LeBron James and Jaylen Brown all out, a source told ESPN.",
+      "published": "2026-11-28T16:42:33.000Z",
+      "updated": "2026-11-28T16:42:33.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1018/r1732542_600x400_3-2.jpg",
+        "alt": "LeBron James #23 of the Philadelphia 76ers points as Joel Embiid #21 looks on against the Boston Celtics in the first quarter during the preseason game at Xfinity Mobile Arena on October 16, 2026 in Philadelphia, Pennsylvania.",
+        "credit": "Mitchell Leff/Getty Images"
+      },
+      "teams": [
+        "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50619012",
+      "slug": "lebron-stays-in-groove-scores-21-as-76ers-cruise-into-nba-cup-knockout-r-50619012",
+      "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
+      "summary": "LeBron James scored 21 points for his fifth straight 20-point game and led the Sixers to a 111-87 NBA Cup win over the Pacers on Friday night.",
+      "published": "2026-11-28T16:11:00.000Z",
+      "updated": "2026-11-28T16:11:00.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1128/r1752346_600x400_3-2.jpg",
+        "alt": "LeBron James [600x400]",
+        "credit": "Trevor Ruszkowski-Imagn Images"
+      },
+      "teams": [
+        "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50619658",
+      "slug": "lakers-luka-doncic-has-altercation-with-fan-after-nba-cup-loss-to-spurs-50619658",
+      "title": "Lakers' Luka Doncic has altercation with fan after NBA Cup loss to Spurs",
+      "summary": "Lakers star Luka Doncic was shoved by a fan following Friday's loss to the Spurs in a brief altercation that he chalked up as a postgame ritual gone awry.",
+      "published": "2026-11-28T14:19:27.000Z",
+      "updated": "2026-11-28T14:19:27.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
+      "author": "Michael C. Wright",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1128/r1752354_600x400_3-2.jpg",
+        "alt": "Luka Doncic [600x400]",
+        "credit": "AP Photo/Darren Abate"
+      },
+      "teams": [
+        "Los Angeles Lakers",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50619806",
+      "slug": "wemby-tops-luka-in-mvp-duel-spurs-teach-lakers-valuable-playoff-lesson-50619806",
+      "title": "Wemby tops Luka in MVP duel, Spurs teach Lakers valuable playoff lesson",
+      "summary": "Victor Wembanyama's Spurs got the better of Luka Doncic's Lakers in an NBA Cup game with playoff-like intensity on Friday night.",
+      "published": "2026-11-28T14:15:02.000Z",
+      "updated": "2026-11-28T14:15:02.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+      "author": "Ben Golliver",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1128/r1752362_608x342_16-9.jpg",
+        "alt": "Victor Wembanyama of the San Antonio Spurs and Luka Doncic of the Los Angeles Lakers look on during the game between the Lakers and the Spurs during the Emirates NBA Cup on Nov. 27, 2026, at the Frost Bank Center in San Antonio, Texas.",
+        "credit": "Photos by Michael Gonzales/NBAE via Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs",
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50616740",
+      "slug": "warriors-rule-steph-curry-out-for-next-3-games-with-oblique-injury-50616740",
+      "title": "Warriors rule Steph Curry out for next 3 games with oblique injury",
+      "summary": "Golden State ruled Steph Curry out for the next three games, extending his absence for a torn oblique suffered earlier this month, saying he is making progress.",
+      "published": "2026-11-28T12:49:10.000Z",
+      "updated": "2026-11-28T12:49:10.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
+      "author": "Anthony Slater",
+      "image": null,
+      "teams": [
+        "Golden State Warriors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "49577473",
+      "slug": "2026-nba-cup-schedule-scores-quarterfinal-matchups-and-updates-49577473",
+      "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "published": "2026-11-28T11:23:11.000Z",
+      "updated": "2026-11-28T11:23:11.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1128/r1752340_1296x729_16-9.jpg",
+        "alt": "Victor Wembanyama",
+        "credit": "Michael Gonzales/NBAE via Getty Images"
+      },
+      "teams": [
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Dallas Mavericks",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Philadelphia 76ers",
+        "Portland Trail Blazers",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50619134",
+      "slug": "spurs-ride-second-half-surge-to-earn-spot-in-nba-cup-knockout-round-with-50619134",
+      "title": "Spurs ride second-half surge to earn spot in NBA Cup knockout round with 99-96 victory over Lakers",
+      "summary": "Stephon Castle had 26 points, Victor Wembanyama had 25 points and 16 rebounds, and the San Antonio Spurs surged in the second half for a 99-96 win over the Los Angeles Lakers on Friday night to advance to the NBA Cup knockout round.",
+      "published": "2026-11-28T05:34:32.000Z",
+      "updated": "2026-11-28T05:34:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909333",
+      "author": null,
+      "image": null,
+      "teams": [
+        "San Antonio Spurs",
+        "Los Angeles Lakers"
+      ],
+      "matchup": "Los Angeles Lakers @ San Antonio Spurs"
+    },
+    {
+      "id": "50617858",
+      "slug": "isaiah-joe-scores-22-points-pistons-reserves-power-nba-cup-win-over-buck-50617858",
+      "title": "Isaiah Joe scores 22 points, Pistons' reserves power NBA Cup win over Bucks",
+      "summary": "Isaiah Joe scored 22 points to help the Detroit Pistons overcome a slow start and beat the Milwaukee Bucks 113-98 in an NBA Cup game Friday night.",
+      "published": "2026-11-28T05:28:32.000Z",
+      "updated": "2026-11-28T05:28:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909327",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Detroit Pistons",
+        "Milwaukee Bucks"
+      ],
+      "matchup": "Milwaukee Bucks @ Detroit Pistons"
+    },
+    {
+      "id": "50619010",
+      "slug": "trail-blazers-beat-the-warriors-116-94-to-advance-to-the-nba-cup-quarter-50619010",
+      "title": "Trail Blazers beat the Warriors 116-94 to advance to the NBA Cup quarterfinals",
+      "summary": "Deni Avdija had 26 points and eight rebounds, Toumani Camara added 20 points and eight rebounds and the Portland Trail Blazers beat the Golden State Warriors 116-94 on Friday night to advance to the NBA Cup quarterfinals.",
+      "published": "2026-11-28T05:27:32.000Z",
+      "updated": "2026-11-28T05:27:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909336",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Portland Trail Blazers",
+        "Golden State Warriors"
+      ],
+      "matchup": "Golden State Warriors @ Portland Trail Blazers"
+    },
+    {
+      "id": "50618897",
+      "slug": "jamal-murray-scores-36-to-lead-nuggets-past-jazz-120-107-50618897",
+      "title": "Jamal Murray scores 36 to lead Nuggets past Jazz 120-107",
+      "summary": "Jamal Murray scored 36 points to rally the Denver Nuggets to a 120-107 victory over the Utah Jazz in NBA Cup group play on Friday night.",
+      "published": "2026-11-28T05:05:32.000Z",
+      "updated": "2026-11-28T05:05:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909334",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Utah Jazz",
+        "Denver Nuggets"
+      ],
+      "matchup": "Denver Nuggets @ Utah Jazz"
+    },
+    {
+      "id": "50618892",
+      "slug": "pelicans-beat-clippers-105-104-in-nba-cup-group-finale-50618892",
+      "title": "Pelicans beat Clippers 105-104 in NBA Cup group finale",
+      "summary": "Zion Williamson and Trey Murphy III each scored 25 points and the New Orleans Pelicans beat the Los Angeles Clippers 105-104 on Friday night in their NBA Cup group finale.",
+      "published": "2026-11-28T05:04:33.000Z",
+      "updated": "2026-11-28T05:04:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909335",
+      "author": null,
+      "image": null,
+      "teams": [
+        "LA Clippers",
+        "New Orleans Pelicans"
+      ],
+      "matchup": "New Orleans Pelicans @ LA Clippers"
+    },
+    {
+      "id": "50618738",
+      "slug": "cooper-flagg-leads-mavericks-rally-to-beat-suns-finish-4-0-in-nba-cup-gr-50618738",
+      "title": "Cooper Flagg leads Mavericks' rally to beat Suns, finish 4-0 in NBA Cup group play",
+      "summary": "Cooper Flagg scored 34 points and led a late Dallas charge in a 113-109 victory over the Phoenix Suns that left the Mavericks perfect in NBA Cup group play.",
+      "published": "2026-11-28T04:45:32.000Z",
+      "updated": "2026-11-28T04:45:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909332",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Phoenix Suns",
+        "Dallas Mavericks"
+      ],
+      "matchup": "Dallas Mavericks @ Phoenix Suns"
+    },
+    {
+      "id": "50618545",
+      "slug": "grizzlies-top-timberwolves-114-109-to-win-nba-cup-west-group-b-50618545",
+      "title": "Grizzlies top Timberwolves 114-109 to win NBA Cup West Group B",
+      "summary": "Cedric Coward scored 22 points, Javon Small tied a season high with 19 points off the bench, and the Memphis Grizzlies won the NBA Cup West Group B on Friday with a 114-109 win over the Minnesota Timberwolves.",
+      "published": "2026-11-28T04:16:33.000Z",
+      "updated": "2026-11-28T04:16:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909331",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Minnesota Timberwolves",
+        "Memphis Grizzlies"
+      ],
+      "matchup": "Memphis Grizzlies @ Minnesota Timberwolves"
+    },
+    {
+      "id": "50618267",
+      "slug": "johnson-helps-hawks-close-out-nba-cup-group-stage-with-87-86-win-over-ce-50618267",
+      "title": "Johnson helps Hawks close out NBA Cup group stage with 87-86 win over Celtics",
+      "summary": "Jalen Johnson had 24 points, Nickeil Alexander-Walker scored Atlanta’s final four points as part of a 20-point night and the Hawks beat the Boston Celtics 87-86 on Friday in the final NBA Cup group-stage game for both teams.",
+      "published": "2026-11-28T03:45:33.000Z",
+      "updated": "2026-11-28T03:45:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909330",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Boston Celtics",
+        "Atlanta Hawks"
+      ],
+      "matchup": "Atlanta Hawks @ Boston Celtics"
+    },
+    {
+      "id": "50617667",
+      "slug": "antetokounmpo-has-22-points-and-23-rebounds-as-the-heat-stop-the-knicks-50617667",
+      "title": "Antetokounmpo has 22 points and 23 rebounds as the Heat stop the Knicks' 6-game winning streak",
+      "summary": "Giannis Antetokounmpo had 22 points and a career-high 23 rebounds, Bam Adebayo scored 25 points and the Miami Heat ended the New York Knicks' six-game winning streak and NBA Cup title reign with a 108-105 victory Friday night.",
+      "published": "2026-11-28T03:37:32.000Z",
+      "updated": "2026-11-28T03:37:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909326",
+      "author": null,
+      "image": null,
+      "teams": [
+        "New York Knicks",
+        "Miami Heat"
+      ],
+      "matchup": "Miami Heat @ New York Knicks"
+    },
+    {
+      "id": "50618105",
+      "slug": "lebron-james-and-76ers-breeze-past-pacers-111-87-advance-to-nba-cup-knoc-50618105",
+      "title": "LeBron James and 76ers breeze past Pacers 111-87, advance to NBA Cup knockout round",
+      "summary": "LeBron James had 21 points, seven rebounds and six assists, and the Philadelphia 76ers breezed past the Indiana Pacers 111-87 on Friday night to win East Group B and advance to the knockout round of the",
+      "published": "2026-11-28T03:36:44.000Z",
+      "updated": "2026-11-28T03:36:44.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909328",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Indiana Pacers",
+        "Philadelphia 76ers"
+      ],
+      "matchup": "Philadelphia 76ers @ Indiana Pacers"
+    },
+    {
+      "id": "50618098",
+      "slug": "raptors-beat-nets-in-final-nba-cup-group-stage-game-for-both-teams-50618098",
+      "title": "Raptors beat Nets in final NBA Cup group-stage game for both teams",
+      "summary": "Scottie Barnes scored 34 points and the Toronto Raptors beat the Brooklyn Nets 124-100 on Friday night in the final NBA Cup group-stage game for both teams.",
+      "published": "2026-11-28T03:30:52.000Z",
+      "updated": "2026-11-28T03:30:52.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909329",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Toronto Raptors",
+        "Brooklyn Nets"
+      ],
+      "matchup": "Brooklyn Nets @ Toronto Raptors"
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+      "published": "2026-11-28T00:49:19.000Z",
+      "updated": "2026-11-28T00:49:19.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1112/r1744663_1296x729_16-9.jpg",
+        "alt": "Golden State Warriors guard Stephen Curry (30) holds his side while dribbling the ball as Houston Rockets guard Fred Vanvleet (5) defends photodesk [1296x729]",
+        "credit": "Troy Taormina/Imagn Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50616033",
+      "slug": "mri-on-76ers-star-jaylen-browns-left-hamstring-showed-no-new-injury-50616033",
+      "title": "MRI on 76ers star Jaylen Brown's left hamstring showed no new injury",
+      "summary": "An MRI on Philadelphia 76ers forward Jaylen Brown's left hamstring revealed no aggravation or new injury, the Sixers announced Friday.",
+      "published": "2026-11-28T00:31:40.000Z",
+      "updated": "2026-11-28T00:31:40.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1126/r1751408_600x400_3-2.jpg",
+        "alt": "261125 Jaylen Brown [600x400]",
+        "credit": "Mitchell Leff/Getty Images"
+      },
+      "teams": [
+        "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50615568",
+      "slug": "wizards-rookie-felix-okpara-punches-rob-dillingham-in-g-league-tilt-50615568",
+      "title": "Wizards rookie Felix Okpara punches Rob Dillingham in G League tilt",
+      "summary": "Wizards two-way forward Felix Okpara threw a punch at Westchester Knicks guard Rob Dillingham, sparking a brief fight during a G League game Friday night.",
+      "published": "2026-11-28T00:05:39.000Z",
+      "updated": "2026-11-28T00:05:39.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50615568/wizards-rookie-okpara-punches-dillingham-g-league-tilt",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1127/r1752248_600x400_3-2.jpg",
+        "alt": "Rob Dillingham [600x400]",
+        "credit": "Photo by Julia Bellini/NBAE via Getty Images"
+      },
+      "teams": [
+        "Washington Wizards",
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50613364",
+      "slug": "lakers-austin-reaves-available-vs-spurs-after-missing-5-games-with-heel-50613364",
+      "title": "Lakers' Austin Reaves available vs. Spurs after missing 5 games with heel bruise",
+      "summary": "Lakers guard Austin Reaves is available to play in Friday night's NBA Cup matchup against the Spurs after missing the past five games with a heel bruise.",
+      "published": "2026-11-27T20:25:53.000Z",
+      "updated": "2026-11-27T20:25:53.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50613364/lakers-reaves-available-missing-5-games-heel-bruise",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1111/r1744439_600x400_3-2.jpg",
+        "alt": "McMenamin AR lede [600x400]",
+        "credit": "Gregory Shamus/Getty Images)"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
     {
       "id": "50613102",
       "slug": "timberwolves-downgrade-star-lamelo-ball-to-out-with-ankle-sprain-50613102",
@@ -44,55 +455,6 @@
       },
       "teams": [
         "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "49577473",
-      "slug": "2026-nba-cup-schedule-scores-group-standings-and-updates-49577473",
-      "title": "2026 NBA Cup: Schedule, scores group standings and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including the recent wins by the Celtics and Mavericks.",
-      "published": "2026-11-27T14:31:38.000Z",
-      "updated": "2026-11-27T14:31:38.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751533_608x342_16-9.jpg",
-        "alt": "BLAZERS-SPURS\n [608x342]",
-        "credit": "Photo by Cameron Browne/NBAE via Getty Images"
-      },
-      "teams": [
-        "Atlanta Hawks",
-        "Boston Celtics",
-        "Brooklyn Nets",
-        "Charlotte Hornets",
-        "Chicago Bulls",
-        "Cleveland Cavaliers",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "Detroit Pistons",
-        "Golden State Warriors",
-        "Houston Rockets",
-        "Indiana Pacers",
-        "LA Clippers",
-        "Los Angeles Lakers",
-        "Memphis Grizzlies",
-        "Miami Heat",
-        "Milwaukee Bucks",
-        "Minnesota Timberwolves",
-        "New Orleans Pelicans",
-        "New York Knicks",
-        "Oklahoma City Thunder",
-        "Orlando Magic",
-        "Philadelphia 76ers",
-        "Phoenix Suns",
-        "Portland Trail Blazers",
-        "Sacramento Kings",
-        "San Antonio Spurs",
-        "Toronto Raptors",
-        "Utah Jazz",
-        "Washington Wizards"
       ],
       "matchup": null
     },
@@ -494,24 +856,6 @@
         "Sacramento Kings",
         "Utah Jazz"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
-      "published": "2026-11-25T14:54:15.000Z",
-      "updated": "2026-11-25T14:54:15.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1124/r1750646_608x342_16-9.jpg",
-        "alt": "Nikola Topic of the Oklahoma City Thunder grabs a rebound from Brook Lopez of the LA Clippers with Isaiah Hartenstein during the first half at Intuit Dome on Nov. 13, 2026, in Inglewood, California.",
-        "credit": "Photo by Harry How/Getty Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
