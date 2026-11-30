@@ -37,7 +37,7 @@ export default function ToolShell({ title, description, icon, slug, children, st
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
-          { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/#tools` },
+          { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/tools` },
           { "@type": "ListItem", position: 3, name: title, item: `${SITE_URL}/${slug}` },
         ],
       },
@@ -61,7 +61,7 @@ export default function ToolShell({ title, description, icon, slug, children, st
       <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-1.5 text-xs text-gray-500">
         <Link href="/" className="hover:text-court">Home</Link>
         <span aria-hidden>/</span>
-        <Link href="/#tools" className="hover:text-court">Tools</Link>
+        <Link href="/tools" className="hover:text-court">Tools</Link>
         <span aria-hidden>/</span>
         <span className="text-gray-700">{title}</span>
       </nav>

@@ -15,6 +15,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: path === "" ? 1 : 0.5,
   }));
+  const toolsIndex = {
+    url: `${SITE_URL}/tools`,
+    lastModified: now,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  };
   const tools = TOOLS.map((tool) => ({
     url: `${SITE_URL}/${tool.slug}`,
     lastModified: now,
@@ -87,6 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     teamsIndex,
     playersIndex,
     guidesIndex,
+    toolsIndex,
     ...tools,
     ...guidePages,
     ...teamPages,

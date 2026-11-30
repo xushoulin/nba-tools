@@ -1,5 +1,13 @@
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/tools";
+import { DATA_META } from "@/lib/salary-data";
+
+const dataReviewDate = new Date(`${DATA_META.retrieved}T00:00:00Z`).toLocaleDateString("en-US", {
+  timeZone: "UTC",
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+});
 
 export default function SiteFooter() {
   return (
@@ -20,7 +28,9 @@ export default function SiteFooter() {
               <h3 className="mb-3 font-semibold text-gray-900">Site</h3>
               <div className="flex flex-col gap-2 text-gray-500">
                 <Link href="/" className="hover:text-court">Home</Link>
+                <Link href="/tools" className="hover:text-court">All free tools</Link>
                 <Link href="/news" className="hover:text-court">NBA news</Link>
+                <Link href="/feed.xml" className="hover:text-court">News RSS feed</Link>
                 <Link href="/teams" className="hover:text-court">All 30 teams</Link>
                 <Link href="/players" className="hover:text-court">All player profiles</Link>
                 <Link href="/team-salary-trade-simulator" className="hover:text-court">Trade simulator</Link>
@@ -47,7 +57,7 @@ export default function SiteFooter() {
           <a href="https://github.com/xushoulin" target="_blank" rel="noopener noreferrer" className="hover:text-court">
             xushoulin
           </a>{" "}
-          · last data review November 26, 2026 · © {new Date().getFullYear()} {SITE_NAME}. Not affiliated with the NBA.
+          · last salary data review {dataReviewDate} · © {new Date().getFullYear()} {SITE_NAME}. Not affiliated with the NBA.
           All trademarks belong to their respective owners.
         </p>
       </div>

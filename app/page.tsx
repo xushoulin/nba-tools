@@ -222,10 +222,10 @@ export default function Home() {
             the NBA&apos;s July 2026 release.
           </p>
           <a
-            href="#tools"
+            href="/tools"
             className="mt-8 inline-block rounded-xl bg-court px-7 py-3 font-bold text-white shadow-lg shadow-orange-200 transition hover:bg-orange-600"
           >
-            Explore all tools ↓
+            Explore all tools →
           </a>
           <ul className="mx-auto mt-10 grid max-w-4xl gap-3 text-left text-sm sm:grid-cols-2 lg:grid-cols-4">
             {[
