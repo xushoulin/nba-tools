@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import PlayerAvatar from "@/components/teams/PlayerAvatar";
 import TeamLogo from "@/components/teams/TeamLogo";
 import PlayerFormSection from "@/components/players/PlayerFormSection";
+import SeasonTrendChart from "@/components/players/SeasonTrendChart";
 import {
   INITIAL_TEAMS,
   LEAGUE,
@@ -381,6 +382,8 @@ export default async function PlayerPage({ params }: Params) {
             Regular-season averages, one row per team-season. {p.seasons.length} seasons logged.
           </p>
         </div>
+
+        <SeasonTrendChart seasons={p.seasons} playerName={p.name} />
 
         <div className="card overflow-hidden">
           <div className="overflow-x-auto">
