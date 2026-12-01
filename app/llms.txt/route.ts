@@ -42,6 +42,7 @@ ${GUIDES.map((g) => `- ${g.title}: ${SITE_URL}/guides/${g.slug}`).join("\n")}
 - All free tools: ${SITE_URL}/tools
 - All guides: ${SITE_URL}/guides
 - NBA news (by date, each story credited to ESPN): ${SITE_URL}/news
+- NBA schedule (one dated page per game day): ${SITE_URL}/schedule
 - NBA news RSS feed: ${SITE_URL}/feed.xml
 - NBA news archive: ${SITE_URL}/news/archive
 - Salary cap calculator: ${SITE_URL}/salary-cap-calculator

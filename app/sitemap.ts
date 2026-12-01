@@ -6,6 +6,7 @@ import { INITIAL_TEAMS } from "@/lib/salary-data";
 import { allPlayerSlugs } from "@/lib/player-profiles";
 import { GUIDES, GUIDES_UPDATED } from "@/lib/guides";
 import { NEWS_GENERATED_AT, NEWS_ITEMS } from "@/lib/news";
+import { SCHEDULE_DAYS, SCHEDULE_GENERATED_AT } from "@/lib/schedule";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -65,6 +66,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const scheduleBuilt = new Date(SCHEDULE_GENERATED_AT);
+  const scheduleIndex = {
+    url: `${SITE_URL}/schedule`,
+    lastModified: scheduleBuilt,
+    changeFrequency: "daily" as const,
+    priority: 0.8,
+  };
+  const schedulePages = SCHEDULE_DAYS.filter((day) => day.games.length > 0).map((day) => ({
+    url: `${SITE_URL}/schedule/${day.key}`,
+    lastModified: scheduleBuilt,
+    changeFrequency: "daily" as const,
+    priority: 0.5,
+  }));
+
   // News changes on every build, so the index says so rather than pretending to
   // a fixed schedule. Article lastModified is the story's own timestamp.
   const newsBuilt = new Date(NEWS_GENERATED_AT);
@@ -90,6 +105,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages,
     newsIndex,
+    scheduleIndex,
     teamsIndex,
     playersIndex,
     guidesIndex,
@@ -99,5 +115,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...teamPages,
     ...playerPages,
     ...newsPages,
+    ...schedulePages,
   ];
 }

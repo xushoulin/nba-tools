@@ -4,12 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3000",
-    "prebuild": "node scripts/gen-ads.mjs && node scripts/news/build-news.mjs",
+    "prebuild": "node scripts/gen-ads.mjs && node scripts/news/build-news.mjs && node scripts/schedule/build-schedule.mjs",
     "build": "next build",
     "preview": "node scripts/preview.mjs",
     "start": "node scripts/preview.mjs",
     "lint": "next lint",
-    "news": "node scripts/news/build-news.mjs"
+    "news": "node scripts/news/build-news.mjs",
+    "schedule": "node scripts/schedule/build-schedule.mjs"
   },
   "dependencies": {
     "next": "^15.1.0",

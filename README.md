@@ -14,7 +14,8 @@ A collection of free, browser-based basketball tools for fans and fantasy manage
 - NBA Playoff Bracket Simulator
 - NBA Player Comparison Tool
 
-Routes added for discovery: `/tools` (all tools in one index) and `/feed.xml` (NBA news RSS).
+Routes added for discovery: `/tools` (all tools in one index), `/feed.xml` (NBA news RSS)
+and `/schedule` (one crawlable page per NBA game day).
 
 ## Team & player pages
 

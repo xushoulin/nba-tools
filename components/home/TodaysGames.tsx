@@ -265,14 +265,19 @@ export default function TodaysGames() {
               browser; using ESPN&apos;s public feed, the board stays current without a page reload.
             </p>
           </div>
-          <button
-            type="button"
-            onClick={onRefresh}
-            disabled={refreshing || phase === "loading"}
-            className="btn-ghost disabled:cursor-not-allowed disabled:opacity-50"
-          >
-            {refreshing ? "Updating…" : "Refresh scores"}
-          </button>
+          <div className="flex flex-wrap items-center gap-4">
+            <button
+              type="button"
+              onClick={onRefresh}
+              disabled={refreshing || phase === "loading"}
+              className="btn-ghost disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              {refreshing ? "Updating…" : "Refresh scores"}
+            </button>
+            <Link href="/schedule" className="text-sm font-semibold text-court hover:underline">
+              Full schedule →
+            </Link>
+          </div>
         </div>
 
         {phase === "loading" && (

@@ -31,6 +31,7 @@ export default function SiteFooter() {
                 <Link href="/tools" className="hover:text-court">All free tools</Link>
                 <Link href="/news" className="hover:text-court">NBA news</Link>
                 <Link href="/feed.xml" className="hover:text-court">News RSS feed</Link>
+                <Link href="/schedule" className="hover:text-court">NBA schedule</Link>
                 <Link href="/teams" className="hover:text-court">All 30 teams</Link>
                 <Link href="/players" className="hover:text-court">All player profiles</Link>
                 <Link href="/team-salary-trade-simulator" className="hover:text-court">Trade simulator</Link>

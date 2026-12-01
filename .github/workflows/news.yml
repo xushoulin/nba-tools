@@ -1,8 +1,8 @@
-name: Refresh NBA news
+name: Refresh NBA snapshots
 
-# The site is a static export, so the news desk is only as fresh as the last
-# build. This rebuilds the snapshot once a day and commits it, which is what
-# asks Vercel to redeploy.
+# The site is a static export, so its news and schedule pages are only as fresh
+# as the last build. This rebuilds both snapshots once a day and commits them,
+# which is what asks Vercel to redeploy.
 #
 # 11:00 UTC is 06:00/07:00 in the US depending on daylight saving: late enough
 # that every game from the previous night has a recap and an AP story up, early
@@ -29,21 +29,24 @@ jobs:
         with:
           node-version: 22
 
-      # The script has no dependencies and exits 0 when ESPN is unreachable, so
-      # a bad morning leaves the previous snapshot in place instead of failing
-      # the run or deploying an empty page.
+      # Both scripts have no dependencies and exit 0 when ESPN is unreachable, so
+      # a bad morning leaves the previous snapshots in place instead of failing
+      # the run or deploying empty pages.
       - name: Rebuild the news snapshot
         run: node scripts/news/build-news.mjs
 
-      - name: Commit if the snapshot moved
+      - name: Rebuild the schedule snapshot
+        run: node scripts/schedule/build-schedule.mjs
+
+      - name: Commit if a snapshot moved
         run: |
-          if git diff --quiet -- lib/data/nba-news.json; then
-            echo "No new stories since the last run."
+          if git diff --quiet -- lib/data/nba-news.json lib/data/nba-schedule.json; then
+            echo "No new stories or schedule changes since the last run."
             exit 0
           fi
           count=$(node -e "process.stdout.write(String(require('./lib/data/nba-news.json').count))")
           git config user.name "nba-tools bot"
           git config user.email "bot@users.noreply.github.com"
-          git add lib/data/nba-news.json
-          git commit -m "Refresh the NBA news snapshot (${count} stories)"
+          git add lib/data/nba-news.json lib/data/nba-schedule.json
+          git commit -m "Refresh the NBA snapshots (${count} stories)"
           git push
