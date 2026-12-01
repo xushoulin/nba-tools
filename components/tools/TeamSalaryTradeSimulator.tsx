@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { INITIAL_TEAMS, type Team } from "@/lib/salary-data";
 import SalaryBoard from "@/components/salary/SalaryBoard";
@@ -9,6 +9,30 @@ import TradeSimulator from "@/components/salary/TradeSimulator";
 export default function TeamSalaryTradeSimulator() {
   const [teams, setTeams] = useState<Team[]>(INITIAL_TEAMS);
   const [tab, setTab] = useState<"board" | "trade">("board");
+  const [initialTrade, setInitialTrade] = useState<{
+    teamAId: string;
+    teamBId: string;
+    outA: string[];
+    outB: string[];
+  } | null>(null);
+
+  // A proposal links here with ?a=...&b=...&outA=...&outB=..., so a reviewer
+  // lands on the simulator tab with both sides already selected. Window access
+  // stays in an effect so the static export still prerenders cleanly.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const a = params.get("a");
+    const b = params.get("b");
+    if (!a || !b || a === b) return;
+    if (!INITIAL_TEAMS.some((t) => t.id === a) || !INITIAL_TEAMS.some((t) => t.id === b)) return;
+    setInitialTrade({
+      teamAId: a,
+      teamBId: b,
+      outA: (params.get("outA") || "").split(",").filter(Boolean),
+      outB: (params.get("outB") || "").split(",").filter(Boolean),
+    });
+    setTab("trade");
+  }, []);
 
   function updatePlayer(teamId: string, playerId: string, field: "salary" | "years", value: number) {
     setTeams((prev) => prev.map((t) =>
@@ -49,7 +73,11 @@ export default function TeamSalaryTradeSimulator() {
       {tab === "board" ? (
         <SalaryBoard teams={teams} onUpdatePlayer={updatePlayer} onResetData={() => setTeams(INITIAL_TEAMS)} />
       ) : (
-        <TradeSimulator teams={teams} />
+        <TradeSimulator
+          key={initialTrade ? `${initialTrade.teamAId}-${initialTrade.teamBId}-${initialTrade.outA.join("-")}-${initialTrade.outB.join("-")}` : "empty"}
+          teams={teams}
+          initial={initialTrade ?? undefined}
+        />
       )}
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-orange-100 bg-orange-50 px-4 py-3 text-sm">

@@ -12,7 +12,7 @@ export const guide: Guide = {
   published: "2026-11-23",
   updated: "2026-11-23",
   readingMinutes: 9,
-  tools: ["team-salary-trade-simulator", "salary-cap-calculator", "luxury-tax-calculator"],
+  tools: ["team-salary-trade-simulator", "trade-proposal-generator", "salary-cap-calculator", "luxury-tax-calculator"],
   takeaways: [
     "For 2026-27 the four lines are: salary cap $164.961M, luxury tax $200.428M, first apron $209.015M, second apron $221.686M.",
     "Above the first apron a team can only take back 100% of the salary it sends out in a trade — the usual 125% plus $100,000 cushion is gone.",

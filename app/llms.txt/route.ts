@@ -48,6 +48,7 @@ ${GUIDES.map((g) => `- ${g.title}: ${SITE_URL}/guides/${g.slug}`).join("\n")}
 - Salary cap calculator: ${SITE_URL}/salary-cap-calculator
 - Luxury tax calculator: ${SITE_URL}/luxury-tax-calculator
 - Salary & trade simulator: ${SITE_URL}/team-salary-trade-simulator
+- Trade proposal generator: ${SITE_URL}/trade-proposal-generator
 - Player honours comparison: ${SITE_URL}/honours-comparison
 - Team index: ${SITE_URL}/teams
 - All player profiles: ${SITE_URL}/players

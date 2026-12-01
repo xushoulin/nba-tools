@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "Is NBA Tools free to use?",
-    a: "NBA Tools is a free set of 10 calculators and simulators, with no paywall, trial, credit card or account. Every calculation runs locally in your browser, so your inputs are never stored on a server. The site is supported by advertising and is an independent fan project, not an official NBA product.",
+    a: `NBA Tools is a free set of ${TOOLS.length} calculators, simulators and generators, with no paywall, trial, credit card or account. Every calculation runs locally in your browser, so your inputs are never stored on a server. The site is supported by advertising and is an independent fan project, not an official NBA product.`,
   },
   {
     q: "Do I need to sign up or share any personal data?",
-    a: "No. NBA Tools requires no account and stores 0 calculation inputs across 10 tools and 30 team pages. First, open any tool and enter your numbers; then read the result on the same page; the math happens in your browser. The only data collected is anonymous aggregate traffic used to keep the site online. For example, a trade simulator never sends your roster to us.",
+    a: `No. NBA Tools requires no account and stores 0 calculation inputs across ${TOOLS.length} tools and 30 team pages. First, open any tool and enter your numbers; then read the result on the same page; the math happens in your browser. The only data collected is anonymous aggregate traffic used to keep the site online. For example, a trade simulator never sends your roster to us.`,
   },
   {
     q: "Where does the salary and cap data come from?",
@@ -418,7 +418,7 @@ export default function Home() {
       <section id="why" className="mx-auto max-w-6xl px-4 py-14">
         <h2 className="text-2xl font-bold text-ink">Why use NBA Tools instead of a spreadsheet?</h2>
         <p className="mt-2 max-w-3xl text-gray-600">
-          NBA Tools is a browser-based alternative to a hand-built spreadsheet: 10 calculators, 30 team
+          NBA Tools is a browser-based alternative to a hand-built spreadsheet: {TOOLS.length} calculators, 30 team
           payrolls and {PLAYER_COUNT} player pages that recalculate without a download. First, pick a tool and
           enter real {LEAGUE.season} numbers; then change a contract or trade and read the result instantly. We
           tested every calculator in the browser and publish the data sources next to the numbers. There is no

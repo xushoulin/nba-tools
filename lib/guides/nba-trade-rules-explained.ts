@@ -12,7 +12,7 @@ export const guide: Guide = {
   published: "2026-11-23",
   updated: "2026-11-23",
   readingMinutes: 9,
-  tools: ["team-salary-trade-simulator", "salary-cap-calculator", "luxury-tax-calculator"],
+  tools: ["team-salary-trade-simulator", "trade-proposal-generator", "salary-cap-calculator", "luxury-tax-calculator"],
   takeaways: [
     "Below the first apron a team may take back up to 125% of outgoing salary plus $100,000. At or above the first apron it may take back 100% at most.",
     "Teams above the second apron cannot aggregate two salaries to match one, cannot send cash, and have a future first-round pick frozen.",

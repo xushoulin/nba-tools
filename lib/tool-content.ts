@@ -113,6 +113,20 @@ export const TOOL_CONTENT: Record<string, { steps: Step[]; faqs: Faq[] }> = {
       { q: "Does it account for minutes?", a: "You can compare raw per-game numbers or enter per-36 figures yourself for a minutes-adjusted comparison." },
     ],
   },
+  "trade-proposal-generator": {
+    steps: [
+      { title: "Pick your team and goal", body: "Choose one of 30 teams, then tell the generator whether you want a balanced deal, payroll relief or the biggest name coming back." },
+      { title: "Review the proposals", body: "Each card shows the players going out and coming back, the salary totals, and what happens to both teams' payrolls." },
+      { title: "Verify before you post it", body: "Open any proposal in the full trade simulator to read every CBA check, add picks or cash, and adjust the terms." },
+    ],
+    faqs: [
+      { q: "How is a proposal generated?", a: "The tool tests 1-for-1, 2-for-1 and 1-for-2 packages from the listed top contracts. A deal only appears if both sides pass salary matching, roster size, apron hard caps and the rest of the headline rule engine." },
+      { q: "What does 'balanced deal' mean?", a: "Proposals are ranked by how closely the salaries match and how few players are involved, so the simplest cap-compliant trades appear first." },
+      { q: "Can I search for a specific player?", a: "Yes. Use the target player selector and the generator only returns deals where your team receives that player." },
+      { q: "Why are some deals missing?", a: "Only the top 10–12 contracts per team are in the dataset, and the generator searches three package shapes. Trades using smaller salaries, exceptions, third teams, cash or draft picks need the full simulator." },
+      { q: "Are these real trade rumours?", a: "No. They are salary-cap exercises built from public figures and CBA rules, not reports of talks between teams." },
+    ],
+  },
   "honours-comparison": {
     steps: [
       { title: "Pick your players", body: "Search the 355 players on 2026–27 rosters and add two to four of them to the comparison — like stacking laptops side by side." },

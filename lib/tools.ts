@@ -3,7 +3,7 @@ export type Tool = {
   title: string;
   shortTitle: string;
   description: string;
-  category: "Calculator" | "Simulator" | "Analyzer";
+  category: "Calculator" | "Simulator" | "Analyzer" | "Generator";
   icon: string;
 };
 
@@ -88,6 +88,15 @@ export const TOOLS: Tool[] = [
       "Explore every team's payroll, cap space and tax status, then simulate trades between two teams with real-time salary-cap and CBA rule validation.",
     category: "Simulator",
     icon: "💼",
+  },
+  {
+    slug: "trade-proposal-generator",
+    title: "NBA Trade Proposal Generator",
+    shortTitle: "Trade Proposal Generator",
+    description:
+      "Pick a team and get legal trade proposals built from real 2026-27 salaries and CBA salary-matching rules. Choose a goal or target a specific player.",
+    category: "Generator",
+    icon: "🤝",
   },
   {
     slug: "honours-comparison",

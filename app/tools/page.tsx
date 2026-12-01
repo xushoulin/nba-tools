@@ -7,8 +7,7 @@ import { LEAGUE } from "@/lib/salary-data";
 
 export const metadata: Metadata = {
   title: "Free NBA Tools & Calculators",
-  description:
-    "10 free NBA calculators and simulators for salary cap, luxury tax, trades, fantasy scoring, player comparison and season simulation. No signup — everything runs in your browser.",
+  description: `${TOOLS.length} free NBA calculators and simulators for salary cap, luxury tax, trades, fantasy scoring, player comparison and season simulation. No signup — everything runs in your browser.`,
   alternates: { canonical: "/tools" },
   openGraph: {
     title: `Free NBA Tools & Calculators | ${SITE_NAME}`,
@@ -23,7 +22,7 @@ const GROUPS: { name: string; blurb: string; tools: Tool[] }[] = [
     name: "Salary cap & CBA",
     blurb: `Model payrolls against the official ${LEAGUE.season} thresholds, then see what a trade does to cap space and tax exposure.`,
     tools: TOOLS.filter((t) =>
-      ["salary-cap-calculator", "luxury-tax-calculator", "team-salary-trade-simulator"].includes(t.slug),
+      ["salary-cap-calculator", "luxury-tax-calculator", "team-salary-trade-simulator", "trade-proposal-generator"].includes(t.slug),
     ),
   },
   {

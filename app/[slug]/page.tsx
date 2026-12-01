@@ -13,6 +13,7 @@ import PlayoffBracketSimulator from "@/components/tools/PlayoffBracketSimulator"
 import PlayerComparison from "@/components/tools/PlayerComparison";
 import TeamSalaryTradeSimulator from "@/components/tools/TeamSalaryTradeSimulator";
 import HonoursComparison from "@/components/tools/HonoursComparison";
+import TradeProposalGenerator from "@/components/tools/TradeProposalGenerator";
 
 const COMPONENTS: Record<string, React.ComponentType> = {
   "salary-cap-calculator": SalaryCapCalculator,
@@ -25,6 +26,7 @@ const COMPONENTS: Record<string, React.ComponentType> = {
   "player-comparison": PlayerComparison,
   "team-salary-trade-simulator": TeamSalaryTradeSimulator,
   "honours-comparison": HonoursComparison,
+  "trade-proposal-generator": TradeProposalGenerator,
 };
 
 export const dynamicParams = false;

@@ -7,6 +7,7 @@ A collection of free, browser-based basketball tools for fans and fantasy manage
 - NBA Salary Cap Calculator
 - NBA Luxury Tax Calculator
 - Team Salary & Trade Simulator (30 teams, live CBA salary-matching checks)
+- Trade Proposal Generator (one click, legal packages from real salaries)
 - Fantasy Basketball Trade Analyzer
 - Fantasy Basketball Points Calculator
 - Basketball Advanced Stats Calculator

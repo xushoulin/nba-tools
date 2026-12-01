@@ -12,13 +12,27 @@ function emptyLeg(teamId: string): TradeLeg {
   return { teamId, playerIds: [], cash: 0, firstPicks: 0, secondPicks: 0, conditions: [] };
 }
 
-type Props = { teams: Team[] };
+type Props = {
+  teams: Team[];
+  initial?: {
+    teamAId: string;
+    teamBId: string;
+    outA: string[];
+    outB: string[];
+  };
+};
 
-export default function TradeSimulator({ teams }: Props) {
-  const [teamAId, setTeamAId] = useState(teams[0]?.id ?? "");
-  const [teamBId, setTeamBId] = useState(teams[1]?.id ?? "");
-  const [legA, setLegA] = useState<TradeLeg>(emptyLeg(teams[0]?.id ?? ""));
-  const [legB, setLegB] = useState<TradeLeg>(emptyLeg(teams[1]?.id ?? ""));
+export default function TradeSimulator({ teams, initial }: Props) {
+  const [teamAId, setTeamAId] = useState(initial?.teamAId ?? teams[0]?.id ?? "");
+  const [teamBId, setTeamBId] = useState(initial?.teamBId ?? teams[1]?.id ?? "");
+  const [legA, setLegA] = useState<TradeLeg>(() => ({
+    ...emptyLeg(initial?.teamAId ?? teams[0]?.id ?? ""),
+    playerIds: initial?.outA ?? [],
+  }));
+  const [legB, setLegB] = useState<TradeLeg>(() => ({
+    ...emptyLeg(initial?.teamBId ?? teams[1]?.id ?? ""),
+    playerIds: initial?.outB ?? [],
+  }));
 
   const teamA = teams.find((t) => t.id === teamAId);
   const teamB = teams.find((t) => t.id === teamBId);
