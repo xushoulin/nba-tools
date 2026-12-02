@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
-import { AdSenseLoader } from "@/components/ads/AdSense";
+import CookieNotice from "@/components/CookieNotice";
+import { AdSenseMeta } from "@/components/ads/AdSense";
+import { AdSenseScript } from "@/components/ads/AdSenseScript";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { RouteTracker } from "@/components/analytics/RouteTracker";
 import { SITE_NAME, SITE_URL } from "@/lib/tools";
@@ -14,7 +16,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "Free NBA salary cap, tax, trade and fantasy calculators for fans. No signup, runs in your browser, no data stored.",
+    "Free 2026-27 NBA salary cap, luxury tax, trade simulator, fantasy calculators and CBA rules guides. No signup required — calculations run locally in your browser.",
   authors: [{ name: "xushoulin", url: "https://github.com/xushoulin" }],
   openGraph: {
     type: "website",
@@ -52,13 +54,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="alternate" type="application/rss+xml" title="NBA Tools news" href="/feed.xml" />
         <GoogleAnalytics />
-        <AdSenseLoader />
+        <AdSenseMeta />
       </head>
       <body className="min-h-screen">
         <RouteTracker />
+        <AdSenseScript />
         <SiteHeader />
         {children}
         <SiteFooter />
+        <CookieNotice />
       </body>
     </html>
   );

@@ -13,7 +13,7 @@ import {
   type ScheduleGame,
   type ScheduleTeam,
 } from "@/lib/schedule";
-import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/tools";
+import { OG_IMAGE, SITE_NAME, SITE_URL, trimDescription } from "@/lib/tools";
 
 export const dynamicParams = false;
 
@@ -27,17 +27,21 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { day: key } = await params;
   const day = getScheduleDay(key);
   if (!day) return {};
-  const title = `${formatScheduleDay(key)} | NBA Schedule`;
-  const description = day.games.length
+  const title = `NBA Schedule — ${formatScheduleDay(key)}`;
+  const rawDescription = day.games.length
     ? `NBA games on ${formatScheduleDay(key)}: ${day.games
         .map((g) => `${g.away.shortName} at ${g.home.shortName}`)
         .join(", ")}. Tip-off times in ET, scores and box-score links from ESPN.`
     : `No NBA games are scheduled on ${formatScheduleDay(key)}. Check the surrounding dates for the full slate.`;
+  const description = trimDescription(rawDescription, 155);
   return {
     title,
-    description: description.slice(0, 160),
+    description,
     alternates: { canonical: `/schedule/${key}` },
-    openGraph: { title: `${title} | ${SITE_NAME}`, description, url: `/schedule/${key}`, images: OG_IMAGE },
+    // Dated schedule slates are ephemeral ESPN scoreboard snapshots; index the
+    // main /schedule hub instead so thin daily pages do not dilute crawl budget.
+    robots: { index: false, follow: true },
+    openGraph: { title, description, url: `/schedule/${key}`, images: OG_IMAGE },
   };
 }
 
@@ -101,7 +105,7 @@ function GameCard({ game }: { game: ScheduleGame }) {
           {game.venue || "Venue TBA"}
           {game.broadcast ? ` · ${game.broadcast}` : ""}
         </span>
-        <Link href={`/game/?id=${encodeURIComponent(game.id)}`} className="shrink-0 font-semibold text-court hover:underline">
+        <Link href={`/game?id=${encodeURIComponent(game.id)}`} className="shrink-0 font-semibold text-court hover:underline">
           Box score →
         </Link>
       </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import LegalPage from "@/components/LegalPage";
 import { SITE_URL } from "@/lib/tools";
 import { SOURCE_URLS } from "@/lib/salary-data";
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function Editorial() {
   return (
-    <LegalPage title="Editorial standards and data policy" updated="November 26, 2026">
+    <LegalPage title="Editorial standards and data policy" updated="December 2, 2026">
       <p>
         <strong className="text-ink">
           NBA Tools is built and maintained by an independent developer (GitHub: xushoulin), not by the NBA or any team.
@@ -53,10 +54,11 @@ export default function Editorial() {
 
       <h2 className="pt-2 text-xl font-bold text-ink">How we handle third-party news</h2>
       <p>
-        The news desk rebuilds once a day from ESPN&apos;s public feed. A story is only published when its headline,
-        summary, timestamp and original ESPN URL can all be verified; if the feed is unavailable, the last verified
-        snapshot stays online instead of an invented headline. Each story credits ESPN and links to the original
-        report — no third-party headline is presented as an NBA Tools original.
+        The news desk rebuilds once a day from ESPN&apos;s public feed for reader convenience. A story is only listed
+        when its headline, summary, timestamp and original ESPN URL can all be verified; if the feed is unavailable,
+        the last verified snapshot stays online instead of an invented headline. Each story credits ESPN and links to
+        the original report — third-party wire pages are excluded from search indexing and advertising so they never
+        compete with or overshadow our original calculators and guides.
       </p>
 
       <h2 className="pt-2 text-xl font-bold text-ink">Update cadence</h2>
@@ -82,12 +84,12 @@ export default function Editorial() {
         NBA Tools is not affiliated with, endorsed by or sponsored by the National Basketball Association, its teams or
         ESPN. Figures are estimates for analysis and fantasy use, not official transaction records. Nothing on this site
         is financial, legal or betting advice. See the{" "}
-        <a href="/disclaimer" className="text-court hover:underline">disclaimer</a> and{" "}
-        <a href="/privacy" className="text-court hover:underline">privacy policy</a> for the full terms.
+        <Link href="/disclaimer" className="text-court hover:underline">disclaimer</Link> and{" "}
+        <Link href="/privacy" className="text-court hover:underline">privacy policy</Link> for the full terms.
       </p>
 
       <p className="text-xs text-gray-500">
-        Canonical URL: {SITE_URL}/editorial · Last reviewed November 26, 2026.
+        Canonical URL: {SITE_URL}/editorial · Last reviewed December 2, 2026.
       </p>
     </LegalPage>
   );

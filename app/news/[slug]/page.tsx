@@ -16,7 +16,7 @@ import {
 } from "@/lib/news";
 import { LEAGUE, SOURCE_URLS, STATUS_COLOR, STATUS_LABEL } from "@/lib/salary-data";
 import { teamSummary } from "@/lib/team-view";
-import {SITE_NAME, SITE_URL, OG_IMAGE} from "@/lib/tools";
+import { OG_IMAGE, SITE_NAME, SITE_URL, trimDescription } from "@/lib/tools";
 
 export const dynamicParams = false;
 
@@ -35,12 +35,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   // The description has to say what this page is, not just repeat the headline,
   // so the snippet does not read like ESPN's own article.
-  const description = `${item.summary.split(/(?<=\.)\s/)[0]} — headline and summary from ESPN, with a link to the original report.`.slice(0, 155);
+  const description = trimDescription(
+    `${item.summary.split(/(?<=\.)\s/)[0]} — headline and summary from ESPN, with a link to the original report.`,
+    155,
+  );
 
   return {
     title,
     description,
     alternates: { canonical: `/news/${item.slug}` },
+    // Keep syndicated ESPN summaries out of Google's index so they never
+    // dilute original tools/guides or trigger scraped-content flags.
+    robots: { index: false, follow: true },
     openGraph: {
       type: "article",
       title,
@@ -73,26 +79,18 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "NewsArticle",
-        headline: item.title,
+        "@type": "WebPage",
+        name: item.title,
         description: item.summary,
         datePublished: item.published,
         dateModified: item.updated,
-        articleSection: meta.label,
         inLanguage: "en",
         url: pageUrl,
-        mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
-        // The reporting is ESPN's. Saying so in the markup is the same claim the
-        // page makes in words, and it keeps the citation machine-readable.
-        author: item.author
-          ? { "@type": "Person", name: item.author }
-          : { "@type": "Organization", name: "ESPN", url: "https://www.espn.com/nba/" },
-        creditText: "ESPN",
         isBasedOn: item.url,
         citation: item.url,
         publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
         isAccessibleForFree: true,
-        ...(item.image ? { image: [item.image.url] } : {}),
+        ...(item.image ? { primaryImageOfPage: item.image.url } : {}),
         ...(teams.length
           ? { about: teams.map((team) => ({ "@type": "SportsTeam", name: `${team.city} ${team.name}` })) }
           : {}),

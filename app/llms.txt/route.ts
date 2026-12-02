@@ -7,11 +7,11 @@ export const dynamic = "force-static";
 
 const body = `# ${SITE_NAME}
 
-> Free, browser-based NBA calculators and basketball tools. No signup, no data
-> collected, no runtime API calls. All calculations run in the visitor's browser.
+> Free, browser-based NBA calculators, trade simulators, and CBA rules guides.
+> No account required — calculator inputs stay in the visitor's browser.
 
-This site publishes ${TOOLS.length} tool pages, ${GUIDES.length} long-form explainer
-guides, ${INITIAL_TEAMS.length} team pages and ${allPlayerSlugs().length} player career
+This site publishes ${TOOLS.length} interactive tool pages, ${GUIDES.length} long-form explainer
+guides, ${INITIAL_TEAMS.length} team payroll pages and ${allPlayerSlugs().length} player career
 pages. It is an independent project and is not affiliated with the NBA, its teams
 or ESPN.
 
@@ -19,10 +19,10 @@ or ESPN.
 
 - Calculate NBA salary cap space, luxury tax and apron positions for the 2026-27 season.
 - Simulate trades with 30 real team payrolls and CBA salary-matching checks.
+- Generate legal trade proposals across 1-for-1, 2-for-1 and 1-for-2 packages.
 - Compare players head to head, including a 2-4 player honours comparison with awards, counts and seasons.
 - Look up a player's jersey number, bio, career timeline, honours and season-by-season statistics.
 - Read plain-English explainers on the cap, the luxury tax, trade matching and contract types.
-- Follow daily NBA headlines, reports and game recaps, grouped by publication date.
 
 ## 2026-27 league figures used across the site
 
@@ -31,6 +31,10 @@ or ESPN.
 - First apron: $209.015M
 - Second apron: $221.686M
 - Minimum payroll: $148.465M
+
+## Tools
+
+${TOOLS.map((t) => `- ${t.title}: ${SITE_URL}/${t.slug}`).join("\n")}
 
 ## Guides
 
@@ -41,18 +45,9 @@ ${GUIDES.map((g) => `- ${g.title}: ${SITE_URL}/guides/${g.slug}`).join("\n")}
 - Home: ${SITE_URL}/
 - All free tools: ${SITE_URL}/tools
 - All guides: ${SITE_URL}/guides
-- NBA news (by date, each story credited to ESPN): ${SITE_URL}/news
-- NBA schedule (one dated page per game day): ${SITE_URL}/schedule
-- NBA news RSS feed: ${SITE_URL}/feed.xml
-- NBA news archive: ${SITE_URL}/news/archive
-- Salary cap calculator: ${SITE_URL}/salary-cap-calculator
-- Luxury tax calculator: ${SITE_URL}/luxury-tax-calculator
-- Salary & trade simulator: ${SITE_URL}/team-salary-trade-simulator
-- Trade proposal generator: ${SITE_URL}/trade-proposal-generator
-- Player honours comparison: ${SITE_URL}/honours-comparison
 - Team index: ${SITE_URL}/teams
 - All player profiles: ${SITE_URL}/players
-- Player profile example: ${SITE_URL}/players/lebron-james
+- NBA schedule hub: ${SITE_URL}/schedule
 - About: ${SITE_URL}/about
 - Editorial standards and data policy: ${SITE_URL}/editorial
 - Privacy: ${SITE_URL}/privacy
@@ -74,7 +69,8 @@ Verify thresholds and salaries against the three sources above before reuse.
 
 ## Contact
 
-Bug reports, data corrections and feature requests:
+Bug reports, data corrections and inquiries:
+${SITE_URL}/contact
 https://github.com/xushoulin/nba-tools/issues
 `;
 

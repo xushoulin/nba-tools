@@ -29,22 +29,33 @@ export const metadata: Metadata = {
 export default function TeamsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "NBA teams 2026-27",
-    numberOfItems: INITIAL_TEAMS.length,
-    itemListElement: INITIAL_TEAMS.map((t, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: `${t.city} ${t.name}`,
-      url: `${SITE_URL}/teams/${t.id}`,
-    })),
+    "@graph": [
+      {
+        "@type": "ItemList",
+        name: "NBA teams 2026-27",
+        numberOfItems: INITIAL_TEAMS.length,
+        itemListElement: INITIAL_TEAMS.map((t, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: `${t.city} ${t.name}`,
+          url: `${SITE_URL}/teams/${t.id}`,
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Teams", item: `${SITE_URL}/teams` },
+        ],
+      },
+    ],
   };
 
   return (
     <main>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       <section className="border-b border-gray-200 bg-white">

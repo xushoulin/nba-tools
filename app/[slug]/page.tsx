@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ToolShell from "@/components/ToolShell";
-import {TOOLS, getTool, SITE_URL, OG_IMAGE} from "@/lib/tools";
+import { OG_IMAGE, SITE_URL, TOOLS, getTool, trimDescription } from "@/lib/tools";
 import { TOOL_CONTENT } from "@/lib/tool-content";
 import SalaryCapCalculator from "@/components/tools/SalaryCapCalculator";
 import LuxuryTaxCalculator from "@/components/tools/LuxuryTaxCalculator";
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!tool) return {};
   // Tool descriptions are full on-page copy; search snippets only show ~155
   // characters, so trim the metadata without touching the visible text.
-  const description = tool.description.slice(0, 155);
+  const description = trimDescription(tool.description, 155);
   return {
     title: tool.title,
     description,
@@ -70,6 +70,8 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       icon={tool.icon}
       slug={tool.slug}
       steps={content.steps}
+      overview={content.overview}
+      workedExample={content.workedExample}
       faqs={content.faqs}
     >
       <ToolComponent />

@@ -26,7 +26,7 @@ import {
   profileBySlug,
   profileFor,
 } from "@/lib/player-profiles";
-import {SITE_URL, OG_IMAGE} from "@/lib/tools";
+import { OG_IMAGE, SITE_URL, trimDescription } from "@/lib/tools";
 import { playerNarrative } from "@/lib/player-narrative";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -56,11 +56,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   // A natural, complete label: Google truncates SERP titles on its own, and a
   // hand-cut headline with "..." reads as broken in search and browser tabs.
   const title = `${p.name} — NBA Career Stats, Contract & Honours`;
-  const description = `${p.name}, ${p.pos} for the ${teamName}: No. ${p.jersey ?? "—"}, $${p.salary.toFixed(2)}M in ${LEAGUE.season} with ${p.years} year${p.years === 1 ? "" : "s"} left. Career history, awards and season stats.`.slice(0, 155);
+  const description = trimDescription(
+    `${p.name}, ${p.pos} for the ${teamName}: No. ${p.jersey ?? "—"}, $${p.salary.toFixed(2)}M in ${LEAGUE.season} with ${p.years} year${p.years === 1 ? "" : "s"} left. Career history, awards and season stats.`,
+    155,
+  );
   return {
     title,
     description,
     alternates: { canonical: `/players/${slug}` },
+    ...(p.seasons.length === 0 ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title,
       description,

@@ -10,7 +10,17 @@
  */
 
 const CLIENT = (process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "").trim();
+export const ADSENSE_CLIENT = CLIENT;
 export const ADSENSE_ENABLED = /^ca-pub-\d{16}$/.test(CLIENT);
+
+/**
+ * Emits the AdSense ownership verification meta tag in <head> across all pages
+ * without automatically loading ad scripts on non-content routes.
+ */
+export function AdSenseMeta() {
+  if (!ADSENSE_ENABLED) return null;
+  return <meta name="google-adsense-account" content={CLIENT} />;
+}
 
 /** Put this once in the root layout. Loads the Auto ads script only when configured. */
 export function AdSenseLoader() {

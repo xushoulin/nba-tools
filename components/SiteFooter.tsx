@@ -20,7 +20,7 @@ export default function SiteFooter() {
               <span>{SITE_NAME}</span>
             </div>
             <p className="mt-2 max-w-sm text-sm text-gray-500">
-              Free basketball tools for fans and fantasy managers. No signup, no data collected — everything runs in your browser.
+              Free 2026-27 NBA calculators, trade tools, and CBA guides. No signup required — calculator inputs stay in your browser.
             </p>
           </div>
           <div className="flex gap-12 text-sm">
@@ -29,26 +29,24 @@ export default function SiteFooter() {
               <div className="flex flex-col gap-2 text-gray-500">
                 <Link href="/" className="hover:text-court">Home</Link>
                 <Link href="/tools" className="hover:text-court">All free tools</Link>
-                <Link href="/news" className="hover:text-court">NBA news</Link>
-                <Link href="/feed.xml" className="hover:text-court">News RSS feed</Link>
-                <Link href="/schedule" className="hover:text-court">NBA schedule</Link>
+                <Link href="/guides" className="hover:text-court">Cap &amp; contract guides</Link>
                 <Link href="/teams" className="hover:text-court">All 30 teams</Link>
                 <Link href="/players" className="hover:text-court">All player profiles</Link>
                 <Link href="/team-salary-trade-simulator" className="hover:text-court">Trade simulator</Link>
-                <Link href="/guides" className="hover:text-court">Cap &amp; contract guides</Link>
-                <Link href="/about" className="hover:text-court">About</Link>
-                <Link href="/editorial" className="hover:text-court">Editorial standards</Link>
-                <Link href="/privacy" className="hover:text-court">Privacy Policy</Link>
+                <Link href="/schedule" className="hover:text-court">NBA schedule</Link>
+                <Link href="/news" className="hover:text-court">NBA news</Link>
+                <Link href="/feed.xml" className="hover:text-court">News RSS feed</Link>
               </div>
             </div>
             <div>
-              <h3 className="mb-3 font-semibold text-gray-900">Legal</h3>
+              <h3 className="mb-3 font-semibold text-gray-900">Trust &amp; Legal</h3>
               <div className="flex flex-col gap-2 text-gray-500">
+                <Link href="/about" className="hover:text-court">About</Link>
+                <Link href="/editorial" className="hover:text-court">Editorial standards</Link>
+                <Link href="/contact" className="hover:text-court">Contact</Link>
+                <Link href="/privacy" className="hover:text-court">Privacy Policy</Link>
                 <Link href="/terms" className="hover:text-court">Terms</Link>
                 <Link href="/disclaimer" className="hover:text-court">Disclaimer</Link>
-                <Link href="/about" className="hover:text-court">About</Link>
-                <Link href="/editorial" className="hover:text-court">Data sources</Link>
-                <Link href="/contact" className="hover:text-court">Contact</Link>
               </div>
             </div>
           </div>

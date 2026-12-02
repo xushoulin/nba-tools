@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Browse the NBA schedule by day: upcoming tip-off times, matchups, venues and final scores. Every date has its own crawlable page, with games sourced from ESPN.",
   alternates: { canonical: "/schedule" },
   openGraph: {
-    title: `NBA Schedule | ${SITE_NAME}`,
+    title: "NBA Schedule — Today's Games & Upcoming Slate",
     description: "Every NBA game on the calendar, one page per day, with scores and box-score links.",
     url: "/schedule",
     images: OG_IMAGE,
@@ -133,7 +133,37 @@ export default function ScheduleIndexPage() {
         </section>
       )}
 
-      <section className="card mt-10 bg-orange-50/40 p-6">
+      <section className="card mt-10 p-6">
+        <h2 className="text-lg font-bold text-ink">How the 2026–27 NBA schedule works</h2>
+        <div className="mt-3 space-y-3 text-sm leading-relaxed text-gray-600">
+          <p>
+            Each NBA franchise plays an 82-game regular-season slate running from October through mid-April, grouped on
+            this calendar by US Eastern Time (ET) tip-off dates. Most game nights feature between 3 and 12 matchups,
+            while quiet dates cluster around the NBA Cup knockout break in December, the February All-Star break, and
+            Thanksgiving or Christmas Eve.
+          </p>
+          <p>
+            For fantasy basketball managers, schedule density directly drives weekly matchup volume: streaming players
+            on teams with 4-game weeks or back-to-backs can swing close category matchups, especially when evaluating a
+            deal in our{" "}
+            <Link href="/fantasy-trade-analyzer" className="font-semibold text-court hover:underline">
+              fantasy trade analyzer
+            </Link>{" "}
+            or checking per-game output in the{" "}
+            <Link href="/fantasy-points-calculator" className="font-semibold text-court hover:underline">
+              fantasy points calculator
+            </Link>
+            . Front offices also watch rest-disadvantage back-to-backs closely when projecting full-season win totals
+            with the{" "}
+            <Link href="/record-predictor" className="font-semibold text-court hover:underline">
+              NBA record predictor
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      <section className="card mt-6 bg-orange-50/40 p-6">
         <h2 className="text-lg font-bold text-ink">Looking for something else?</h2>
         <div className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm text-court">
           <Link href="/" className="hover:underline">Live scores →</Link>

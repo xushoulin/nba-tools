@@ -1,57 +1,78 @@
 import type { MetadataRoute } from "next";
-import { TOOLS, SITE_URL } from "@/lib/tools";
+import { SITE_UPDATED, SITE_URL, TOOLS } from "@/lib/tools";
+import { DATA_META, INITIAL_TEAMS } from "@/lib/salary-data";
+import { PLAYER_PROFILES, allPlayerSlugs } from "@/lib/player-profiles";
+import { GUIDES, GUIDES_UPDATED } from "@/lib/guides";
+import { SCHEDULE_GENERATED_AT } from "@/lib/schedule";
 
 export const dynamic = "force-static";
-import { INITIAL_TEAMS } from "@/lib/salary-data";
-import { allPlayerSlugs } from "@/lib/player-profiles";
-import { GUIDES, GUIDES_UPDATED } from "@/lib/guides";
-import { NEWS_GENERATED_AT, NEWS_ITEMS } from "@/lib/news";
-import { SCHEDULE_DAYS, SCHEDULE_GENERATED_AT } from "@/lib/schedule";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-  const pages = ["", "/about", "/editorial", "/privacy", "/terms", "/contact", "/disclaimer"].map((path) => ({
+  const siteUpdated = new Date(`${SITE_UPDATED}T00:00:00Z`);
+  const dataRetrieved = new Date(`${DATA_META.retrieved}T00:00:00Z`);
+
+  const home = {
+    url: `${SITE_URL}/`,
+    lastModified: siteUpdated,
+    changeFrequency: "weekly" as const,
+    priority: 1,
+  };
+
+  const infoPages = ["/about", "/editorial"].map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
+    lastModified: siteUpdated,
     changeFrequency: "monthly" as const,
-    priority: path === "" ? 1 : 0.5,
+    priority: 0.5,
   }));
+
+  const legalPages = ["/contact", "/privacy", "/terms", "/disclaimer"].map((path) => ({
+    url: `${SITE_URL}${path}`,
+    lastModified: siteUpdated,
+    changeFrequency: "monthly" as const,
+    priority: 0.3,
+  }));
+
   const toolsIndex = {
     url: `${SITE_URL}/tools`,
-    lastModified: now,
+    lastModified: siteUpdated,
     changeFrequency: "weekly" as const,
     priority: 0.9,
   };
   const tools = TOOLS.map((tool) => ({
     url: `${SITE_URL}/${tool.slug}`,
-    lastModified: now,
+    lastModified: siteUpdated,
     changeFrequency: "weekly" as const,
-    priority: 0.8,
+    priority: 0.9,
   }));
+
   const teamsIndex = {
     url: `${SITE_URL}/teams`,
-    lastModified: now,
+    lastModified: dataRetrieved,
     changeFrequency: "weekly" as const,
     priority: 0.9,
   };
   const teamPages = INITIAL_TEAMS.map((t) => ({
     url: `${SITE_URL}/teams/${t.id}`,
-    lastModified: now,
+    lastModified: dataRetrieved,
     changeFrequency: "weekly" as const,
-    priority: 0.7,
+    priority: 0.8,
   }));
+
   const playersIndex = {
     url: `${SITE_URL}/players`,
-    lastModified: now,
+    lastModified: dataRetrieved,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   };
-  const playerPages = allPlayerSlugs().map((slug) => ({
-    url: `${SITE_URL}/players/${slug}`,
-    lastModified: now,
-    changeFrequency: "monthly" as const,
-    priority: 0.6,
-  }));
+  const playerPages = allPlayerSlugs()
+    .filter((slug) => (PLAYER_PROFILES[slug]?.seasons.length ?? 0) > 0)
+    .map((slug) => ({
+      url: `${SITE_URL}/players/${slug}`,
+      lastModified: dataRetrieved,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    }));
+
   const guidesUpdated = new Date(`${GUIDES_UPDATED}T00:00:00Z`);
   const guidesIndex = {
     url: `${SITE_URL}/guides`,
@@ -71,50 +92,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}/schedule`,
     lastModified: scheduleBuilt,
     changeFrequency: "daily" as const,
-    priority: 0.8,
+    priority: 0.7,
   };
-  const schedulePages = SCHEDULE_DAYS.filter((day) => day.games.length > 0).map((day) => ({
-    url: `${SITE_URL}/schedule/${day.key}`,
-    lastModified: scheduleBuilt,
-    changeFrequency: "daily" as const,
-    priority: 0.5,
-  }));
-
-  // News changes on every build, so the index says so rather than pretending to
-  // a fixed schedule. Article lastModified is the story's own timestamp.
-  const newsBuilt = new Date(NEWS_GENERATED_AT);
-  const newsIndex = {
-    url: `${SITE_URL}/news`,
-    lastModified: newsBuilt,
-    changeFrequency: "daily" as const,
-    priority: 0.9,
-  };
-  const newsArchive = {
-    url: `${SITE_URL}/news/archive`,
-    lastModified: newsBuilt,
-    changeFrequency: "daily" as const,
-    priority: 0.5,
-  };
-  const newsPages = NEWS_ITEMS.map((item) => ({
-    url: `${SITE_URL}/news/${item.slug}`,
-    lastModified: new Date(item.updated),
-    changeFrequency: "weekly" as const,
-    priority: 0.6,
-  }));
 
   return [
-    ...pages,
-    newsIndex,
-    scheduleIndex,
-    teamsIndex,
-    playersIndex,
-    guidesIndex,
+    home,
     toolsIndex,
     ...tools,
+    guidesIndex,
     ...guidePages,
+    teamsIndex,
     ...teamPages,
+    playersIndex,
     ...playerPages,
-    ...newsPages,
-    ...schedulePages,
+    scheduleIndex,
+    ...infoPages,
+    ...legalPages,
   ];
 }

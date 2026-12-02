@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import GuideBody from "@/components/guides/GuideBody";
 import { GUIDES, getGuide, guideSlugs } from "@/lib/guides";
-import {SITE_NAME, SITE_URL, getTool, OG_IMAGE} from "@/lib/tools";
+import { OG_IMAGE, SITE_NAME, SITE_URL, getTool, trimDescription } from "@/lib/tools";
 
 export const dynamicParams = false;
 
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   // Google rewrites and truncates SERP titles itself. Give it a complete,
   // accurate headline instead of a hand-cut one that ends mid-word with "...".
   const title = guide.title;
-  const description = guide.description.slice(0, 155);
+  const description = trimDescription(guide.description, 155);
 
   return {
     title,

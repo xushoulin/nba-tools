@@ -14,7 +14,7 @@ import {
 import { statusSentence, teamSummary } from "@/lib/team-view";
 import { TEAM_ASSETS, teamColor, teamHeroColor } from "@/lib/team-assets";
 import { profileFor } from "@/lib/player-profiles";
-import {SITE_URL, OG_IMAGE} from "@/lib/tools";
+import { OG_IMAGE, SITE_URL, trimDescription } from "@/lib/tools";
 
 type Params = { params: Promise<{ id: string }> };
 
@@ -35,7 +35,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const s = teamSummary(team);
   const full = `${team.city} ${team.name}`;
   const title = `${full} Salary Cap, Payroll & Roster`;
-  const description = `${full} ${LEAGUE.season} payroll: $${s.official.toFixed(1)}M cap hit, $${Math.abs(s.capDelta).toFixed(1)}M ${s.capDelta > 0 ? "over" : "under"} the $${LEAGUE.salaryCap.toFixed(1)}M cap (${STATUS_LABEL[s.status]}). Full roster salaries, contract length and remaining value.`;
+  const description = trimDescription(
+    `${full} ${LEAGUE.season} payroll: $${s.official.toFixed(1)}M cap hit, $${Math.abs(s.capDelta).toFixed(1)}M ${s.capDelta > 0 ? "over" : "under"} the $${LEAGUE.salaryCap.toFixed(1)}M cap (${STATUS_LABEL[s.status]}). Full roster salaries, contract length and remaining value.`,
+    155,
+  );
   return {
     title,
     description,
@@ -59,6 +62,36 @@ export default async function TeamPage({ params }: Params) {
   // Keep the decorative glow visible when the hero had to fall back to the accent.
   const accent = hero === primary ? secondary : primary;
   const maxSalary = Math.max(...team.players.map((p) => p.salary));
+  const sortedPlayers = [...team.players].sort((a, b) => b.salary - a.salary);
+  const top3Players = sortedPlayers.slice(0, 3);
+  const top3Sum = top3Players.reduce((sum, p) => sum + p.salary, 0);
+  const top3Share = s.official > 0 ? (top3Sum / s.official) * 100 : 0;
+
+  const expiringPlayers = sortedPlayers.filter((p) => p.years === 1);
+  const expiringSum = expiringPlayers.reduce((sum, p) => sum + p.salary, 0);
+  const longTermPlayers = sortedPlayers.filter((p) => p.years >= 3);
+  const longTermSum = longTermPlayers.reduce((sum, p) => sum + p.salary, 0);
+
+  const firstApronDelta = s.official - LEAGUE.firstApron;
+  const secondApronDelta = s.official - LEAGUE.secondApron;
+
+  const posSpend = {
+    Guards: sortedPlayers.filter((p) => p.pos.includes("G")).reduce((sum, p) => sum + p.salary, 0),
+    Forwards: sortedPlayers.filter((p) => p.pos.includes("F") && !p.pos.includes("G")).reduce((sum, p) => sum + p.salary, 0),
+    Centers: sortedPlayers.filter((p) => p.pos === "C" || p.pos.startsWith("C")).reduce((sum, p) => sum + p.salary, 0),
+  };
+
+  const tierNarrative =
+    s.status === "second_apron"
+      ? `${full} carry a $${s.official.toFixed(1)}M cap hit — $${secondApronDelta.toFixed(1)}M above the $${LEAGUE.secondApron}M second apron. At this tier, front-office flexibility is heavily restricted: the franchise cannot aggregate outgoing contracts to match a higher salary, cannot include cash in trades, cannot use any mid-level exception, and risks having a future first-round pick frozen seven years out.`
+      : s.status === "first_apron"
+        ? `${full} sit at $${s.official.toFixed(1)}M, which is $${firstApronDelta.toFixed(1)}M above the $${LEAGUE.firstApron}M first apron and $${Math.abs(secondApronDelta).toFixed(1)}M below the second apron. Crossing the first apron caps incoming trade matching at 100% of outgoing salary and removes access to the full non-taxpayer mid-level and sign-and-trade acquisitions.`
+        : s.status === "taxpayer"
+          ? `${full} carry $${s.official.toFixed(1)}M in team payroll — $${s.taxDelta.toFixed(1)}M into the luxury tax while staying $${Math.abs(firstApronDelta).toFixed(1)}M under the $${LEAGUE.firstApron}M first apron. Staying below the first apron keeps standard CBA salary-matching bands intact alongside the smaller taxpayer mid-level exception.`
+          : s.status === "over_cap"
+            ? `${full} are operating above the $${LEAGUE.salaryCap}M salary cap at $${s.official.toFixed(1)}M while remaining $${Math.abs(s.taxDelta).toFixed(1)}M clear of the $${LEAGUE.luxuryTax}M luxury tax line. This middle tier preserves the full non-taxpayer mid-level exception, the bi-annual exception, and flexible trade matching without incurring luxury tax penalties.`
+            : `${full} stand $${Math.abs(s.capDelta).toFixed(1)}M below the $${LEAGUE.salaryCap}M salary cap with a $${s.official.toFixed(1)}M team cap hit. Operating under the cap lets the front office absorb unequal salary in trades or sign free agents outright before resorting to cap exceptions.`;
+
   const divisionMates = INITIAL_TEAMS.filter(
     (t) => t.division === team.division && t.id !== team.id
   ).sort((a, b) => b.officialCapHit - a.officialCapHit);
@@ -99,7 +132,7 @@ export default async function TeamPage({ params }: Params) {
     <main>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       {/* ---------- team hero ---------- */}
@@ -221,39 +254,61 @@ export default async function TeamPage({ params }: Params) {
                     return (
                       <tr
                         key={p.id}
-                        className="group relative cursor-pointer transition hover:bg-orange-50/60"
+                        className={`group relative transition hover:bg-orange-50/60 ${href ? "cursor-pointer" : ""}`}
                       >
                         <td className="px-4 py-3">
-                          <Link
-                            href={href ?? "/teams"}
-                            className="flex items-center gap-3 before:absolute before:inset-0 before:content-['']"
-                            aria-label={
-                              href ? `Open ${p.name} career profile` : `${p.name} profile unavailable`
-                            }
-                          >
-                            <PlayerAvatar name={p.name} teamAbbr={team.abbr} size={40} espnId={profile?.id} />
-                            <div className="min-w-0">
-                              <div className="flex flex-wrap items-center gap-1.5 font-semibold text-ink group-hover:text-orange-700">
-                                <span className="truncate group-hover:underline">{p.name}</span>
-                                {p.noTradeClause && (
-                                  <span className="rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-700">
-                                    NTC
-                                  </span>
-                                )}
-                                {p.rookieScale && (
-                                  <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-blue-700">
-                                    Rookie
-                                  </span>
-                                )}
+                          {href ? (
+                            <Link
+                              href={href}
+                              className="flex items-center gap-3 before:absolute before:inset-0 before:content-['']"
+                              aria-label={`Open ${p.name} career profile`}
+                            >
+                              <PlayerAvatar name={p.name} teamAbbr={team.abbr} size={40} espnId={profile?.id} />
+                              <div className="min-w-0">
+                                <div className="flex flex-wrap items-center gap-1.5 font-semibold text-ink group-hover:text-orange-700">
+                                  <span className="truncate group-hover:underline">{p.name}</span>
+                                  {p.noTradeClause && (
+                                    <span className="rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-700">
+                                      NTC
+                                    </span>
+                                  )}
+                                  {p.rookieScale && (
+                                    <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-blue-700">
+                                      Rookie
+                                    </span>
+                                  )}
+                                </div>
+                                <div className="mt-0.5 text-[11px] font-medium text-gray-400">
+                                  {profile?.exp ?? "Career profile"}
+                                  {profile && profile.seasons.length > 0
+                                    ? ` · ${profile.seasons.length} seasons logged`
+                                    : ""}
+                                </div>
                               </div>
-                              <div className="mt-0.5 text-[11px] font-medium text-gray-400">
-                                {profile?.exp ?? "Career profile"}
-                                {profile && profile.seasons.length > 0
-                                  ? ` · ${profile.seasons.length} seasons logged`
-                                  : ""}
+                            </Link>
+                          ) : (
+                            <div className="flex items-center gap-3">
+                              <PlayerAvatar name={p.name} teamAbbr={team.abbr} size={40} espnId={profile?.id} />
+                              <div className="min-w-0">
+                                <div className="flex flex-wrap items-center gap-1.5 font-semibold text-ink">
+                                  <span className="truncate">{p.name}</span>
+                                  {p.noTradeClause && (
+                                    <span className="rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-700">
+                                      NTC
+                                    </span>
+                                  )}
+                                  {p.rookieScale && (
+                                    <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-bold uppercase text-blue-700">
+                                      Rookie
+                                    </span>
+                                  )}
+                                </div>
+                                <div className="mt-0.5 text-[11px] font-medium text-gray-400">
+                                  2026-27 contract snapshot
+                                </div>
                               </div>
                             </div>
-                          </Link>
+                          )}
                         </td>
                         <td className="px-2 py-3 text-center">
                           <span className="inline-flex min-w-[2rem] justify-center rounded-md bg-gray-100 px-1.5 py-0.5 text-xs font-bold tabular-nums text-gray-700">
@@ -313,6 +368,72 @@ export default async function TeamPage({ params }: Params) {
           minimum-salary players, incomplete roster charges and dead money not shown in this
           trimmed roster.
         </p>
+      </section>
+
+      {/* ---------- cap & roster breakdown ---------- */}
+      <section className="mx-auto max-w-6xl px-4 pb-10">
+        <div className="card p-6">
+          <h2 className="text-xl font-bold text-ink">{LEAGUE.season} Cap &amp; Roster Breakdown</h2>
+          <div className="mt-3 grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+            <div className="space-y-3 text-sm leading-relaxed text-gray-600">
+              <p>{tierNarrative}</p>
+              <p>
+                Top-end salary concentration is led by{" "}
+                <strong className="text-ink">
+                  {top3Players.map((p) => `${p.name} ($${p.salary.toFixed(1)}M)`).join(", ")}
+                </strong>
+                , who account for ${top3Sum.toFixed(1)}M ({top3Share.toFixed(1)}% of the team&apos;s official cap hit).
+                Looking ahead, {expiringPlayers.length} listed {expiringPlayers.length === 1 ? "contract expires" : "contracts expire"} after
+                this season (${expiringSum.toFixed(1)}M combined), while {longTermPlayers.length}{" "}
+                {longTermPlayers.length === 1 ? "player is" : "players are"} locked in for three or more seasons ($
+                {longTermSum.toFixed(1)}M).
+              </p>
+              <div className="flex flex-wrap gap-4 pt-1 text-xs font-semibold">
+                <Link href="/trade-proposal-generator" className="text-court hover:underline">
+                  Generate legal {team.name} trades →
+                </Link>
+                <Link href="/guides/nba-apron-rules-explained" className="text-court hover:underline">
+                  Read CBA apron rules →
+                </Link>
+                <Link href="/guides/how-nba-salary-cap-works" className="text-court hover:underline">
+                  How the salary cap works →
+                </Link>
+              </div>
+            </div>
+
+            <div className="rounded-xl border border-gray-100 bg-gray-50 p-4">
+              <h3 className="text-xs font-bold uppercase tracking-wide text-gray-500">
+                Positional spend &amp; threshold distances
+              </h3>
+              <dl className="mt-3 space-y-2 text-sm">
+                <div className="flex items-center justify-between">
+                  <dt className="text-gray-600">Guards (PG/SG)</dt>
+                  <dd className="font-bold tabular-nums text-ink">${posSpend.Guards.toFixed(1)}M</dd>
+                </div>
+                <div className="flex items-center justify-between">
+                  <dt className="text-gray-600">Forwards (SF/PF)</dt>
+                  <dd className="font-bold tabular-nums text-ink">${posSpend.Forwards.toFixed(1)}M</dd>
+                </div>
+                <div className="flex items-center justify-between border-b border-gray-200 pb-2">
+                  <dt className="text-gray-600">Centers (C)</dt>
+                  <dd className="font-bold tabular-nums text-ink">${posSpend.Centers.toFixed(1)}M</dd>
+                </div>
+                <div className="flex items-center justify-between pt-1">
+                  <dt className="text-gray-600">vs. First Apron (${LEAGUE.firstApron}M)</dt>
+                  <dd className={`font-bold tabular-nums ${firstApronDelta >= 0 ? "text-rose-600" : "text-emerald-600"}`}>
+                    {firstApronDelta >= 0 ? `+` : `−`}${Math.abs(firstApronDelta).toFixed(1)}M
+                  </dd>
+                </div>
+                <div className="flex items-center justify-between">
+                  <dt className="text-gray-600">vs. Second Apron (${LEAGUE.secondApron}M)</dt>
+                  <dd className={`font-bold tabular-nums ${secondApronDelta >= 0 ? "text-rose-600" : "text-emerald-600"}`}>
+                    {secondApronDelta >= 0 ? `+` : `−`}${Math.abs(secondApronDelta).toFixed(1)}M
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* ---------- context ---------- */}

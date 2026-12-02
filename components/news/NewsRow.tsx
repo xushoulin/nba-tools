@@ -34,7 +34,7 @@ export default function NewsRow({ item }: { item: NewsItem }) {
           </div>
 
           <h3 className="mt-2 text-base font-bold leading-snug text-ink sm:text-lg">
-            <Link href={`/news/${item.slug}/`} className="hover:text-court">
+            <Link href={`/news/${item.slug}`} className="hover:text-court">
               {item.title}
             </Link>
           </h3>

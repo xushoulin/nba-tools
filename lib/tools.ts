@@ -109,17 +109,101 @@ export const TOOLS: Tool[] = [
   },
 ];
 
+const RELATED_TOOL_SLUGS: Record<string, string[]> = {
+  "salary-cap-calculator": [
+    "luxury-tax-calculator",
+    "team-salary-trade-simulator",
+    "trade-proposal-generator",
+    "record-predictor",
+  ],
+  "luxury-tax-calculator": [
+    "salary-cap-calculator",
+    "team-salary-trade-simulator",
+    "trade-proposal-generator",
+    "playoff-bracket-simulator",
+  ],
+  "team-salary-trade-simulator": [
+    "trade-proposal-generator",
+    "salary-cap-calculator",
+    "luxury-tax-calculator",
+    "player-comparison",
+  ],
+  "trade-proposal-generator": [
+    "team-salary-trade-simulator",
+    "salary-cap-calculator",
+    "luxury-tax-calculator",
+    "honours-comparison",
+  ],
+  "fantasy-trade-analyzer": [
+    "fantasy-points-calculator",
+    "player-comparison",
+    "advanced-stats-calculator",
+    "honours-comparison",
+  ],
+  "fantasy-points-calculator": [
+    "fantasy-trade-analyzer",
+    "advanced-stats-calculator",
+    "player-comparison",
+    "record-predictor",
+  ],
+  "advanced-stats-calculator": [
+    "player-comparison",
+    "fantasy-points-calculator",
+    "record-predictor",
+    "honours-comparison",
+  ],
+  "record-predictor": [
+    "playoff-bracket-simulator",
+    "advanced-stats-calculator",
+    "salary-cap-calculator",
+    "team-salary-trade-simulator",
+  ],
+  "playoff-bracket-simulator": [
+    "record-predictor",
+    "honours-comparison",
+    "team-salary-trade-simulator",
+    "trade-proposal-generator",
+  ],
+  "player-comparison": [
+    "honours-comparison",
+    "advanced-stats-calculator",
+    "fantasy-trade-analyzer",
+    "fantasy-points-calculator",
+  ],
+  "honours-comparison": [
+    "player-comparison",
+    "playoff-bracket-simulator",
+    "trade-proposal-generator",
+    "advanced-stats-calculator",
+  ],
+};
+
 export function getTool(slug: string): Tool | undefined {
   return TOOLS.find((t) => t.slug === slug);
 }
 
 export function relatedTools(slug: string, count = 4): Tool[] {
-  return TOOLS.filter((t) => t.slug !== slug).slice(0, count);
+  const mapped = (RELATED_TOOL_SLUGS[slug] ?? [])
+    .map((s) => getTool(s))
+    .filter((t): t is Tool => Boolean(t));
+  if (mapped.length >= count) return mapped.slice(0, count);
+  const seen = new Set([slug, ...mapped.map((t) => t.slug)]);
+  return [...mapped, ...TOOLS.filter((t) => !seen.has(t.slug))].slice(0, count);
 }
 
 const DEFAULT_SITE_URL = "https://nba.shoulin.shop";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).replace(/\/$/, "");
 export const SITE_NAME = "NBA Tools";
+export const SITE_UPDATED = "2026-12-02";
+
+/** Trim a meta description on a clean word boundary instead of mid-word. */
+export function trimDescription(text: string, max = 155): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const lastSpace = cut.lastIndexOf(" ");
+  return `${(lastSpace > 80 ? cut.slice(0, lastSpace) : cut).replace(/[,;:\-—\s]+$/, "")}…`;
+}
 
 // Next.js does not deep-merge openGraph objects between layouts and pages: a
 // page that defines its own openGraph drops the layout's images. Every page

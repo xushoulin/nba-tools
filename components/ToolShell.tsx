@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { relatedTools, SITE_URL } from "@/lib/tools";
 import { guidesForTool } from "@/lib/guides";
+import type { WorkedExample } from "@/lib/tool-content";
 import { DATA_META, SOURCE_URLS } from "@/lib/salary-data";
 
 type Faq = { q: string; a: string };
@@ -14,10 +15,22 @@ type Props = {
   slug: string;
   children: ReactNode;
   steps: Step[];
+  overview: string[];
+  workedExample: WorkedExample;
   faqs: Faq[];
 };
 
-export default function ToolShell({ title, description, icon, slug, children, steps, faqs }: Props) {
+export default function ToolShell({
+  title,
+  description,
+  icon,
+  slug,
+  children,
+  steps,
+  overview,
+  workedExample,
+  faqs,
+}: Props) {
   const related = relatedTools(slug);
   const guides = guidesForTool(slug);
 
@@ -93,6 +106,30 @@ export default function ToolShell({ title, description, icon, slug, children, st
         </div>
       </section>
 
+      {/* Why it matters & worked example */}
+      <section className="mt-12 grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
+        <div className="card p-6">
+          <h2 className="text-xl font-bold text-ink">Why this matters in 2026–27</h2>
+          <div className="mt-3 space-y-3 text-sm leading-relaxed text-gray-600">
+            {overview.map((para) => (
+              <p key={para}>{para}</p>
+            ))}
+          </div>
+        </div>
+        <div className="card border-orange-100 bg-orange-50/40 p-6">
+          <h2 className="text-xl font-bold text-ink">{workedExample.title}</h2>
+          <p className="mt-3 text-sm leading-relaxed text-gray-700">{workedExample.summary}</p>
+          <ul className="mt-4 space-y-2 text-sm leading-relaxed text-gray-700">
+            {workedExample.points.map((point) => (
+              <li key={point} className="flex gap-2">
+                <span aria-hidden className="font-bold text-court">▸</span>
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section id="faq" className="mt-12">
         <h2 className="text-2xl font-bold text-ink">Frequently asked questions</h2>
@@ -130,7 +167,7 @@ export default function ToolShell({ title, description, icon, slug, children, st
             xushoulin
           </a>
           ; see our{" "}
-          <a href="/editorial" className="text-court hover:underline">editorial standards</a> for sources, update cadence and
+          <Link href="/editorial" className="text-court hover:underline">editorial standards</Link> for sources, update cadence and
           how to report a correction.
         </p>
       </section>
