@@ -208,4 +208,11 @@ export function trimDescription(text: string, max = 155): string {
 // Next.js does not deep-merge openGraph objects between layouts and pages: a
 // page that defines its own openGraph drops the layout's images. Every page
 // that sets openGraph must spread OG_IMAGE so the share card is not blank.
-export const OG_IMAGE = [{ url: "/logo-512.png", width: 512, height: 512, alt: `${SITE_NAME} basketball logo` }];
+export const OG_IMAGE = [
+  {
+    url: "/og-card.png",
+    width: 1200,
+    height: 630,
+    alt: `${SITE_NAME} — Free 2026-27 NBA Salary Cap, Trade & Fantasy Calculators`,
+  },
+];

@@ -548,7 +548,7 @@ export default async function PlayerPage({ params }: Params) {
                       className="flex items-center justify-between gap-3 rounded-lg px-2 py-2.5 transition hover:bg-gray-50"
                     >
                       <span className="flex min-w-0 items-center gap-2">
-                        <PlayerAvatar name={c.name} teamAbbr={team.abbr} size={24} />
+                        <PlayerAvatar name={c.name} teamAbbr={c.team.toUpperCase()} size={24} espnId={c.id} />
                         <span className="truncate text-sm font-semibold text-ink">{c.name}</span>
                         <span className="rounded bg-gray-100 px-1.5 py-0.5 text-[10px] font-bold text-gray-500">
                           {c.pos}

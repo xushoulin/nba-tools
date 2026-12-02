@@ -15,7 +15,7 @@ export const guide: Guide = {
   tools: ["salary-cap-calculator", "team-salary-trade-simulator", "luxury-tax-calculator"],
   takeaways: [
     "2026-27 league figures: salary cap $164.961M, luxury tax line $200.428M, first apron $209.015M, second apron $221.686M, minimum payroll $148.465M.",
-    "The cap restricts how a team can *acquire* players, not how much it may pay in total. Nearly every team finishes a season above it.",
+    "The cap restricts how a team can acquire players, not how much it may pay in total. Nearly every team finishes a season above it.",
     "Cap space is not simply cap minus salaries. Free-agent cap holds, empty roster charges, unsigned draft picks and unused exceptions all consume room.",
     "Crossing the first or second apron hard-caps a team at that line for the rest of the league year, which is why teams guard apron room more carefully than cap room.",
   ],

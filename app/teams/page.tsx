@@ -92,12 +92,24 @@ export default function TeamsPage() {
               </div>
             ))}
           </div>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-wrap gap-2.5">
             <Link
               href="/cap-space"
               className="inline-flex items-center gap-2 rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-white transition hover:bg-gray-800"
             >
               View 30-team ranked cap space &amp; apron tracker →
+            </Link>
+            <Link
+              href="/salaries"
+              className="inline-flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-court hover:text-court"
+            >
+              Top 100 player salaries →
+            </Link>
+            <Link
+              href="/expiring-contracts"
+              className="inline-flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-court hover:text-court"
+            >
+              2027 expiring contracts →
             </Link>
           </div>
         </div>

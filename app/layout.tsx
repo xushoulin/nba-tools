@@ -7,7 +7,7 @@ import { AdSenseMeta } from "@/components/ads/AdSense";
 import { AdSenseScript } from "@/components/ads/AdSenseScript";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { RouteTracker } from "@/components/analytics/RouteTracker";
-import { SITE_NAME, SITE_URL } from "@/lib/tools";
+import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/tools";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,11 +21,11 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    images: [{ url: "/logo-512.png", width: 512, height: 512, alt: `${SITE_NAME} basketball logo` }],
+    images: OG_IMAGE,
   },
   twitter: {
-    card: "summary",
-    images: ["/logo-512.png"],
+    card: "summary_large_image",
+    images: ["/og-card.png"],
   },
   robots: { index: true, follow: true },
   icons: {

@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PlayersDirectory, {
+  type DirectoryPlayer,
+  type DirectoryTeamGroup,
+} from "@/components/players/PlayersDirectory";
 import { INITIAL_TEAMS, LEAGUE, SOURCE_URLS } from "@/lib/salary-data";
 import { PLAYER_COUNT, PLAYER_META, PLAYER_PROFILES, type PlayerProfile } from "@/lib/player-profiles";
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/tools";
@@ -11,8 +15,8 @@ export const metadata: Metadata = {
   openGraph: { url: "/players", images: OG_IMAGE },
 };
 
-// Group once at build time so the static page renders 355 descriptive links
-// without any client-side filtering or hidden content.
+const TEAM_BY_ID = new Map(INITIAL_TEAMS.map((t) => [t.id, t]));
+
 const PLAYERS_BY_TEAM = (() => {
   const groups = new Map<string, PlayerProfile[]>();
   for (const player of Object.values(PLAYER_PROFILES)) {
@@ -25,6 +29,38 @@ const PLAYERS_BY_TEAM = (() => {
   }
   return groups;
 })();
+
+const DIRECTORY_GROUPS: DirectoryTeamGroup[] = INITIAL_TEAMS.map((team) => ({
+  id: team.id,
+  abbr: team.abbr,
+  fullName: `${team.city} ${team.name}`,
+  players: (PLAYERS_BY_TEAM.get(team.id) ?? []).map((player) => ({
+    slug: player.slug,
+    name: player.name,
+    pos: player.pos,
+    salary: player.salary,
+    years: player.years,
+    teamId: team.id,
+    teamAbbr: team.abbr,
+    teamName: `${team.city} ${team.name}`,
+  })),
+})).filter((g) => g.players.length > 0);
+
+const ALL_DIRECTORY_PLAYERS: DirectoryPlayer[] = Object.values(PLAYER_PROFILES)
+  .map((player) => {
+    const team = TEAM_BY_ID.get(player.team);
+    return {
+      slug: player.slug,
+      name: player.name,
+      pos: player.pos,
+      salary: player.salary,
+      years: player.years,
+      teamId: player.team,
+      teamAbbr: team?.abbr ?? player.team.toUpperCase(),
+      teamName: team ? `${team.city} ${team.name}` : player.team,
+    };
+  })
+  .sort((a, b) => b.salary - a.salary || a.name.localeCompare(b.name));
 
 export default function PlayersIndex() {
   const url = `${SITE_URL}/players`;
@@ -68,68 +104,26 @@ export default function PlayersIndex() {
         <h1 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">NBA player profiles</h1>
         <p className="mt-4 text-lg leading-relaxed text-gray-700">
           <strong className="text-ink">
-            {PLAYER_COUNT} player profiles, one page per player, grouped here by their {LEAGUE.season} team.
+            {PLAYER_COUNT} player profiles, grouped by their {LEAGUE.season} team or searchable by name, position, and salary.
           </strong>{" "}
-          First, pick a team to see its listed players; then open a profile for the jersey number, career timeline,
-          awards and season-by-season averages. Every profile links back to the source data.
+          Open any profile for jersey numbers, career timelines, awards, and season-by-season averages.
         </p>
         <p className="mt-3 text-sm leading-relaxed text-gray-600">
-          According to {PLAYER_META.source}, retrieved{" "}
-          <time dateTime={PLAYER_META.retrieved}>{PLAYER_META.retrieved}</time>, the biographies, honours and
-          statistics below are point-in-time snapshots. Salary figures come from HoopsHype and are estimates, not
-          official contracts.
+          Biographies, honours, and statistics come from {PLAYER_META.source} (retrieved{" "}
+          <time dateTime={PLAYER_META.retrieved}>{PLAYER_META.retrieved}</time>), paired with {LEAGUE.season} HoopsHype
+          salary snapshots. See also{" "}
+          <Link href="/salaries" className="font-semibold text-court hover:underline">
+            highest-paid players
+          </Link>{" "}
+          and{" "}
+          <Link href="/expiring-contracts" className="font-semibold text-court hover:underline">
+            2027 expiring contracts
+          </Link>
+          .
         </p>
       </header>
 
-      <nav aria-label="Jump to team" className="mt-6 flex flex-wrap gap-2 border-y border-gray-200 py-4">
-        {INITIAL_TEAMS.map((team) => (
-          <a
-            key={team.id}
-            href={`#${team.id}`}
-            className="rounded-md bg-gray-100 px-2 py-1 text-xs font-semibold text-gray-600 hover:bg-orange-50 hover:text-court"
-          >
-            {team.abbr}
-            <span className="sr-only"> {team.city} {team.name}</span>
-          </a>
-        ))}
-      </nav>
-
-      {INITIAL_TEAMS.map((team) => {
-        const players = PLAYERS_BY_TEAM.get(team.id) ?? [];
-        if (players.length === 0) return null;
-        return (
-          <section key={team.id} id={team.id} className="mt-10 scroll-mt-24">
-            <div className="flex flex-wrap items-baseline gap-3">
-              <h2 className="text-xl font-bold text-ink">
-                <Link href={`/teams/${team.id}`} className="hover:text-court">
-                  {team.city} {team.name}
-                </Link>
-              </h2>
-              <span className="text-xs text-gray-500">
-                {players.length} {players.length === 1 ? "player" : "players"}
-              </span>
-            </div>
-            <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-              {players.map((player) => (
-                <li key={player.slug}>
-                  <Link
-                    href={`/players/${player.slug}`}
-                    className="card flex items-center justify-between gap-3 p-3 text-sm transition hover:border-court hover:shadow"
-                  >
-                    <span className="min-w-0">
-                      <strong className="block truncate text-ink">{player.name}</strong>
-                      <span className="text-xs text-gray-500">{player.pos}</span>
-                    </span>
-                    <span className="shrink-0 text-xs font-semibold text-gray-600">
-                      ${player.salary.toFixed(2)}M
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        );
-      })}
+      <PlayersDirectory groups={DIRECTORY_GROUPS} allPlayers={ALL_DIRECTORY_PLAYERS} />
 
       <p className="mt-12 text-xs leading-relaxed text-gray-500">
         Sources: biographies, awards and season stats from{" "}

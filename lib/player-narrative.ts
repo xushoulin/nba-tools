@@ -28,8 +28,10 @@ export type NarrativeSection = {
 };
 
 export type Comparable = {
+  id: number;
   slug: string;
   name: string;
+  team: string;
   pos: string;
   salary: number;
   years: number;
@@ -421,8 +423,10 @@ export function playerNarrative(p: PlayerProfile, team: Team, fullName: string):
     .sort((a, b) => Math.abs(a.salary - p.salary) - Math.abs(b.salary - p.salary))
     .slice(0, 4)
     .map((x) => ({
+      id: x.id,
       slug: x.slug,
       name: x.name,
+      team: x.team,
       pos: x.pos,
       salary: x.salary,
       years: x.years,

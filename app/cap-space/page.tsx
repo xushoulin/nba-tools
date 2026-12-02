@@ -299,6 +299,12 @@ export default function CapSpaceTrackerPage() {
             and multi-contract salary aggregation.
           </p>
           <div className="flex flex-wrap gap-4 pt-1 text-xs font-semibold">
+            <Link href="/salaries" className="text-court hover:underline">
+              Top 100 highest-paid players →
+            </Link>
+            <Link href="/expiring-contracts" className="text-court hover:underline">
+              2027 expiring contracts →
+            </Link>
             <Link href="/trade-proposal-generator" className="text-court hover:underline">
               Find legal trade packages →
             </Link>

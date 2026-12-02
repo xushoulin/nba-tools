@@ -13,6 +13,19 @@ export const metadata: Metadata = {
   openGraph: { url: "/", images: OG_IMAGE },
 };
 
+const FEATURED_GUIDE_SLUGS = [
+  "how-nba-salary-cap-works",
+  "nba-trade-deadline-2027-guide",
+  "nba-apron-rules-explained",
+  "nba-max-contract-supermax-rules",
+  "nba-buyout-market-waivers-explained",
+  "nba-luxury-tax-explained",
+];
+
+const FEATURED_GUIDES = FEATURED_GUIDE_SLUGS.map((slug) => GUIDES.find((g) => g.slug === slug)).filter(
+  (g): g is (typeof GUIDES)[number] => Boolean(g),
+);
+
 const PLAYER_COUNT = allPlayerSlugs().length;
 
 const FAQS = [
@@ -242,8 +255,8 @@ export default function Home() {
               Read all {GUIDES.length} guides →
             </Link>
           </div>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            {GUIDES.slice(0, 4).map((guide) => (
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {FEATURED_GUIDES.map((guide) => (
               <Link
                 key={guide.slug}
                 href={`/guides/${guide.slug}`}
@@ -299,13 +312,25 @@ export default function Home() {
           <div className="flex flex-wrap gap-2">
             <Link
               href="/cap-space"
-              className="rounded-xl border border-gray-200 bg-white px-5 py-2.5 font-semibold text-ink transition hover:border-court hover:text-court"
+              className="rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm font-semibold text-ink transition hover:border-court hover:text-court"
             >
-              Open ranked cap space tracker →
+              Cap space tracker →
+            </Link>
+            <Link
+              href="/salaries"
+              className="rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm font-semibold text-ink transition hover:border-court hover:text-court"
+            >
+              Top 100 salaries →
+            </Link>
+            <Link
+              href="/expiring-contracts"
+              className="rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-sm font-semibold text-ink transition hover:border-court hover:text-court"
+            >
+              2027 expiring contracts →
             </Link>
             <Link
               href="/teams"
-              className="rounded-xl bg-ink px-5 py-2.5 font-semibold text-white transition hover:bg-gray-800"
+              className="rounded-xl bg-ink px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-gray-800"
             >
               Browse all 30 teams →
             </Link>

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function Terms() {
   return (
-    <LegalPage title="Terms of Use" updated="November 2026">
+    <LegalPage title="Terms of Use" updated="December 2026">
       <p>
         By using NBA Tools, you agree to these terms. If you do not agree, please do not use the site.
       </p>

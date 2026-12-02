@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function Disclaimer() {
   return (
-    <LegalPage title="Disclaimer" updated="November 2026">
+    <LegalPage title="Disclaimer" updated="December 2026">
       <p>
         NBA Tools provides free calculators and informational tools for entertainment and general reference. Nothing on this site constitutes financial, legal or professional advice.
       </p>
