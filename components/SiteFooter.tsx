@@ -31,6 +31,7 @@ export default function SiteFooter() {
                 <Link href="/tools" className="hover:text-court">All free tools</Link>
                 <Link href="/guides" className="hover:text-court">Cap &amp; contract guides</Link>
                 <Link href="/teams" className="hover:text-court">All 30 teams</Link>
+                <Link href="/cap-space" className="hover:text-court">2026-27 cap space tracker</Link>
                 <Link href="/players" className="hover:text-court">All player profiles</Link>
                 <Link href="/team-salary-trade-simulator" className="hover:text-court">Trade simulator</Link>
                 <Link href="/schedule" className="hover:text-court">NBA schedule</Link>

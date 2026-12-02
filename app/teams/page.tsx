@@ -92,6 +92,14 @@ export default function TeamsPage() {
               </div>
             ))}
           </div>
+          <div className="mt-6">
+            <Link
+              href="/cap-space"
+              className="inline-flex items-center gap-2 rounded-xl bg-ink px-4 py-2 text-sm font-semibold text-white transition hover:bg-gray-800"
+            >
+              View 30-team ranked cap space &amp; apron tracker →
+            </Link>
+          </div>
         </div>
       </section>
 

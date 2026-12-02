@@ -35,19 +35,27 @@ export function generateStaticParams() {
   return TOOLS.map((t) => ({ slug: t.slug }));
 }
 
+const SEASONAL_SLUGS = new Set([
+  "salary-cap-calculator",
+  "luxury-tax-calculator",
+  "team-salary-trade-simulator",
+  "trade-proposal-generator",
+]);
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const tool = getTool(slug);
   if (!tool) return {};
+  const seoTitle = SEASONAL_SLUGS.has(slug) ? `${tool.title} (2026-27)` : tool.title;
   // Tool descriptions are full on-page copy; search snippets only show ~155
   // characters, so trim the metadata without touching the visible text.
   const description = trimDescription(tool.description, 155);
   return {
-    title: tool.title,
+    title: seoTitle,
     description,
     alternates: { canonical: `/${slug}` },
     openGraph: {
-      title: tool.title,
+      title: seoTitle,
       description,
       url: `/${slug}`,
       type: "website" ,

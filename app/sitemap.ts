@@ -51,6 +51,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
     priority: 0.9,
   };
+  const capSpacePage = {
+    url: `${SITE_URL}/cap-space`,
+    lastModified: dataRetrieved,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  };
   const teamPages = INITIAL_TEAMS.map((t) => ({
     url: `${SITE_URL}/teams/${t.id}`,
     lastModified: dataRetrieved,
@@ -102,6 +108,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     guidesIndex,
     ...guidePages,
     teamsIndex,
+    capSpacePage,
     ...teamPages,
     playersIndex,
     ...playerPages,

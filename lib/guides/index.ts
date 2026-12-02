@@ -6,6 +6,9 @@ import { guide as freeAgency } from "./nba-free-agency-bird-rights";
 import { guide as tradeRules } from "./nba-trade-rules-explained";
 import { guide as draftPicks } from "./nba-draft-pick-trade-rules";
 import { guide as contracts } from "./nba-contract-types-explained";
+import { guide as maxSupermax } from "./nba-max-contract-supermax-rules";
+import { guide as tradeDeadline } from "./nba-trade-deadline-2027-guide";
+import { guide as buyoutWaivers } from "./nba-buyout-market-waivers-explained";
 import { guide as advancedStats } from "./nba-advanced-stats-explained";
 import { guide as fantasy } from "./fantasy-basketball-scoring-systems";
 
@@ -14,7 +17,7 @@ export type { Guide, Section, Block } from "./types";
 /**
  * Display order follows the order a reader should learn the system:
  * the cap, then the tax, then the aprons, then the mechanisms that spend
- * that money, then the analytical layer.
+ * and move that money, then the analytical layer.
  */
 export const GUIDES: Guide[] = [
   salaryCap,
@@ -22,8 +25,11 @@ export const GUIDES: Guide[] = [
   apron,
   freeAgency,
   tradeRules,
+  tradeDeadline,
   draftPicks,
   contracts,
+  maxSupermax,
+  buyoutWaivers,
   advancedStats,
   fantasy,
 ];

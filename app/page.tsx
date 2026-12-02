@@ -296,12 +296,20 @@ export default function Home() {
               </tbody>
             </table>
           </div>
-          <Link
-            href="/teams"
-            className="rounded-xl bg-ink px-5 py-2.5 font-semibold text-white transition hover:bg-gray-800"
-          >
-            Browse all 30 teams →
-          </Link>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href="/cap-space"
+              className="rounded-xl border border-gray-200 bg-white px-5 py-2.5 font-semibold text-ink transition hover:border-court hover:text-court"
+            >
+              Open ranked cap space tracker →
+            </Link>
+            <Link
+              href="/teams"
+              className="rounded-xl bg-ink px-5 py-2.5 font-semibold text-white transition hover:bg-gray-800"
+            >
+              Browse all 30 teams →
+            </Link>
+          </div>
         </div>
 
         <div className="mt-8 grid grid-cols-5 gap-3 sm:grid-cols-10">

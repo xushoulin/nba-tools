@@ -47,9 +47,16 @@ const GROUPS: { heading: string; note: string; slugs: string[] }[] = [
     ],
   },
   {
-    heading: "Building a roster: trades, picks and contracts",
-    note: "The mechanisms that turn payroll into a team, and the rules that block the obvious move.",
-    slugs: ["nba-trade-rules-explained", "nba-draft-pick-trade-rules", "nba-contract-types-explained"],
+    heading: "Building & reshaping a roster: trades, max deals & buyouts",
+    note: "The mechanisms that turn payroll into a team, and the rules that govern deadlines, max tiers, and waivers.",
+    slugs: [
+      "nba-trade-rules-explained",
+      "nba-trade-deadline-2027-guide",
+      "nba-draft-pick-trade-rules",
+      "nba-contract-types-explained",
+      "nba-max-contract-supermax-rules",
+      "nba-buyout-market-waivers-explained",
+    ],
   },
   {
     heading: "Reading the numbers: stats and fantasy",
@@ -79,10 +86,10 @@ export default function GuidesIndex() {
           NBA salary cap, trade and stats guides
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-gray-700">
-          Nine plain-English explainers on how NBA money actually works: the soft cap and its exceptions, the
-          luxury tax bracket maths, the first and second aprons, Bird rights and cap holds, the five checks every
-          trade must pass, draft-pick rules, contract types, advanced stats and fantasy scoring. All figures are
-          the official 2026-27 thresholds.
+          {GUIDES.length} plain-English explainers on how NBA money actually works: the soft cap and its exceptions, the
+          luxury tax bracket maths, the first and second aprons, Bird rights and cap holds, trade deadline rules, max
+          &amp; supermax tiers, buyouts &amp; waivers, draft-pick rules, contract types, advanced stats and fantasy
+          scoring. All figures use the official 2026-27 thresholds.
         </p>
         <ul className="mt-6 flex flex-wrap gap-2 text-xs font-semibold text-gray-600">
           {["$164.961M cap", "$200.428M tax line", "$209.015M first apron", "$221.686M second apron"].map((chip) => (
@@ -149,11 +156,12 @@ export default function GuidesIndex() {
 
       <section className="mt-10">
         <h2 className="text-xl font-bold text-ink">Try the calculators</h2>
-        <div className="mt-4 grid gap-3 sm:grid-cols-3">
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
             ["salary-cap-calculator", "💰", "Salary Cap Calculator"],
             ["luxury-tax-calculator", "🧾", "Luxury Tax Calculator"],
             ["team-salary-trade-simulator", "💼", "Salary & Trade Simulator"],
+            ["cap-space", "📊", "2026-27 Cap Space Tracker"],
           ].map(([slug, icon, name]) => (
             <Link
               key={slug}

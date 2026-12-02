@@ -5,6 +5,7 @@ const NAV_ITEMS = [
   { href: "/tools", label: "Tools" },
   { href: "/guides", label: "Guides" },
   { href: "/teams", label: "Teams" },
+  { href: "/cap-space", label: "Cap Space" },
   { href: "/players", label: "Players" },
   { href: "/schedule", label: "Schedule" },
   { href: "/news", label: "News" },

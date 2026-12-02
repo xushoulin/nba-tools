@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!team) return {};
   const s = teamSummary(team);
   const full = `${team.city} ${team.name}`;
-  const title = `${full} Salary Cap, Payroll & Roster`;
+  const title = `${full} Salary Cap, Payroll & Roster (${LEAGUE.season})`;
   const description = trimDescription(
     `${full} ${LEAGUE.season} payroll: $${s.official.toFixed(1)}M cap hit, $${Math.abs(s.capDelta).toFixed(1)}M ${s.capDelta > 0 ? "over" : "under"} the $${LEAGUE.salaryCap.toFixed(1)}M cap (${STATUS_LABEL[s.status]}). Full roster salaries, contract length and remaining value.`,
     155,
