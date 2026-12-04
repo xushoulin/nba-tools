@@ -154,6 +154,9 @@ export default function ToolsIndexPage() {
           <Link href="/guides" className="hover:underline">
             Cap &amp; contract guides →
           </Link>
+          <Link href="/glossary" className="hover:underline">
+            NBA glossary →
+          </Link>
           <Link href="/news" className="hover:underline">
             Daily NBA news →
           </Link>

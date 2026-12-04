@@ -98,6 +98,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.8,
   };
+  const glossaryPage = {
+    url: `${SITE_URL}/glossary`,
+    lastModified: siteUpdated,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  };
   const guidePages = GUIDES.map((g) => ({
     url: `${SITE_URL}/guides/${g.slug}`,
     lastModified: new Date(`${g.updated}T00:00:00Z`),
@@ -118,6 +124,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     toolsIndex,
     ...tools,
     guidesIndex,
+    glossaryPage,
     ...guidePages,
     teamsIndex,
     capSpacePage,

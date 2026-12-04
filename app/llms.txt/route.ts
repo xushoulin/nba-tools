@@ -45,6 +45,7 @@ ${GUIDES.map((g) => `- ${g.title}: ${SITE_URL}/guides/${g.slug}`).join("\n")}
 - Home: ${SITE_URL}/
 - All free tools: ${SITE_URL}/tools
 - All guides: ${SITE_URL}/guides
+- NBA glossary: ${SITE_URL}/glossary
 - Team index: ${SITE_URL}/teams
 - 2026-27 NBA Cap Space Tracker (30 teams): ${SITE_URL}/cap-space
 - 2026-27 Highest-Paid Players (Top 100): ${SITE_URL}/salaries
