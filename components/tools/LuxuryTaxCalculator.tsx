@@ -2,31 +2,10 @@
 
 import { useState } from "react";
 import { LEAGUE } from "@/lib/salary-data";
+import { TAX_BRACKETS, computeLuxuryTax } from "@/lib/luxury-tax";
 
 const TAX_LINE = LEAGUE.luxuryTax; // 2026-27 official
 
-// Progressive tax brackets: [over-amount start, over-amount end, rate per $1M over]
-// First-time taxpayer rates; repeat taxpayer adds the surcharge.
-const BRACKETS = [
-  { upTo: 5, rate: 1.5, repeat: 2.0 },
-  { upTo: 10, rate: 1.75, repeat: 2.25 },
-  { upTo: 15, rate: 2.5, repeat: 3.0 },
-  { upTo: 20, rate: 3.25, repeat: 3.75 },
-  { upTo: Infinity, rate: 3.75, repeat: 4.25 },
-];
-
-function computeTax(over: number, repeat: boolean) {
-  let tax = 0;
-  let lower = 0;
-  for (const b of BRACKETS) {
-    if (over <= lower) break;
-    const upper = Math.min(over, b.upTo);
-    const width = upper - lower;
-    tax += width * (repeat ? b.repeat : b.rate);
-    lower = b.upTo;
-  }
-  return tax;
-}
 
 export default function LuxuryTaxCalculator() {
   const [salary, setSalary] = useState("195");
@@ -36,7 +15,7 @@ export default function LuxuryTaxCalculator() {
   const salaryNum = parseFloat(salary) || 0;
   const lineNum = parseFloat(taxLine) || 0;
   const over = Math.max(0, salaryNum - lineNum);
-  const tax = computeTax(over, repeat);
+  const tax = computeLuxuryTax(over, repeat);
   const effectiveRate = over > 0 ? (tax / over) * 100 : 0;
 
   return (
@@ -81,8 +60,8 @@ export default function LuxuryTaxCalculator() {
             <div className="mt-4">
               <div className="mb-2 text-xs font-semibold text-gray-600">Bracket breakdown</div>
               <div className="space-y-1 text-xs text-gray-600">
-                {BRACKETS.map((b, i) => {
-                  const lower = i === 0 ? 0 : BRACKETS[i - 1].upTo;
+                {TAX_BRACKETS.map((b, i) => {
+                  const lower = i === 0 ? 0 : TAX_BRACKETS[i - 1].upTo;
                   const applied = Math.max(0, Math.min(over, b.upTo) - lower);
                   if (applied <= 0) return null;
                   const cost = applied * (repeat ? b.repeat : b.rate);

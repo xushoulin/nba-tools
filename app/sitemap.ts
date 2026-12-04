@@ -82,6 +82,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
     priority: 0.9,
   };
+  const taxBillsPage = {
+    url: `${SITE_URL}/tax-bills`,
+    lastModified: dataRetrieved,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  };
   const playerPages = allPlayerSlugs()
     .filter((slug) => (PLAYER_PROFILES[slug]?.seasons.length ?? 0) > 0)
     .map((slug) => ({
@@ -130,6 +136,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     capSpacePage,
     salariesPage,
     expiringPage,
+    taxBillsPage,
     ...teamPages,
     playersIndex,
     ...playerPages,

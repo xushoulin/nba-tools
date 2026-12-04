@@ -50,6 +50,7 @@ ${GUIDES.map((g) => `- ${g.title}: ${SITE_URL}/guides/${g.slug}`).join("\n")}
 - 2026-27 NBA Cap Space Tracker (30 teams): ${SITE_URL}/cap-space
 - 2026-27 Highest-Paid Players (Top 100): ${SITE_URL}/salaries
 - 2027 Expiring Contracts & Free Agents: ${SITE_URL}/expiring-contracts
+- 2026-27 Luxury Tax Bills (30 teams): ${SITE_URL}/tax-bills
 - All player profiles: ${SITE_URL}/players
 - NBA schedule hub: ${SITE_URL}/schedule
 - About: ${SITE_URL}/about
