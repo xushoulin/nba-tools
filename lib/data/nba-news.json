@@ -4,16 +4,236 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-04T19:32:28.411Z",
+  "generatedAt": "2026-12-05T19:01:36.225Z",
   "count": 180,
   "items": [
+    {
+      "id": "50689282",
+      "slug": "hawks-lu-dort-exits-nba-cup-quarterfinal-win-with-left-shoulder-contusio-50689282",
+      "title": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+      "summary": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's win over Philadelphia in the NBA Cup quarterfinals.",
+      "published": "2026-12-05T17:23:02.000Z",
+      "updated": "2026-12-05T17:23:02.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1205/r1755778_600x400_3-2.jpg",
+        "alt": "Lu Dort  [600x400]",
+        "credit": "Erik S. Lesser/AP"
+      },
+      "teams": [
+        "Atlanta Hawks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50690040",
+      "slug": "hawks-end-sixers-perfect-run-in-clutch-games-advance-to-nba-cup-semifina-50690040",
+      "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+      "summary": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game and advance to the NBA Cup semifinals.",
+      "published": "2026-12-05T17:22:42.000Z",
+      "updated": "2026-12-05T17:22:42.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1205/r1755794_600x400_3-2.jpg",
+        "alt": "Aaron Wiggins [600x400]",
+        "credit": "Jordan Godfree/Imagn Images"
+      },
+      "teams": [
+        "Philadelphia 76ers",
+        "Atlanta Hawks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50690481",
+      "slug": "victor-wembanyama-calls-spurs-starting-five-nbas-best-after-scoring-40-i-50690481",
+      "title": "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+      "summary": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+      "published": "2026-12-05T16:56:27.000Z",
+      "updated": "2026-12-05T16:56:27.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+      "author": "Tim MacMahon",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1205/r1755799_600x400_3-2.jpg",
+        "alt": "Victor Wembanyama [600x400]",
+        "credit": "Photo by Brian Babineau/NBAE via Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50687095",
+      "slug": "stephen-curry-back-at-warriors-practice-as-he-nears-return-50687095",
+      "title": "Stephen Curry back at Warriors practice as he nears return",
+      "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
+      "published": "2026-12-05T13:23:35.000Z",
+      "updated": "2026-12-05T13:23:35.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg",
+        "alt": "Stephen Curry",
+        "credit": "Ezra Shaw/Getty Images"
+      },
+      "teams": [
+        "Golden State Warriors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50690070",
+      "slug": "wembanyama-scores-40-to-lead-the-spurs-to-a-129-122-win-over-the-maveric-50690070",
+      "title": "Wembanyama scores 40 to lead the Spurs to a 129-122 win over the Mavericks in NBA Cup quarterfinals",
+      "summary": "Victor Wembanyama had 40 points, six rebounds and two blocks and Dylan Harper had 31 points as the San Antonio Spurs beat the Dallas Mavericks 129-122 in an NBA Cup quarterfinals game Friday night.",
+      "published": "2026-12-05T07:16:36.000Z",
+      "updated": "2026-12-05T07:16:36.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909451",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Dallas Mavericks",
+        "San Antonio Spurs"
+      ],
+      "matchup": "San Antonio Spurs @ Dallas Mavericks"
+    },
+    {
+      "id": "49577473",
+      "slug": "2026-nba-cup-schedule-scores-quarterfinal-matchups-and-updates-49577473",
+      "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
+      "published": "2026-12-05T07:12:17.000Z",
+      "updated": "2026-12-05T07:12:17.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1205/r1755792_608x342_16-9.jpg",
+        "alt": "wemby [608x342]",
+        "credit": "AP Photo/LM Otero"
+      },
+      "teams": [
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Dallas Mavericks",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Philadelphia 76ers",
+        "Portland Trail Blazers",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50687378",
+      "slug": "pistons-cade-cunningham-ruled-out-for-nba-cup-game-vs-celtics-50687378",
+      "title": "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+      "summary": "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy.",
+      "published": "2026-12-05T05:49:51.000Z",
+      "updated": "2026-12-05T05:49:51.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1204/r1755690_600x400_3-2.jpg",
+        "alt": "Cade Cunningham [600x400]",
+        "credit": "Gregory Shamus/Getty Images"
+      },
+      "teams": [
+        "Detroit Pistons"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50688930",
+      "slug": "wiggins-scores-18-in-fourth-quarter-spoils-lebrons-28-as-hawks-beat-76er-50688930",
+      "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
+      "summary": "Aaron Wiggins scored all 18 of his points in the fourth quarter to lead the Atlanta Hawks to a 107-98 win over the Philadelphia 76ers in the quarterfinals of the NBA Cup on Friday night.",
+      "published": "2026-12-05T05:48:32.000Z",
+      "updated": "2026-12-05T05:48:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909450",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Atlanta Hawks",
+        "Philadelphia 76ers"
+      ],
+      "matchup": "Philadelphia 76ers @ Atlanta Hawks"
+    },
+    {
+      "id": "50688056",
+      "slug": "trail-blazers-president-of-business-operations-dewayne-hankins-to-step-d-50688056",
+      "title": "Trail Blazers president of business operations Dewayne Hankins to step down",
+      "summary": "Portland Trail Blazers president of business operations Dewayne Hankins is leaving the team at the end of the year.",
+      "published": "2026-12-05T01:34:53.000Z",
+      "updated": "2026-12-05T01:34:53.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50688056/portland-trail-blazers-president-business-operations-dewayne-hankins-stepping-end-year",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1205/r1755741_600x400_3-2.jpg",
+        "alt": "Dewayne Hankins [600x400]",
+        "credit": "Craig Mitchelldyer/AP"
+      },
+      "teams": [
+        "Portland Trail Blazers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50687617",
+      "slug": "tight-ankle-kept-kings-g-monk-from-entering-christies-penultimate-game-a-50687617",
+      "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
+      "summary": "In speaking with reporters Friday, Kings guard Malik Monk credited a tight ankle for his not entering Monday's game against the Pelicans when Doug Christie asked him to, a scene that occurred the same week the coach was fired.",
+      "published": "2026-12-05T00:32:02.000Z",
+      "updated": "2026-12-05T00:32:02.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
+      "author": "Anthony Gharib",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1204/r1755697_600x600_1-1.jpg",
+        "alt": "Malik Monk [600x600]",
+        "credit": "Associated Press"
+      },
+      "teams": [
+        "Sacramento Kings"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "published": "2026-12-04T20:43:36.000Z",
+      "updated": "2026-12-04T20:43:36.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
+        "alt": "250429 Christie [608x342] - Copy",
+        "credit": "Eakin Howard/Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
     {
       "id": "50686106",
       "slug": "pacers-quenton-jackson-out-10-12-weeks-with-foot-fracture-50686106",
       "title": "Pacers' Quenton Jackson out 10-12 weeks with foot fracture",
       "summary": "Pacers guard Quenton Jackson is expected to miss 10-12 weeks after suffering a Jones fracture in his left foot.",
-      "published": "2026-12-04T19:21:21.000Z",
-      "updated": "2026-12-04T19:21:21.000Z",
+      "published": "2026-12-04T19:34:51.000Z",
+      "updated": "2026-12-04T19:34:51.000Z",
       "kind": "HeadlineNews",
       "url": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture",
       "author": null,
@@ -66,24 +286,6 @@
         "Butler Bulldogs",
         "Butler University"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "published": "2026-12-04T16:05:08.000Z",
-      "updated": "2026-12-04T16:05:08.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
-        "alt": "250429 Christie [608x342] - Copy",
-        "credit": "Eakin Howard/Getty Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
@@ -1980,33 +2182,6 @@
       "matchup": null
     },
     {
-      "id": "49577473",
-      "slug": "2026-nba-cup-schedule-scores-quarterfinal-matchups-and-updates-49577473",
-      "title": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-      "published": "2026-11-28T11:23:11.000Z",
-      "updated": "2026-11-28T11:23:11.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1128/r1752340_1296x729_16-9.jpg",
-        "alt": "Victor Wembanyama",
-        "credit": "Michael Gonzales/NBAE via Getty Images"
-      },
-      "teams": [
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Dallas Mavericks",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Philadelphia 76ers",
-        "Portland Trail Blazers",
-        "San Antonio Spurs"
-      ],
-      "matchup": null
-    },
-    {
       "id": "50619134",
       "slug": "spurs-ride-second-half-surge-to-earn-spot-in-nba-cup-knockout-round-with-50619134",
       "title": "Spurs ride second-half surge to earn spot in NBA Cup knockout round with 99-96 victory over Lakers",
@@ -3315,168 +3490,6 @@
         "Indiana Pacers"
       ],
       "matchup": "Indiana Pacers @ New York Knicks"
-    },
-    {
-      "id": "50569206",
-      "slug": "jokics-triple-double-murrays-45-points-lead-nuggets-to-151-145-overtime-50569206",
-      "title": "Jokic's triple-double, Murray's 45 points lead Nuggets to 151-145 overtime win over Bulls",
-      "summary": "Nikola Jokic had 37 points, 18 rebounds and 11 assists for the 202nd triple double of his career, Jamal Murray scored eight of his season-high 45 points in overtime, and the Denver Nuggets held off the Chicago Bulls 151-145 on Sunday night.",
-      "published": "2026-11-23T03:15:33.000Z",
-      "updated": "2026-11-23T03:15:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910032",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Chicago Bulls",
-        "Denver Nuggets"
-      ],
-      "matchup": "Denver Nuggets @ Chicago Bulls"
-    },
-    {
-      "id": "50569015",
-      "slug": "cooper-flagg-saves-mavericks-with-late-free-throws-to-hold-off-jazz-come-50569015",
-      "title": "Cooper Flagg saves Mavericks with late free throws to hold off Jazz comeback in 116-114 win",
-      "summary": "Cooper Flagg scored 28 points and made the game-winning free throws with 3.7 seconds left to lift the Dallas Mavericks over the Utah Jazz 116-114 after they squandered an 18-point lead in the fourth quarter on Sunday night.",
-      "published": "2026-11-23T02:57:32.000Z",
-      "updated": "2026-11-23T02:57:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910033",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Utah Jazz",
-        "Dallas Mavericks"
-      ],
-      "matchup": "Dallas Mavericks @ Utah Jazz"
-    },
-    {
-      "id": "50567550",
-      "slug": "klay-thompson-blows-out-shoe-in-heats-win-over-thunder-50567550",
-      "title": "Klay Thompson blows out shoe in Heat's win over Thunder",
-      "summary": "Klay Thompson blew out part of a shoe while defending a fast break in the Heat's game against the Thunder on Sunday night.",
-      "published": "2026-11-23T02:57:25.000Z",
-      "updated": "2026-11-23T02:57:25.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50567550/klay-thompson-blows-shoe-heat-thunder",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1123/r1749941_2_600x400_3-2.jpg",
-        "alt": "261122 Klay Thompson [600x400]",
-        "credit": "Eric Espada/NBAE via Getty Images"
-      },
-      "teams": [
-        "Miami Heat"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50568810",
-      "slug": "wizards-rout-the-magic-116-96-to-win-their-3rd-straight-following-an-8-g-50568810",
-      "title": "Wizards rout the Magic 116-96 to win their 3rd straight following an 8-game skid",
-      "summary": "Kyshawn George scored 24 points and Anthony Davis added 22 to lead the Washington Wizards to their third straight victory, 116-96 over the Orlando Magic on Sunday night.",
-      "published": "2026-11-23T02:33:32.000Z",
-      "updated": "2026-11-23T02:33:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910031",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Washington Wizards",
-        "Orlando Magic"
-      ],
-      "matchup": "Orlando Magic @ Washington Wizards"
-    },
-    {
-      "id": "50568357",
-      "slug": "adebayo-gets-triple-double-heat-without-giannis-top-thunder-without-sga-50568357",
-      "title": "Adebayo gets triple-double, Heat (without Giannis) top Thunder (without SGA) for 7th straight win",
-      "summary": "Bam Adebayo scored 24 points and had a triple-double, Pelle Larsson scored 21 and the shorthanded Miami Heat beat the very shorthanded Oklahoma City Thunder 123-113 on Sunday night to push their winning streak to seven games.",
-      "published": "2026-11-23T01:42:41.000Z",
-      "updated": "2026-11-23T01:42:41.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910030",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Miami Heat",
-        "Oklahoma City Thunder"
-      ],
-      "matchup": "Oklahoma City Thunder @ Miami Heat"
-    },
-    {
-      "id": "50564049",
-      "slug": "bulls-g-norman-powell-sidelined-by-mild-hamstring-injury-50564049",
-      "title": "Bulls G Norman Powell sidelined by mild hamstring injury",
-      "summary": "Bulls guard Norman Powell was ruled out against the Nuggets and will be reevaluated later in the week because of a mild right hamstring strain.",
-      "published": "2026-11-22T23:43:58.000Z",
-      "updated": "2026-11-22T23:43:58.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50564049/bulls-g-norman-powell-sidelined-mild-hamstring-injury",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1122/r1749738_1296x729_16-9.jpg",
-        "alt": "261009 Norman Powell photo [1296x729]",
-        "credit": "Jeff Haynes/NBAE via Getty Images"
-      },
-      "teams": [
-        "Chicago Bulls"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50566635",
-      "slug": "alexander-walker-has-27-points-as-hawks-roll-to-107-97-win-over-pistons-50566635",
-      "title": "Alexander-Walker has 27 points as Hawks roll to 107-97 win over Pistons in off game for Cunningham",
-      "summary": "Nickeil Alexander-Walker scored 27 points, Atlanta opened the fourth quarter with an 18-0 run, and the Hawks beat the Detroit Pistons 107-97 on Sunday as Cade Cunningham was held to a season-low five points.",
-      "published": "2026-11-22T23:12:32.000Z",
-      "updated": "2026-11-22T23:12:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910029",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Atlanta Hawks",
-        "Detroit Pistons"
-      ],
-      "matchup": "Detroit Pistons @ Atlanta Hawks"
-    },
-    {
-      "id": "50559763",
-      "slug": "wembanyama-makes-history-in-18-minutes-finishes-game-with-50-points-50559763",
-      "title": "Wembanyama makes history in 18 minutes, finishes game with 50 points",
-      "summary": "Victor Wembanyama had his third career 50-point outing during a win over the Pelicans to go along with 19 rebounds, five blocks and four steals.",
-      "published": "2026-11-22T14:30:05.000Z",
-      "updated": "2026-11-22T14:30:05.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50559763/victor-wembanyama-shows-50-point-5-block-performance",
-      "author": "Michael C. Wright",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1122/r1749474_600x400_3-2.jpg",
-        "alt": "Victor Wembanyama [600x400]",
-        "credit": "Daniel Dunn-Imagn Images"
-      },
-      "teams": [
-        "San Antonio Spurs"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50559812",
-      "slug": "murrays-putback-with-5-seconds-left-lifts-kings-to-97-96-win-over-celtic-50559812",
-      "title": "Murray's putback with 5 seconds left lifts Kings to 97-96 win over Celtics, ending 8-game skid",
-      "summary": "Keegan Murray's putback over three defenders with 5 seconds left lifted the Sacramento Kings to a 97-96 victory over the Boston Celtics on Saturday night.",
-      "published": "2026-11-22T07:01:33.000Z",
-      "updated": "2026-11-22T07:01:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910028",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Sacramento Kings",
-        "Boston Celtics"
-      ],
-      "matchup": "Boston Celtics @ Sacramento Kings"
     }
   ]
 }
