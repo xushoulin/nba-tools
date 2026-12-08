@@ -4,36 +4,317 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-08T00:14:28.133Z",
+  "generatedAt": "2026-12-08T22:10:34.314Z",
   "count": 180,
   "items": [
     {
-      "id": "50716443",
-      "slug": "knicks-owner-dolan-gives-trump-championship-ring-staffers-still-waiting-50716443",
-      "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
-      "summary": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
-      "published": "2026-12-08T00:04:56.000Z",
-      "updated": "2026-12-08T00:04:56.000Z",
+      "id": "50721156",
+      "slug": "sources-nancy-walton-laurie-group-favorite-to-win-bid-for-nbas-las-vegas-50721156",
+      "title": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
+      "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+      "published": "2026-12-08T21:48:34.000Z",
+      "updated": "2026-12-08T21:48:34.000Z",
       "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-      "author": "Vincent Goodwill",
+      "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+      "author": "Shams Charania",
       "image": {
-        "url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
-        "alt": "Donald Trump, James Dolan",
-        "credit": "Nathan Howard/Reuters via Imagn Images"
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
+        "alt": "Las Vegas [600x400]",
+        "credit": "Photo by Joe Raedle/Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50723732",
+      "slug": "continuance-in-jeanie-buss-lawsuit-against-siblings-in-lakers-sale-50723732",
+      "title": "Continuance in Jeanie Buss lawsuit against siblings in Lakers sale",
+      "summary": "On Tuesday morning, Judge Lynn Healey Scaduto of the Superior Court of Los Angeles County ordered a continuance of hearing for Jeanie Buss' lawsuit against her siblings for voting to sell the Buss family trust's interest in the team without her consent.",
+      "published": "2026-12-08T21:36:19.000Z",
+      "updated": "2026-12-08T21:36:19.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50723732/buss-siblings-agree-sell-lakers-stake-amid-suit",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1016/r1731443_600x400_3-2.jpg",
+        "alt": "Jeanie Buss [600x400]",
+        "credit": "EPA/CHRIS TORRES"
       },
       "teams": [
-        "New York Knicks"
+        "Los Angeles Lakers"
       ],
       "matchup": null
     },
     {
+      "id": "50700327",
+      "slug": "shams-inside-pass-nba-buzz-on-anthony-davis-pelicans-expansion-trades-50700327",
+      "title": "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades",
+      "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
+      "published": "2026-12-08T20:45:39.000Z",
+      "updated": "2026-12-08T20:45:39.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+      "author": "Shams Charania",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1204/nba-charania-inside-pass_fc_16x9.jpg",
+        "alt": "Trey Murphy, Anthony Davis, III Domantas Sabonis",
+        "credit": "Illustration by ESPN"
+      },
+      "teams": [
+        "Washington Wizards",
+        "Golden State Warriors",
+        "Toronto Raptors",
+        "Atlanta Hawks",
+        "LA Clippers",
+        "New Orleans Pelicans",
+        "Sacramento Kings",
+        "Milwaukee Bucks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50723633",
+      "slug": "grizzlies-leading-scorer-ty-jerome-hamstring-to-miss-nba-cup-semi-vs-spu-50723633",
+      "title": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
+      "summary": "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.",
+      "published": "2026-12-08T18:43:13.000Z",
+      "updated": "2026-12-08T18:43:13.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
+      "author": "Anthony Gharib",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1104/r1741065_600x400_3-2.jpg",
+        "alt": "Ty Jerome #2 of the Memphis Grizzlies brings the ball up the court during the game against the Sacramento Kings on October 25, 2026 at Golden 1 Center in Sacramento, California.",
+        "credit": "Rocky Widner/NBAE via Getty Images"
+      },
+      "teams": [
+        "Memphis Grizzlies"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "published": "2026-12-08T17:40:59.000Z",
+      "updated": "2026-12-08T17:40:59.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
+        "alt": "Anthony Davis of the Washington Wizards looks on during the game against the Memphis Grizzlies on Nov. 16, 2026, at Capital One Arena in Washington, DC.",
+        "credit": "Photo by Kenny Giarla/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50710083",
+      "slug": "the-nba-impact-if-chris-paul-had-joined-the-lakers-15-years-later-50710083",
+      "title": "The NBA impact if Chris Paul had joined the Lakers, 15 years later",
+      "summary": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.",
+      "published": "2026-12-08T14:17:08.000Z",
+      "updated": "2026-12-08T14:17:08.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
+      "author": "Zach Kram",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1207/nba_cp3_lakers_alternate_history_cr_16x9_608x342.jpg",
+        "alt": "Kobe Bryant and Chris Paul",
+        "credit": "ESPN"
+      },
+      "teams": [
+        "Golden State Warriors",
+        "New Orleans Pelicans",
+        "Los Angeles Lakers",
+        "LA Clippers",
+        "Houston Rockets",
+        "Oklahoma City Thunder"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50720165",
+      "slug": "draymond-green-reflecting-on-incident-with-jordan-poole-says-he-was-wron-50720165",
+      "title": "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
+      "summary": "Former Warriors teammates Draymond Green and Jordan Poole shared a postgame hug Monday night, with Green later acknowledging the \"hurt\" he still feels about the disintegration of their relationship after he punched Poole during a 2022 practice.",
+      "published": "2026-12-08T07:53:04.000Z",
+      "updated": "2026-12-08T07:53:04.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50720165/after-postgame-game-hug-jordan-poole-draymond-green-reflects-situation-says-was-immature-one",
+      "author": "Anthony Slater",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757161_600x400_3-2.jpg",
+        "alt": "Draymond Green, Jordan Poole  [600x400]",
+        "credit": "Ezra Shaw/Getty Images"
+      },
+      "teams": [
+        "Golden State Warriors",
+        "New Orleans Pelicans"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50717780",
+      "slug": "nba-disputes-jontay-porters-claims-that-league-knew-about-gambling-addic-50717780",
+      "title": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
+      "summary": "The NBA disputes Jontay Porter's claims that it knew about his gambling addiction before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN that Porter \"violated the NBA's most fundamental integrity rule.\"",
+      "published": "2026-12-08T06:35:04.000Z",
+      "updated": "2026-12-08T06:35:04.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling",
+      "author": "David Purdum",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
+        "alt": "Jontay Porter [600x600]",
+        "credit": "Associated Press"
+      },
+      "teams": [
+        "Toronto Raptors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50719655",
+      "slug": "curry-national-treasure-returns-from-9-game-absence-nets-47-in-warriors-50719655",
+      "title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+      "summary": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
+      "published": "2026-12-08T06:34:45.000Z",
+      "updated": "2026-12-08T06:34:45.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
+      "author": "Anthony Slater",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
+        "alt": "Stephen Curry [600x600]",
+        "credit": "Getty Images"
+      },
+      "teams": [
+        "Golden State Warriors",
+        "New Orleans Pelicans"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50719275",
+      "slug": "scottie-barnes-ties-raptors-record-with-54-points-in-win-50719275",
+      "title": "Scottie Barnes ties Raptors' record with 54 points in win",
+      "summary": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
+      "published": "2026-12-08T05:41:12.000Z",
+      "updated": "2026-12-08T05:41:12.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757121_600x400_3-2.jpg",
+        "alt": "Scottie Barnes [600x400]",
+        "credit": "Nick Turchiaro-Imagn Images"
+      },
+      "teams": [
+        "Toronto Raptors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50717835",
+      "slug": "bulls-without-josh-giddey-vs-nets-due-to-hamstring-50717835",
+      "title": "Bulls without Josh Giddey vs. Nets due to hamstring",
+      "summary": "Bulls guard Josh Giddey sat out Monday night's game against the Nets because of a sore right hamstring.",
+      "published": "2026-12-08T05:27:50.000Z",
+      "updated": "2026-12-08T05:27:50.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50717835/bulls-josh-giddey-vs-nets-due-hamstring",
+      "author": "Jamal Collier",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1019/r1733106_600x600_1-1.jpg",
+        "alt": "Josh Giddey [600x600]",
+        "credit": "Tyler McFarland/Getty Images"
+      },
+      "teams": [
+        "Chicago Bulls"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50719313",
+      "slug": "sources-buss-family-expected-to-sell-lakers-stake-to-josh-kushner-bob-ig-50719313",
+      "title": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
+      "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA formalizes the transaction.",
+      "published": "2026-12-08T05:17:30.000Z",
+      "updated": "2026-12-08T05:17:30.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
+      "author": "Shams Charania and Ramona Shelburne",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757134_600x400_3-2.jpg",
+        "alt": "Bob Iger, Jeanie Buss and Joshua Kushner [600x400]",
+        "credit": "Allen Berezovsky/Getty Images"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50719186",
+      "slug": "scottie-barnes-equals-raptors-record-with-career-high-54-points-in-117-1-50719186",
+      "title": "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets",
+      "summary": "Scottie Barnes matched a Toronto record with 54 points and the Raptors beat Charlotte 117-111 on Monday night, handing the struggling Hornets their ninth straight road loss.",
+      "published": "2026-12-08T04:35:47.000Z",
+      "updated": "2026-12-08T04:35:47.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937104",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Toronto Raptors",
+        "Charlotte Hornets"
+      ],
+      "matchup": "Charlotte Hornets @ Toronto Raptors"
+    },
+    {
+      "id": "50719452",
+      "slug": "stephen-curry-scores-47-in-his-return-from-injury-and-the-warriors-hold-50719452",
+      "title": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
+      "summary": "Stephen Curry scored 47 points in his return from a nine-game absence, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 on Monday night.",
+      "published": "2026-12-08T04:14:48.000Z",
+      "updated": "2026-12-08T04:14:48.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937106",
+      "author": null,
+      "image": null,
+      "teams": [
+        "New Orleans Pelicans",
+        "Golden State Warriors"
+      ],
+      "matchup": "Golden State Warriors @ New Orleans Pelicans"
+    },
+    {
+      "id": "50719118",
+      "slug": "nets-win-consecutive-games-for-first-time-this-season-with-118-91-victor-50719118",
+      "title": "Nets win consecutive games for first time this season with 118-91 victory over Bulls",
+      "summary": "Julius Randle scored 24 points and the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls on Monday night, winning consecutive games for the first time this season.",
+      "published": "2026-12-08T03:38:33.000Z",
+      "updated": "2026-12-08T03:38:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937105",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Chicago Bulls",
+        "Brooklyn Nets"
+      ],
+      "matchup": "Brooklyn Nets @ Chicago Bulls"
+    },
+    {
       "id": "50717428",
-      "slug": "heat-rule-giannis-antetokounmpo-out-vs-pacers-with-toe-soreness-50717428",
-      "title": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
-      "summary": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
-      "published": "2026-12-08T00:01:12.000Z",
-      "updated": "2026-12-08T00:01:12.000Z",
+      "slug": "heat-rule-giannis-antetokounmpo-out-lose-klay-thompson-to-rolled-ankle-50717428",
+      "title": "Heat rule Giannis Antetokounmpo out, lose Klay Thompson to rolled ankle",
+      "summary": "The Heat ruled out Giannis Antetokounmpo for Monday's 138-110 loss to the Pacers because of left toe soreness, then lost Klay Thompson during the game because of a rolled left ankle.",
+      "published": "2026-12-08T03:12:11.000Z",
+      "updated": "2026-12-08T03:12:11.000Z",
       "kind": "HeadlineNews",
       "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
       "author": "Cameron Wolfe",
@@ -48,21 +329,40 @@
       "matchup": null
     },
     {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "published": "2026-12-07T23:35:18.000Z",
-      "updated": "2026-12-07T23:35:18.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
+      "id": "50718850",
+      "slug": "tyrese-haliburton-makes-6-3-pointers-scores-season-high-33-as-pacers-rol-50718850",
+      "title": "Tyrese Haliburton makes 6 3-pointers, scores season-high 33 as Pacers roll to 138-110 win over Heat",
+      "summary": "Tyrese Haliburton made six of Indiana's 20 3-pointers and scored a season-high 33 points in just 21 minutes as the Pacers rolled to a 138-110 victory over the Miami Heat on Monday night.",
+      "published": "2026-12-08T02:58:32.000Z",
+      "updated": "2026-12-08T02:58:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937103",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Indiana Pacers",
+        "Miami Heat"
+      ],
+      "matchup": "Miami Heat @ Indiana Pacers"
+    },
+    {
+      "id": "50716443",
+      "slug": "knicks-owner-dolan-gives-trump-championship-ring-staffers-still-waiting-50716443",
+      "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
+      "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
+      "published": "2026-12-08T00:31:32.000Z",
+      "updated": "2026-12-08T00:31:32.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+      "author": "Vincent Goodwill",
       "image": {
-        "url": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
-        "alt": "250429 Christie [608x342] - Copy",
-        "credit": "Eakin Howard/Getty Images"
+        "url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
+        "alt": "Donald Trump, James Dolan",
+        "credit": "Nathan Howard/Reuters via Imagn Images"
       },
-      "teams": [],
+      "teams": [
+        "New York Knicks"
+      ],
       "matchup": null
     },
     {
@@ -3185,300 +3485,6 @@
         "Utah Jazz"
       ],
       "matchup": null
-    },
-    {
-      "id": "50592672",
-      "slug": "nba-reveals-11b-arena-initiative-to-boost-efforts-for-europe-league-50592672",
-      "title": "NBA reveals $11B arena initiative to boost efforts for Europe league",
-      "summary": "The long-planned NBA-backed league in Europe took another step toward becoming reality with the unveiling of a plan that targets nearly $11 billion in funding for the development and renovation of arenas around the continent.",
-      "published": "2026-11-25T14:43:24.000Z",
-      "updated": "2026-11-25T14:43:24.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50592672/nba-reveals-11b-initiative-arena-development-europe",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1025/r1736092_1296x729_16-9.jpg",
-        "alt": "NBA logo [1296x729] - Copy20261106",
-        "credit": "Photo by Erica Denhoff/Icon Sportswire"
-      },
-      "teams": [],
-      "matchup": null
-    },
-    {
-      "id": "50586890",
-      "slug": "jalen-duren-to-begin-rehab-assignment-in-next-step-to-return-from-injury-50586890",
-      "title": "Jalen Duren to begin rehab assignment in next step to return from injury",
-      "summary": "Pistons center Jalen Duren has taken a significant step toward returning from injury, practicing with the team Tuesday.",
-      "published": "2026-11-25T12:41:31.000Z",
-      "updated": "2026-11-25T12:41:31.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50586890/jalen-duren-begin-rehab-assignment-next-step-return-injury",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1124/r1750855_600x400_3-2.jpg",
-        "alt": "Jalen Duren [600x400]",
-        "credit": "Brian Sevald/NBAE via Getty Images"
-      },
-      "teams": [
-        "Detroit Pistons"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50586638",
-      "slug": "lakers-latest-in-nba-to-establish-partnership-with-kalshi-50586638",
-      "title": "Lakers latest in NBA to establish partnership with Kalshi",
-      "summary": "The Lakers on Tuesday announced a partnership with Kalshi, following similar deals announced last month by the 76ers and the league itself.",
-      "published": "2026-11-25T12:41:13.000Z",
-      "updated": "2026-11-25T12:41:13.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50586638/lakers-latest-nba-partnership-kalshi",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2020/0621/r710816_600x600_1-1.jpg",
-        "alt": "Lakers -- Staples Center [600x600]",
-        "credit": "Kirby Lee-USA TODAY Sports"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50587249",
-      "slug": "kawhi-leonards-return-from-knee-swelling-still-at-least-week-away-50587249",
-      "title": "Kawhi Leonard's return from knee swelling still at least week away",
-      "summary": "The Raptors say Kawhi Leonard's status will be revisted in a week as he recovers from knee swelling.",
-      "published": "2026-11-25T12:40:12.000Z",
-      "updated": "2026-11-25T12:40:12.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50587249/kawhi-leonard-return-knee-swelling-least-week-away",
-      "author": "Anthony Gharib",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1025/r1736163_600x400_3-2.jpg",
-        "alt": "Kawhi Leonard [600x400]",
-        "credit": "Brad Mills-Imagn Images"
-      },
-      "teams": [
-        "Toronto Raptors"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50389727",
-      "slug": "inside-lebrons-first-game-in-philly-more-than-two-decades-ago-50389727",
-      "title": "Inside LeBron's first game in Philly -- more than two decades ago",
-      "summary": "Nearly 25 years ago, LeBron won over Philly for the first time -- inside one of the most iconic basketball arenas in the world.",
-      "published": "2026-11-25T12:39:15.000Z",
-      "updated": "2026-11-25T12:39:15.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50389727/lebron-james-palestra-maureece-rice-philadelphia",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1105/nba_james3_16x9.jpg",
-        "alt": "LeBon James",
-        "credit": "AP Photo, Imagn Images"
-      },
-      "teams": [
-        "Philadelphia 76ers",
-        "Cleveland Cavaliers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50587119",
-      "slug": "lamelo-ball-and-the-collective-carrying-minnesota-without-anthony-edward-50587119",
-      "title": "LaMelo Ball and the 'collective' carrying Minnesota without Anthony Edwards",
-      "summary": "Through \"giddiness,\" an enhanced focus on defense and an ensemble cast, LaMelo Ball and the Timberwolves are thriving.",
-      "published": "2026-11-25T12:34:20.000Z",
-      "updated": "2026-11-25T12:34:20.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50587119/lamelo-ball-minnesota-timberwolves-anthony-edwards",
-      "author": "Jamal Collier",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1125/r1750870_608x342_16-9.jpg",
-        "alt": "melo [608x342]",
-        "credit": "Jesse Johnson-Imagn Images"
-      },
-      "teams": [
-        "Minnesota Timberwolves"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50590300",
-      "slug": "cooper-flagg-has-24-points-and-12-assists-as-mavericks-beat-nuggets-120-50590300",
-      "title": "Cooper Flagg has 24 points and 12 assists as Mavericks beat Nuggets 120-101 in NBA Cup contest",
-      "summary": "Cooper Flagg scored 24 points and tied a career-high with 12 assists as the Dallas Mavericks beat the Denver Nuggets 120-101 on Tuesday night, moving into the driver's seat to win their NBA Cup group.",
-      "published": "2026-11-25T05:51:38.000Z",
-      "updated": "2026-11-25T05:51:38.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909316",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Denver Nuggets",
-        "Dallas Mavericks"
-      ],
-      "matchup": "Dallas Mavericks @ Denver Nuggets"
-    },
-    {
-      "id": "50589432",
-      "slug": "tatum-scores-41-to-help-celtics-snap-4-game-skid-with-a-131-116-win-over-50589432",
-      "title": "Tatum scores 41 to help Celtics snap 4-game skid with a 131-116 win over Wizards",
-      "summary": "Jayson Tatum scored 28 of his 41 points in the first half and the Boston Celtics snapped their four-game losing streak by beating the Washington Wizards 131-116 on Tuesday night.",
-      "published": "2026-11-25T03:48:34.000Z",
-      "updated": "2026-11-25T03:48:34.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909315",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Washington Wizards",
-        "Boston Celtics"
-      ],
-      "matchup": "Boston Celtics @ Washington Wizards"
-    },
-    {
-      "id": "50588896",
-      "slug": "without-cade-cunningham-pistons-get-21-from-isaiah-joe-to-hand-magic-the-50588896",
-      "title": "Without Cade Cunningham, Pistons get 21 from Isaiah Joe to hand Magic their first NBA Cup loss",
-      "summary": "Isaiah Joe had 21 points and Daniss Jenkins added 15 to spur the Detroit Pistons past the Orlando Magic 104-86 in an NBA Cup game on Tuesday night.",
-      "published": "2026-11-25T02:46:32.000Z",
-      "updated": "2026-11-25T02:46:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909314",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Orlando Magic",
-        "Detroit Pistons"
-      ],
-      "matchup": "Detroit Pistons @ Orlando Magic"
-    },
-    {
-      "id": "50586828",
-      "slug": "tyrese-jade-haliburton-announce-they-are-expecting-their-first-child-50586828",
-      "title": "Tyrese, Jade Haliburton announce they are expecting their first child",
-      "summary": "The couple wed in August after seven years of dating and announced the news that they're expecting on Instagram.",
-      "published": "2026-11-24T23:41:03.000Z",
-      "updated": "2026-11-24T23:41:03.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50586828/tyrese-jade-haliburton-expecting-first-child",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1124/r1750843_580x327_16-9.png",
-        "alt": "haliburton baby news [580x327]",
-        "credit": "jadehaliburton and tyresehaliburton / Instagram"
-      },
-      "teams": [
-        "Indiana Pacers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50584000",
-      "slug": "sources-wolves-donte-divincenzo-eyes-new-years-for-season-debut-50584000",
-      "title": "Sources: Wolves' Donte DiVincenzo eyes New Year's for season debut",
-      "summary": "The Timberwolves said Donte DiVincenzo has been cleared for basketball activities after Achilles surgery.",
-      "published": "2026-11-24T17:38:32.000Z",
-      "updated": "2026-11-24T17:38:32.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50584000/wolves-dante-divincenzo-cleared-basketball-activities",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2024/1014/r1400281_600x400_3-2.jpg",
-        "alt": "Donte DiVincenzo [600x400]",
-        "credit": "Vincent Carchietta/Imagn Images"
-      },
-      "teams": [
-        "Minnesota Timberwolves"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50544296",
-      "slug": "nba-rookie-rankings-10-standouts-in-a-star-studded-class-50544296",
-      "title": "NBA Rookie Rankings: 10 standouts in a star-studded class",
-      "summary": "Our first edition of rookie rankings features 10 players standing out early from a strong 2026 draft class.",
-      "published": "2026-11-24T11:45:41.000Z",
-      "updated": "2026-11-24T11:45:41.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50544296/nba-rookie-rankings-early-stats",
-      "author": "Zach Kram",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1120/261124_nba_rookie-rankings_16x9_608x342.jpg",
-        "alt": "261124_nba_rookie-rankings",
-        "credit": "ESPN Illustration"
-      },
-      "teams": [
-        "LA Clippers",
-        "Cleveland Cavaliers",
-        "Atlanta Hawks",
-        "Oklahoma City Thunder",
-        "Sacramento Kings",
-        "Washington Wizards",
-        "Utah Jazz",
-        "Chicago Bulls",
-        "Golden State Warriors",
-        "Memphis Grizzlies"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50572252",
-      "slug": "brandin-podziemski-scores-18-points-as-warriors-hold-of-celtics-88-87-to-50572252",
-      "title": "Brandin Podziemski scores 18 points as Warriors hold of Celtics 88-87 to snap five-game losing skid",
-      "summary": "Brandin Podziemski had 18 points and seven rebounds and the Golden State Warriors snapped a five-game losing streak by holding off Boston for an 88-87 win Sunday night, sending the Celtics to their first four-game skid in five years.",
-      "published": "2026-11-24T09:15:35.000Z",
-      "updated": "2026-11-24T09:15:35.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910035",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Golden State Warriors",
-        "Boston Celtics"
-      ],
-      "matchup": "Boston Celtics @ Golden State Warriors"
-    },
-    {
-      "id": "50578664",
-      "slug": "spurs-rule-victor-wembanyama-deaaron-fox-out-90-minutes-before-win-over-50578664",
-      "title": "Spurs rule Victor Wembanyama, De'Aaron Fox out 90 minutes before win over Kings",
-      "summary": "Less than two hours prior to tipoff Monday, the San Antonio Spurs ruled Victor Wembanyama and De'Aaron Fox out of their 123-107 win over the Sacramento Kings, but the club anticipates both will play in Wednesday's game against the Portland Trail Blazers.",
-      "published": "2026-11-24T07:01:00.000Z",
-      "updated": "2026-11-24T07:01:00.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50578664/spurs-victor-wembanyama-deaaron-fox-kings",
-      "author": "Anthony Slater",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1124/r1750458_600x600_1-1.jpg",
-        "alt": "De'Aaron Fox Victor Wembanyama [600x600]",
-        "credit": "Getty Images"
-      },
-      "teams": [
-        "San Antonio Spurs",
-        "Sacramento Kings"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50580282",
-      "slug": "castle-helps-spurs-stay-unbeaten-on-road-with-123-107-win-over-kings-min-50580282",
-      "title": "Castle helps Spurs stay unbeaten on road with 123-107 win over Kings minus Wemby, Fox and Harper",
-      "summary": "Stephon Castle had 28 points, 11 assists and eight rebounds as the San Antonio Spurs beat the Sacramento Kings 123-107 on Monday night without Victor...",
-      "published": "2026-11-24T06:08:32.000Z",
-      "updated": "2026-11-24T06:08:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910045",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Sacramento Kings",
-        "San Antonio Spurs"
-      ],
-      "matchup": "San Antonio Spurs @ Sacramento Kings"
     }
   ]
 }
