@@ -4,9 +4,284 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-06T18:59:23.875Z",
+  "generatedAt": "2026-12-08T00:14:28.133Z",
   "count": 180,
   "items": [
+    {
+      "id": "50716443",
+      "slug": "knicks-owner-dolan-gives-trump-championship-ring-staffers-still-waiting-50716443",
+      "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
+      "summary": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
+      "published": "2026-12-08T00:04:56.000Z",
+      "updated": "2026-12-08T00:04:56.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
+        "alt": "Donald Trump, James Dolan",
+        "credit": "Nathan Howard/Reuters via Imagn Images"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50717428",
+      "slug": "heat-rule-giannis-antetokounmpo-out-vs-pacers-with-toe-soreness-50717428",
+      "title": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness",
+      "summary": "Heat star Giannis Antetokounmpo missed his second game of the season after he was scratched from Monday's game with left toe soreness.",
+      "published": "2026-12-08T00:01:12.000Z",
+      "updated": "2026-12-08T00:01:12.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
+      "author": "Cameron Wolfe",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1118/r1747757_600x400_3-2.jpg",
+        "alt": "Giannis Antetokounmpo #7 of the Miami Heat controls the ball against the Houston Rockets during the first half at Kaseya Center on November 16, 2026 in Miami, Florida.",
+        "credit": "Carmen Mandato/Getty Images"
+      },
+      "teams": [
+        "Miami Heat"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "published": "2026-12-07T23:35:18.000Z",
+      "updated": "2026-12-07T23:35:18.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
+        "alt": "250429 Christie [608x342] - Copy",
+        "credit": "Eakin Howard/Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50713664",
+      "slug": "michael-jordan-gifts-20-million-to-nba-players-legacy-fund-50713664",
+      "title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
+      "summary": "Retired NBA legend Michael Jordan has gifted $20 million to the NBA Players Legacy Fund, the NBA and the National Basketball Players Association announced Monday.",
+      "published": "2026-12-07T15:39:29.000Z",
+      "updated": "2026-12-07T15:39:29.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50713664/michael-jordan-gifts-20-million-nba-players-legacy-fund",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2021/0213/r814202_1296x729_16-9.jpg",
+        "alt": "Michael Jordan",
+        "credit": "AP Photo/Thibault Camus, File"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50453060",
+      "slug": "what-the-lakers-need-from-their-now-unquestioned-no-2-austin-reaves-50453060",
+      "title": "What the Lakers need from their now-unquestioned No. 2: Austin Reaves",
+      "summary": "With Luka Doncic on a historic pace and LeBron James gone, the Lakers and Reaves both know Reaves' role must expand for the team to have a chance to contend.",
+      "published": "2026-12-07T14:23:52.000Z",
+      "updated": "2026-12-07T14:23:52.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1206/reaves_16x9.jpg",
+        "alt": "Group of Lakers players together, Reaves, center, hugging Whybulle, left.",
+        "credit": "Alonzo Adams-Imagn Images"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50710141",
+      "slug": "wizards-win-for-first-time-under-caporn-hand-knicks-5th-straight-loss-50710141",
+      "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
+      "summary": "The Wizards won for the first time under interim head coach Adam Caporn, handing the defending champion Knicks their fifth straight loss.",
+      "published": "2026-12-07T14:00:21.000Z",
+      "updated": "2026-12-07T14:00:21.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1207/r1756670_600x400_3-2.jpg",
+        "alt": "Towns [600x400]",
+        "credit": "Photo by Sarah Stier/Getty Images"
+      },
+      "teams": [
+        "New York Knicks",
+        "Washington Wizards"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50711577",
+      "slug": "luka-doncic-battles-through-calf-contusion-steers-lakers-win-over-thunde-50711577",
+      "title": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
+      "summary": "Playing through a right calf contusion, Los Angeles Lakers star Luka Doncic had 27 points and made a key defensive stop in Sunday's 117-113 road victory over the Oklahoma City Thunder, all while finishing the game with a heavy wrap on his right calf.",
+      "published": "2026-12-07T13:52:20.000Z",
+      "updated": "2026-12-07T13:52:20.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1207/r1756749_600x600_1-1.jpg",
+        "alt": "Luka Doncic [600x600]",
+        "credit": "Getty Images"
+      },
+      "teams": [
+        "Los Angeles Lakers",
+        "Oklahoma City Thunder"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50711327",
+      "slug": "nikola-jokic-has-a-30-point-triple-double-to-lead-nuggets-past-kings-115-50711327",
+      "title": "Nikola Jokic has a 30-point triple-double to lead Nuggets past Kings, 115-102",
+      "summary": "Nikola Jokic had 30 points, 13 rebounds and 10 assists to lead the Denver Nuggets over Sacramento, 115-102, on Sunday night, spoiling Mike Woodson’s debut as the Kings’ interim head coach.",
+      "published": "2026-12-07T04:41:32.000Z",
+      "updated": "2026-12-07T04:41:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937102",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Denver Nuggets",
+        "Sacramento Kings"
+      ],
+      "matchup": "Sacramento Kings @ Denver Nuggets"
+    },
+    {
+      "id": "47987750",
+      "slug": "which-nba-players-have-the-most-triple-doubles-of-all-time-47987750",
+      "title": "Which NBA players have the most triple-doubles of all time?",
+      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
+      "published": "2026-12-07T04:25:55.000Z",
+      "updated": "2026-12-07T04:25:55.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+      "author": "Keith Jenkins",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
+        "alt": "Russell Westbrook",
+        "credit": "Scott Audette/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50710723",
+      "slug": "kumingas-dunk-with-6-4-seconds-left-lifts-timberwolves-to-105-104-win-ov-50710723",
+      "title": "Kuminga's dunk with 6.4 seconds left lifts Timberwolves to 105-104 win over Clippers",
+      "summary": "Jonathan Kuminga scored on a driving dunk with 6.4 seconds left to cap a 21-point performance, and the short-handed Minnesota Timberwolves beat the Los Angeles Clippers 105-104 on Sunday night.",
+      "published": "2026-12-07T03:08:32.000Z",
+      "updated": "2026-12-07T03:08:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937100",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Minnesota Timberwolves",
+        "LA Clippers"
+      ],
+      "matchup": "LA Clippers @ Minnesota Timberwolves"
+    },
+    {
+      "id": "50710661",
+      "slug": "doncic-and-reaves-lead-the-lakers-past-the-thunder-117-113-in-first-meet-50710661",
+      "title": "Doncic and Reaves lead the Lakers past the Thunder 117-113 in first meeting since the playoffs",
+      "summary": "Luka Doncic scored 27 points, Austin Reaves had 12 of his 26 in the fourth quarter and the Los Angles Lakers beat the Oklahoma City Thunder 117-113 on Sunday night.",
+      "published": "2026-12-07T02:59:32.000Z",
+      "updated": "2026-12-07T02:59:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937101",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Oklahoma City Thunder",
+        "Los Angeles Lakers"
+      ],
+      "matchup": "Los Angeles Lakers @ Oklahoma City Thunder"
+    },
+    {
+      "id": "50709998",
+      "slug": "davis-has-37-points-as-wizards-win-for-1st-time-under-caporn-and-extend-50709998",
+      "title": "Davis has 37 points as Wizards win for 1st time under Caporn and extend Knicks' skid to 5",
+      "summary": "Anthony Davis had 37 points and 16 rebounds, and the Washington Wizards beat the New York Knicks 115-112 on Sunday night, winning for the first time under interim coach Adam Caporn and extending the NBA champions' losing streak to five games.",
+      "published": "2026-12-07T01:48:32.000Z",
+      "updated": "2026-12-07T01:48:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937099",
+      "author": null,
+      "image": null,
+      "teams": [
+        "New York Knicks",
+        "Washington Wizards"
+      ],
+      "matchup": "Washington Wizards @ New York Knicks"
+    },
+    {
+      "id": "50709927",
+      "slug": "franz-wagner-scores-21-points-in-4th-quarter-magic-pull-away-for-118-105-50709927",
+      "title": "Franz Wagner scores 21 points in 4th quarter, Magic pull away for 118-105 win over Cavaliers",
+      "summary": "Franz Wagner scored 21 of his 37 points in the fourth quarter and Desmond Bane had 20 points, to lead the Orlando Magic to a 118-105 win over the Cleveland Cavaliers on Sunday night.",
+      "published": "2026-12-07T01:44:39.000Z",
+      "updated": "2026-12-07T01:44:39.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937098",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Cleveland Cavaliers",
+        "Orlando Magic"
+      ],
+      "matchup": "Orlando Magic @ Cleveland Cavaliers"
+    },
+    {
+      "id": "50709390",
+      "slug": "jazz-snap-bucks-3-game-winning-streak-with-136-109-victory-50709390",
+      "title": "Jazz snap Bucks' 3-game winning streak with 136-109 victory",
+      "summary": "Ace Bailey had 23 points, five rebounds, and two blocks to lead the Utah Jazz to a 136-109 victory over the Milwaukee Bucks on Sunday, snapping the Bucks' three-game winning streak.",
+      "published": "2026-12-07T00:41:32.000Z",
+      "updated": "2026-12-07T00:41:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937097",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Utah Jazz",
+        "Milwaukee Bucks"
+      ],
+      "matchup": "Milwaukee Bucks @ Utah Jazz"
+    },
+    {
+      "id": "50709042",
+      "slug": "rockets-beat-suns-to-sweep-6-game-homestand-and-improve-to-an-nba-best-1-50709042",
+      "title": "Rockets beat Suns to sweep 6-game homestand and improve to an NBA-best 13-1 at home",
+      "summary": "Alperen Sengun scored 35 points and the Houston Rockets beat the Phoenix Suns 121-110 on Sunday to sweep a six-game homestand and improve to an NBA-best 13-1 at home.",
+      "published": "2026-12-07T00:11:38.000Z",
+      "updated": "2026-12-07T00:11:38.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937096",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Houston Rockets",
+        "Phoenix Suns"
+      ],
+      "matchup": "Phoenix Suns @ Houston Rockets"
+    },
     {
       "id": "50700189",
       "slug": "grizzlies-move-past-trail-blazers-to-face-spurs-in-nba-cup-semifinals-50700189",
@@ -303,24 +578,6 @@
       "teams": [
         "Sacramento Kings"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "published": "2026-12-04T20:43:36.000Z",
-      "updated": "2026-12-04T20:43:36.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2025/0429/r1485671_608x342_16-9.jpg",
-        "alt": "250429 Christie [608x342] - Copy",
-        "credit": "Eakin Howard/Getty Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
@@ -733,24 +990,6 @@
         "Minnesota Timberwolves"
       ],
       "matchup": "Minnesota Timberwolves @ LA Clippers"
-    },
-    {
-      "id": "47987750",
-      "slug": "which-nba-players-have-the-most-triple-doubles-of-all-time-47987750",
-      "title": "Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "published": "2026-12-03T06:36:26.000Z",
-      "updated": "2026-12-03T06:36:26.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
-      "author": "Keith Jenkins",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
-        "alt": "Russell Westbrook",
-        "credit": "Scott Audette/NBAE via Getty Images"
-      },
-      "teams": [],
-      "matchup": null
     },
     {
       "id": "50433531",
@@ -3240,239 +3479,6 @@
         "San Antonio Spurs"
       ],
       "matchup": "San Antonio Spurs @ Sacramento Kings"
-    },
-    {
-      "id": "50580242",
-      "slug": "luka-doncic-scores-28-lakers-avenge-loss-to-jazz-last-week-with-109-94-v-50580242",
-      "title": "Luka Doncic scores 28, Lakers avenge loss to Jazz last week with 109-94 victory in rematch",
-      "summary": "Luka Doncic had 28 points and eight assists, Jake LaRavia added 15 points and 10 rebounds, and the Los Angeles Lakers avenged a surprising home loss to the Jazz five days earlier with a 109-94 victory over Utah on Monday night.",
-      "published": "2026-11-24T05:42:33.000Z",
-      "updated": "2026-11-24T05:42:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910044",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Los Angeles Lakers",
-        "Utah Jazz"
-      ],
-      "matchup": "Utah Jazz @ Los Angeles Lakers"
-    },
-    {
-      "id": "50579661",
-      "slug": "jalen-green-scores-25-and-devin-booker-adds-22-to-help-the-suns-top-the-50579661",
-      "title": "Jalen Green scores 25 and Devin Booker adds 22 to help the Suns top the Pelicans 123-119 in OT",
-      "summary": "Jalen Green scored 25 points, Devin Booker added 22, and the Phoenix Suns defeated the New Orleans Pelicans, 123-119 in overtime on Monday night.",
-      "published": "2026-11-24T04:27:34.000Z",
-      "updated": "2026-11-24T04:27:34.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910042",
-      "author": null,
-      "image": null,
-      "teams": [
-        "New Orleans Pelicans",
-        "Phoenix Suns"
-      ],
-      "matchup": "Phoenix Suns @ New Orleans Pelicans"
-    },
-    {
-      "id": "50579471",
-      "slug": "kevin-durant-scores-32-to-power-rockets-past-clippers-116-104-50579471",
-      "title": "Kevin Durant scores 32 to power Rockets past Clippers 116-104",
-      "summary": "Kevin Durant scored 32 points and Alperen Sengun and Amen Thompson each had 20 to lead the Houston Rockets to a 116-104 win over the Los Angeles Clippers on Monday night.",
-      "published": "2026-11-24T04:08:32.000Z",
-      "updated": "2026-11-24T04:08:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910043",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Houston Rockets",
-        "LA Clippers"
-      ],
-      "matchup": "LA Clippers @ Houston Rockets"
-    },
-    {
-      "id": "50579350",
-      "slug": "bulls-beat-cavaliers-122-108-behind-jordan-hawkins-19-points-and-63-off-50579350",
-      "title": "Bulls beat Cavaliers 122-108 behind Jordan Hawkins' 19 points and 63 off the bench",
-      "summary": "Jordan Hawkins scored a season-high 19 points, Buddy Hield had 17 and the Chicago Bulls got 63 points off the bench as they held on to beat the Cleveland Cavaliers 122-108 on Monday night.",
-      "published": "2026-11-24T03:58:33.000Z",
-      "updated": "2026-11-24T03:58:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910041",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Chicago Bulls",
-        "Cleveland Cavaliers"
-      ],
-      "matchup": "Cleveland Cavaliers @ Chicago Bulls"
-    },
-    {
-      "id": "50579271",
-      "slug": "jaden-mcdaniels-scores-career-best-34-for-timberwolves-in-142-116-rout-o-50579271",
-      "title": "Jaden McDaniels scores career-best 34 for Timberwolves in 142-116 rout of Nets",
-      "summary": "Jaden McDaniels scored a career-best 34 points and the Minnesota Timberwolves routed the Brooklyn Nets 142-116 on Monday night.",
-      "published": "2026-11-24T03:41:35.000Z",
-      "updated": "2026-11-24T03:41:35.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910040",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Minnesota Timberwolves",
-        "Brooklyn Nets"
-      ],
-      "matchup": "Brooklyn Nets @ Minnesota Timberwolves"
-    },
-    {
-      "id": "50577428",
-      "slug": "76ers-joel-embiid-illness-sits-out-loss-to-trail-blazers-50577428",
-      "title": "76ers' Joel Embiid (illness) sits out loss to Trail Blazers",
-      "summary": "76ers center Joel Embiid missed Monday's game against the Trail Blazers because of an illness.",
-      "published": "2026-11-24T03:27:49.000Z",
-      "updated": "2026-11-24T03:27:49.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50577428/76ers-rule-joel-embiid-vs-trail-blazers-illness",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1123/r1750407_600x400_3-2.jpg",
-        "alt": "Joel Embiid  [600x400]",
-        "credit": "Bill Streicher/Imagn Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50579074",
-      "slug": "siakam-scores-20-and-comes-up-big-late-as-pacers-snap-4-game-skid-with-1-50579074",
-      "title": "Siakam scores 20 and comes up big late as Pacers snap 4-game skid with 125-120 win over Thunder",
-      "summary": "Pascal Siakam scored 20 points, including a 3-pointer with 44.4 seconds to go, and Kelly Oubre Jr. added a season-high 20 points to help the Indiana Pacers snap a four-game losing streak with a 125-120 victory over the Oklahoma City Thunder on...",
-      "published": "2026-11-24T03:20:44.000Z",
-      "updated": "2026-11-24T03:20:44.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910038",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Indiana Pacers",
-        "Oklahoma City Thunder"
-      ],
-      "matchup": "Oklahoma City Thunder @ Indiana Pacers"
-    },
-    {
-      "id": "50579058",
-      "slug": "herro-scores-32-points-turner-adds-27-as-bucks-beat-raptors-116-111-to-s-50579058",
-      "title": "Herro scores 32 points, Turner adds 27 as Bucks beat Raptors 116-111 to snap 13-game losing streak",
-      "summary": "Tyler Herro scored 32 points, Myles Turner fouled out with a season-high 27 and the Milwaukee Bucks snapped a 13-game losing streak by beating the Toronto Raptors 116-111 on Monday night.",
-      "published": "2026-11-24T03:17:33.000Z",
-      "updated": "2026-11-24T03:17:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910039",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Toronto Raptors",
-        "Milwaukee Bucks"
-      ],
-      "matchup": "Milwaukee Bucks @ Toronto Raptors"
-    },
-    {
-      "id": "50578774",
-      "slug": "ty-jerome-scores-29-cam-spencer-has-24-as-grizzlies-hand-hornets-their-5-50578774",
-      "title": "Ty Jerome scores 29, Cam Spencer has 24 as Grizzlies hand Hornets their 5th straight loss, 117-111",
-      "summary": "Ty Jerome made seven 3-pointers and finished with 29 points, and the Memphis Grizzlies handed the Charlotte Hornets their fifth straight loss, 117-111 on Monday night.",
-      "published": "2026-11-24T02:51:32.000Z",
-      "updated": "2026-11-24T02:51:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910036",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Charlotte Hornets",
-        "Memphis Grizzlies"
-      ],
-      "matchup": "Memphis Grizzlies @ Charlotte Hornets"
-    },
-    {
-      "id": "50578713",
-      "slug": "deni-avdija-hits-5-3s-and-scores-31-points-as-trail-blazers-hand-76ers-o-50578713",
-      "title": "Deni Avdija hits 5 3s and scores 31 points as Trail Blazers hand 76ers only their 4th loss, 128-111",
-      "summary": "Deni Avdija scored 31 points and hit five of Portland's 19 3-pointers to lead the Trail Blazers to a 128-111 win over the Philadelphia 76ers on Monday night.",
-      "published": "2026-11-24T02:41:33.000Z",
-      "updated": "2026-11-24T02:41:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910037",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Philadelphia 76ers",
-        "Portland Trail Blazers"
-      ],
-      "matchup": "Portland Trail Blazers @ Philadelphia 76ers"
-    },
-    {
-      "id": "50577588",
-      "slug": "grizzlies-cameron-boozer-ankle-to-be-reevaluated-in-4-weeks-50577588",
-      "title": "Grizzlies' Cameron Boozer (ankle) to be reevaluated in 4 weeks",
-      "summary": "Grizzlies rookie forward Cameron Boozer has a sprained right ankle that will sideline him for at least a month.",
-      "published": "2026-11-24T00:41:48.000Z",
-      "updated": "2026-11-24T00:41:48.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50577588/grizzlies-cameron-boozer-ankle-reevaluated-4-weeks",
-      "author": "Anthony Gharib",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1123/r1750412_600x400_3-2.jpg",
-        "alt": "Cam Boozer [600x400]",
-        "credit": "Joe Murphy/NBAE via Getty Images"
-      },
-      "teams": [
-        "Memphis Grizzlies"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50564924",
-      "slug": "veteran-guard-gabe-vincent-signs-deal-with-kings-50564924",
-      "title": "Veteran guard Gabe Vincent signs deal with Kings",
-      "summary": "Guard Gabe Vincent signed a deal with the Sacramento Kings to fill their 15th roster spot, it was announced on Monday.",
-      "published": "2026-11-23T21:49:52.000Z",
-      "updated": "2026-11-23T21:49:52.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50564924/sources-free-agent-gabe-vincent-kings-finalizing-deal",
-      "author": "Anthony Slater",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2024/0401/r1312689_600x600_1-1.jpg",
-        "alt": "Gabe Vincent [600x600]",
-        "credit": "David L. Nemec/NBAE via Getty Images"
-      },
-      "teams": [
-        "Sacramento Kings"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50559927",
-      "slug": "mikal-bridges-shakes-off-slump-hits-buzzer-beater-to-save-knicks-vs-blaz-50559927",
-      "title": "Mikal Bridges shakes off slump, hits buzzer-beater to save Knicks vs. Blazers",
-      "summary": "Mired in a shooting slump, Mikal Bridges delivered a buzzer-beating 3-pointer to lift the Knicks past the Trail Blazers after they squandered a 26-point lead.",
-      "published": "2026-11-23T19:59:26.000Z",
-      "updated": "2026-11-23T19:59:26.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50559927/knicks-mikal-bridges-shakes-slump-3-buzzer-tops-blazers",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1122/r1749469_600x400_3-2.jpg",
-        "alt": "Mikal Bridges [600x400]",
-        "credit": "AP Photo/Yuki Iwamura"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
     }
   ]
 }
