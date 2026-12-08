@@ -5,9 +5,9 @@ import { LEAGUE } from "@/lib/salary-data";
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/tools";
 
 export const metadata: Metadata = {
-  title: "NBA Glossary — Salary Cap, Contract & Trade Terms",
+  title: `NBA Glossary ${LEAGUE.season} — Salary Cap, Contract & Trade Terms`,
   description:
-    "Plain-English definitions of NBA salary cap, apron, Bird rights, trade and fantasy terms, with the 2026-27 thresholds and links to deeper guides.",
+    "Plain-English NBA glossary: salary cap, apron, Bird rights, trade rules, contract types and fantasy terms, with 2026-27 thresholds and links to deeper guides.",
   alternates: { canonical: "/glossary" },
   openGraph: {
     title: `NBA Glossary | ${SITE_NAME}`,

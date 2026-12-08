@@ -83,6 +83,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
     priority: 0.9,
   };
+  const freeAgentsPage = {
+    url: `${SITE_URL}/free-agents-2027`,
+    lastModified: dataRetrieved,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  };
+  const pointGuardsPage = {
+    url: `${SITE_URL}/point-guards-by-salary`,
+    lastModified: dataRetrieved,
+    changeFrequency: "weekly" as const,
+    priority: 0.8,
+  };
+  const maxContractsPage = {
+    url: `${SITE_URL}/max-contracts-2027`,
+    lastModified: dataRetrieved,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  };
   const taxBillsPage = {
     url: `${SITE_URL}/tax-bills`,
     lastModified: dataRetrieved,
@@ -163,6 +181,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     capSpacePage,
     salariesPage,
     expiringPage,
+    freeAgentsPage,
+    pointGuardsPage,
+    maxContractsPage,
     taxBillsPage,
     ...teamPages,
     playersIndex,

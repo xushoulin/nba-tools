@@ -13,16 +13,16 @@ import { teamSummary } from "@/lib/team-view";
 import { OG_IMAGE, SITE_NAME, SITE_URL, trimDescription } from "@/lib/tools";
 
 const PAGE_DESCRIPTION = trimDescription(
-  `Estimated 2026-27 NBA luxury tax bills for all 30 teams, using the $${LEAGUE.luxuryTax}M tax line and progressive first-time and repeater rates.`,
+  `NBA luxury tax bills for ${LEAGUE.season}: all 30 teams ranked by estimated tax payments, using the $${LEAGUE.luxuryTax}M tax line and progressive first-time and repeater rates.`,
   155,
 );
 
 export const metadata: Metadata = {
-  title: "2026-27 NBA Luxury Tax Bills — All 30 Teams",
+  title: `NBA Luxury Tax Bills ${LEAGUE.season} — All 30 Teams Ranked`,
   description: PAGE_DESCRIPTION,
   alternates: { canonical: "/tax-bills" },
   openGraph: {
-    title: `2026-27 NBA Luxury Tax Bills | ${SITE_NAME}`,
+    title: `NBA Luxury Tax Bills ${LEAGUE.season} — All 30 Teams Ranked`,
     description: PAGE_DESCRIPTION,
     url: "/tax-bills",
     images: OG_IMAGE,

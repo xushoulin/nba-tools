@@ -7,16 +7,16 @@ import { PLAYER_COUNT, PLAYER_META, PLAYER_PROFILES } from "@/lib/player-profile
 import { OG_IMAGE, SITE_NAME, SITE_URL, trimDescription } from "@/lib/tools";
 
 const DESCRIPTION = trimDescription(
-  `Top 100 highest-paid NBA players for ${LEAGUE.season}: salaries, share of the $${LEAGUE.salaryCap}M cap, years remaining, and max/supermax contract breakdowns.`,
+  `NBA player salaries for ${LEAGUE.season}: top 100 highest-paid players, share of the $${LEAGUE.salaryCap}M salary cap, years remaining, max contracts and team payroll context.`,
   155,
 );
 
 export const metadata: Metadata = {
-  title: `2026-27 Highest-Paid NBA Players — Top Salaries & Cap Share`,
+  title: `NBA Player Salaries ${LEAGUE.season} — Top 100 Highest Paid`,
   description: DESCRIPTION,
   alternates: { canonical: "/salaries" },
   openGraph: {
-    title: `2026-27 Highest-Paid NBA Players — Top Salaries & Cap Share`,
+    title: `NBA Player Salaries ${LEAGUE.season} — Top 100 Highest Paid`,
     description: DESCRIPTION,
     url: "/salaries",
     images: OG_IMAGE,
@@ -271,6 +271,12 @@ export default function SalariesPage() {
             </Link>
             <Link href="/expiring-contracts" className="text-court hover:underline">
               Browse 2027 expiring contracts →
+            </Link>
+            <Link href="/free-agents-2027" className="text-court hover:underline">
+              2027 NBA free agents →
+            </Link>
+            <Link href="/point-guards-by-salary" className="text-court hover:underline">
+              Point guard salaries →
             </Link>
           </div>
         </div>

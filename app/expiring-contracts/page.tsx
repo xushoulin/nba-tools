@@ -7,16 +7,16 @@ import { PLAYER_META, PLAYER_PROFILES, ageAtSnapshot } from "@/lib/player-profil
 import { OG_IMAGE, SITE_NAME, SITE_URL, trimDescription } from "@/lib/tools";
 
 const DESCRIPTION = trimDescription(
-  `Track all 2027 NBA expiring contracts and potential free agents: 2026-27 cap hits, team totals, Bird-rights context and trade deadline chips.`,
+  `NBA free agents 2027: complete list of expiring contracts, 2026-27 cap hits, team totals, Bird-rights context and trade deadline chips heading into July free agency.`,
   155,
 );
 
 export const metadata: Metadata = {
-  title: "2027 NBA Expiring Contracts & Potential Free Agents",
+  title: `NBA Free Agents 2027 — Full List of Expiring Contracts`,
   description: DESCRIPTION,
   alternates: { canonical: "/expiring-contracts" },
   openGraph: {
-    title: "2027 NBA Expiring Contracts & Potential Free Agents",
+    title: `NBA Free Agents 2027 — Full List of Expiring Contracts`,
     description: DESCRIPTION,
     url: "/expiring-contracts",
     images: OG_IMAGE,
