@@ -53,7 +53,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <head>
         <link rel="alternate" type="application/rss+xml" title="NBA Tools news" href="/feed.xml" />
-        <GoogleAnalytics />
         <AdSenseMeta />
       </head>
       <body className="min-h-screen">
@@ -63,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <SiteFooter />
         <CookieNotice />
+        <GoogleAnalytics />
       </body>
     </html>
   );

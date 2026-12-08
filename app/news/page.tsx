@@ -10,8 +10,9 @@ export const metadata: Metadata = {
   description:
     "The latest NBA headlines, reports and game recaps, grouped by the day they were published. Every story is credited to ESPN and links to the original report.",
   alternates: { canonical: "/news" },
-  // Third-party wire summaries are curated for readers, not search ranking.
-  robots: { index: false, follow: true },
+  // The index page is an original curation and attribution surface; individual
+  // story pages still keep their own robots policy in app/news/[slug]/page.tsx.
+  robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     url: "/news",

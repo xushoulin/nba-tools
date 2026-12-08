@@ -46,11 +46,21 @@ export function AdSenseScript() {
     );
     if (existing) return;
 
-    const script = document.createElement("script");
-    script.async = true;
-    script.crossOrigin = "anonymous";
-    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`;
-    document.head.appendChild(script);
+    const inject = () => {
+      const script = document.createElement("script");
+      script.async = true;
+      script.crossOrigin = "anonymous";
+      script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`;
+      document.head.appendChild(script);
+    };
+
+    // Defer auto-ads until the page has fully loaded so it never competes with
+    // the critical content for bandwidth or the load event.
+    if (document.readyState === "complete") {
+      inject();
+    } else {
+      window.addEventListener("load", inject, { once: true });
+    }
   }, [pathname]);
 
   return null;

@@ -4,8 +4,12 @@ import { SITE_NAME } from "@/lib/tools";
 const NAV_ITEMS = [
   { href: "/tools", label: "Tools" },
   { href: "/guides", label: "Guides" },
+  { href: "/glossary", label: "Glossary" },
   { href: "/teams", label: "Teams" },
   { href: "/cap-space", label: "Cap Space" },
+  { href: "/salaries", label: "Salaries" },
+  { href: "/expiring-contracts", label: "Expiring" },
+  { href: "/tax-bills", label: "Tax Bills" },
   { href: "/players", label: "Players" },
   { href: "/schedule", label: "Schedule" },
   { href: "/news", label: "News" },
@@ -20,7 +24,7 @@ export default function SiteHeader() {
           <span className="text-2xl">🏀</span>
           <span className="text-lg">{SITE_NAME}</span>
         </Link>
-        <nav className="hidden gap-6 text-sm font-medium text-gray-600 sm:flex">
+        <nav className="hidden gap-3 text-xs font-medium text-gray-600 lg:flex lg:gap-4 lg:text-sm">
           {NAV_ITEMS.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-court">
               {item.label}
@@ -30,7 +34,7 @@ export default function SiteHeader() {
       </div>
       <nav
         aria-label="Sections"
-        className="flex gap-4 overflow-x-auto border-t border-gray-100 px-4 py-2 text-xs font-semibold text-gray-600 sm:hidden"
+        className="flex gap-3 overflow-x-auto border-t border-gray-100 px-4 py-2 text-xs font-semibold text-gray-600 lg:hidden"
       >
         {NAV_ITEMS.map((item) => (
           <Link key={item.href} href={item.href} className="whitespace-nowrap hover:text-court">
