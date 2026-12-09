@@ -62,6 +62,13 @@ export const GLOSSARY_GROUPS: GlossaryGroup[] = [
           "A payroll level a team cannot exceed for the rest of the league year after using certain exceptions or making certain trades. The aprons act as hard caps for teams that cross them.",
       },
       {
+        id: "salary-cap-circumvention",
+        term: "Salary cap circumvention",
+        definition:
+          "Any attempt to hide compensation or sidestep the salary cap rules — for example, paying a player through undisclosed side deals, inflate-free-agent contracts or other off-book benefits. The CBA gives the commissioner broad power to investigate and penalize teams and players involved.",
+        related: { label: "How the salary cap works", href: "/guides/how-nba-salary-cap-works" },
+      },
+      {
         id: "taxpayer-mle",
         term: "Taxpayer mid-level exception",
         definition:

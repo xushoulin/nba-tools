@@ -28,10 +28,10 @@ export const TOOLS: Tool[] = [
   },
   {
     slug: "fantasy-trade-analyzer",
-    title: "Fantasy Basketball Trade Analyzer",
+    title: "Fantasy Basketball Trade Analyzer & Trade Calculator",
     shortTitle: "Trade Analyzer",
     description:
-      "Analyze any fantasy basketball trade. Compare player values, category impact, and see which side wins the deal.",
+      "Free fantasy basketball trade calculator and analyzer. Compare player values, category impact, and see which side wins the deal.",
     category: "Analyzer",
     icon: "🔄",
   },

@@ -58,6 +58,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
     priority: 0.9,
   };
+  const salaryCapThresholdsPage = {
+    url: `${SITE_URL}/salary-cap-2026-27`,
+    lastModified: siteUpdated,
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+  };
   const teamPages = INITIAL_TEAMS.map((t) => ({
     url: `${SITE_URL}/teams/${t.id}`,
     lastModified: dataRetrieved,
@@ -162,6 +168,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guidePages,
     teamsIndex,
     capSpacePage,
+    salaryCapThresholdsPage,
     salariesPage,
     expiringPage,
     freeAgentsPage,
