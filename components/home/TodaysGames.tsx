@@ -140,7 +140,9 @@ export default function TodaysGames() {
   const [refreshing, setRefreshing] = useState(false);
   const [dayKey, setDayKey] = useState<string | null>(null);
   const [timeZone, setTimeZone] = useState<string>("");
+  const [visible, setVisible] = useState(false);
 
+  const sectionRef = useRef<HTMLElement | null>(null);
   const snapshotRef = useRef<ScoreboardSnapshot | null>(null);
   const inFlight = useRef(false);
   const mounted = useRef(true);
@@ -157,6 +159,27 @@ export default function TodaysGames() {
     return () => {
       mounted.current = false;
     };
+  }, []);
+
+  // Defer the ESPN fetch until the board is near the viewport. The homepage
+  // hero is the LCP element; pulling scores on mount used to compete with it.
+  useEffect(() => {
+    const node = sectionRef.current;
+    if (!node || typeof IntersectionObserver === "undefined") {
+      setVisible(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "300px" },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
   }, []);
 
   const load = useCallback(async () => {
@@ -182,8 +205,11 @@ export default function TodaysGames() {
   }, []);
 
   // Poll on a self-rescheduling timer, pause while the tab is hidden, and
-  // refresh immediately when the visitor comes back.
+  // refresh immediately when the visitor comes back. Nothing runs until the
+  // section has been scrolled near the viewport.
   useEffect(() => {
+    if (!visible) return;
+
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
     // A background tab must still do the first fetch — otherwise the section
@@ -220,7 +246,7 @@ export default function TodaysGames() {
       if (timer) clearTimeout(timer);
       document.removeEventListener("visibilitychange", onVisibility);
     };
-  }, [load]);
+  }, [load, visible]);
 
   const onRefresh = () => {
     setRefreshing(true);
@@ -233,6 +259,7 @@ export default function TodaysGames() {
 
   return (
     <section
+      ref={sectionRef}
       id="scores"
       aria-labelledby="today-games-heading"
       className="border-b border-gray-200 bg-gray-50"

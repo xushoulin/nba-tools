@@ -3,8 +3,8 @@ import { SITE_UPDATED, SITE_URL, TOOLS } from "@/lib/tools";
 import { DATA_META, INITIAL_TEAMS } from "@/lib/salary-data";
 import { PLAYER_PROFILES, allPlayerSlugs } from "@/lib/player-profiles";
 import { GUIDES, GUIDES_UPDATED } from "@/lib/guides";
-import { SCHEDULE_DAYS, SCHEDULE_GENERATED_AT } from "@/lib/schedule";
-import { NEWS_GENERATED_AT, newsSlugs } from "@/lib/news";
+import { SCHEDULE_GENERATED_AT } from "@/lib/schedule";
+import { NEWS_GENERATED_AT } from "@/lib/news";
 
 export const dynamic = "force-static";
 
@@ -143,13 +143,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "daily" as const,
     priority: 0.7,
   };
-  const scheduleDayPages = SCHEDULE_DAYS.map((day) => ({
-    url: `${SITE_URL}/schedule/${day.key}`,
-    lastModified: scheduleBuilt,
-    changeFrequency: "daily" as const,
-    priority: 0.5,
-  }));
-
+  // Dated schedule pages and individual news stories are noindex by design;
+  // only the crawlable /schedule and /news hubs belong in the sitemap.
   const newsBuilt = new Date(NEWS_GENERATED_AT);
   const newsIndex = {
     url: `${SITE_URL}/news`,
@@ -157,18 +152,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "daily" as const,
     priority: 0.7,
   };
-  const newsArchive = {
-    url: `${SITE_URL}/news/archive`,
-    lastModified: newsBuilt,
-    changeFrequency: "weekly" as const,
-    priority: 0.5,
-  };
-  const newsArticlePages = newsSlugs().map((slug) => ({
-    url: `${SITE_URL}/news/${slug}`,
-    lastModified: newsBuilt,
-    changeFrequency: "daily" as const,
-    priority: 0.6,
-  }));
 
   return [
     home,
@@ -189,10 +172,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     playersIndex,
     ...playerPages,
     scheduleIndex,
-    ...scheduleDayPages,
     newsIndex,
-    newsArchive,
-    ...newsArticlePages,
     ...infoPages,
     ...legalPages,
   ];
