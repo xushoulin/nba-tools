@@ -18,6 +18,7 @@ import { TEAM_ASSETS, teamColor, teamHeroColor } from "@/lib/team-assets";
 import {
   HISTORIC_TEAM_NAMES,
   PLAYER_META,
+  PLAYER_PROFILES,
   ageAtSnapshot,
   allPlayerSlugs,
   careerTeams,
@@ -96,6 +97,14 @@ export default async function PlayerPage({ params }: Params) {
   const teamShare = (p.salary / s.official) * 100;
   const teammates = team.players
     .filter((x) => x.name !== p.name)
+    .sort((a, b) => b.salary - a.salary)
+    .slice(0, 6);
+
+  // Other players at the same primary position, highest-paid first. Gives the
+  // player page outbound links to peers and into the comparison tools.
+  const primaryPos = p.pos.split("/")[0].trim();
+  const samePosition = Object.values(PLAYER_PROFILES)
+    .filter((x) => x.slug !== p.slug && x.pos.split("/")[0].trim() === primaryPos && x.seasons.length > 0)
     .sort((a, b) => b.salary - a.salary)
     .slice(0, 6);
 
@@ -652,6 +661,51 @@ export default async function PlayerPage({ params }: Params) {
             </Link>
           </div>
         </div>
+
+        {samePosition.length > 0 && (
+          <div className="card mt-4 p-6">
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <h2 className="text-lg font-bold text-ink">Peers at {primaryPos}</h2>
+                <p className="mt-1 text-sm text-gray-500">
+                  Other {primaryPos}s at the same primary position, ranked by {LEAGUE.season} salary.
+                </p>
+              </div>
+              <Link href="/player-comparison" className="text-sm font-semibold text-court hover:underline">
+                Compare players side by side →
+              </Link>
+            </div>
+            <ul className="mt-4 grid gap-1 sm:grid-cols-2">
+              {samePosition.map((peer) => {
+                const peerTeam = INITIAL_TEAMS.find((t) => t.id === peer.team);
+                return (
+                  <li key={peer.slug}>
+                    <Link
+                      href={`/players/${peer.slug}`}
+                      className="flex items-center justify-between gap-2 rounded-lg px-2 py-2 transition hover:bg-orange-50/60"
+                    >
+                      <span className="flex min-w-0 items-center gap-2">
+                        <PlayerAvatar
+                          name={peer.name}
+                          teamAbbr={peerTeam?.abbr ?? peer.team.toUpperCase()}
+                          size={26}
+                          espnId={peer.id}
+                        />
+                        <span className="truncate text-sm font-semibold text-ink hover:text-court">{peer.name}</span>
+                        <span className="shrink-0 rounded bg-gray-100 px-1.5 py-0.5 text-[10px] font-bold text-gray-500">
+                          {peerTeam?.abbr ?? peer.team.toUpperCase()}
+                        </span>
+                      </span>
+                      <span className="shrink-0 text-xs tabular-nums text-gray-500">
+                        ${peer.salary.toFixed(2)}M
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        )}
 
         <p className="mt-6 text-xs leading-relaxed text-gray-400">
           Bio, awards, jersey number and season stats:{" "}

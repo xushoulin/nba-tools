@@ -75,6 +75,23 @@ export default async function TeamPage({ params }: Params) {
   const firstApronDelta = s.official - LEAGUE.firstApron;
   const secondApronDelta = s.official - LEAGUE.secondApron;
 
+  // Statistical leaders from the same ESPN career averages used on player pages.
+  // [GP, MPG, PPG, RPG, APG] — only players with a career line are ranked.
+  const statCandidates = team.players
+    .map((pl) => {
+      const profile = profileFor(team.abbr, pl.name);
+      return profile?.career ? { player: pl, slug: profile.slug, career: profile.career } : null;
+    })
+    .filter((x): x is { player: (typeof team.players)[number]; slug: string; career: number[] } => Boolean(x));
+  const statLeaders = [
+    { label: "Points per game", idx: 2, key: "ppg" },
+    { label: "Rebounds per game", idx: 3, key: "rpg" },
+    { label: "Assists per game", idx: 4, key: "apg" },
+  ].map((stat) => ({
+    ...stat,
+    leaders: [...statCandidates].sort((a, b) => b.career[stat.idx] - a.career[stat.idx]).slice(0, 3),
+  }));
+
   const posSpend = {
     Guards: sortedPlayers.filter((p) => p.pos.includes("G")).reduce((sum, p) => sum + p.salary, 0),
     Forwards: sortedPlayers.filter((p) => p.pos.includes("F") && !p.pos.includes("G")).reduce((sum, p) => sum + p.salary, 0),
@@ -435,6 +452,48 @@ export default async function TeamPage({ params }: Params) {
           </div>
         </div>
       </section>
+
+      {/* ---------- statistical leaders ---------- */}
+      {statLeaders.some((group) => group.leaders.length > 0) && (
+        <section className="mx-auto max-w-6xl px-4 pb-10">
+          <div className="card p-6">
+            <h2 className="text-xl font-bold text-ink">Career statistical leaders</h2>
+            <p className="mt-1 text-sm text-gray-500">
+              Top players on this roster by career averages from ESPN. Tap a name for the full profile, season log and
+              contract comparables.
+            </p>
+            <div className="mt-5 grid gap-6 sm:grid-cols-3">
+              {statLeaders
+                .filter((group) => group.leaders.length > 0)
+                .map((group) => (
+                  <div key={group.key}>
+                    <h3 className="text-xs font-bold uppercase tracking-wide text-gray-500">{group.label}</h3>
+                    <ul className="mt-3 space-y-2">
+                      {group.leaders.map((entry, i) => (
+                        <li key={entry.slug}>
+                          <Link
+                            href={`/players/${entry.slug}`}
+                            className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 transition hover:bg-orange-50/60"
+                          >
+                            <span className="flex min-w-0 items-center gap-2">
+                              <span className="w-4 shrink-0 text-xs font-bold text-gray-400">{i + 1}</span>
+                              <span className="truncate text-sm font-semibold text-ink hover:text-court">
+                                {entry.player.name}
+                              </span>
+                            </span>
+                            <span className="shrink-0 text-sm font-bold tabular-nums text-court">
+                              {entry.career[group.idx].toFixed(1)}
+                            </span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ---------- context ---------- */}
       <section className="mx-auto max-w-6xl px-4 pb-12">
