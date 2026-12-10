@@ -4,9 +4,369 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-08T22:10:34.314Z",
+  "generatedAt": "2026-12-10T01:14:05.907Z",
   "count": 180,
   "items": [
+    {
+      "id": "50735327",
+      "slug": "dejounte-murray-to-make-suns-debut-thursday-vs-thunder-50735327",
+      "title": "Dejounte Murray to make Suns debut Thursday vs. Thunder",
+      "summary": "Dejounte Murray is set to make his Phoenix Suns debut Thursday against the Oklahoma City Thunder.",
+      "published": "2026-12-09T23:07:38.000Z",
+      "updated": "2026-12-09T23:07:38.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50735327/dejounte-murray-make-suns-debut-thursday-vs-thunder",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757896_600x400_3-2.jpg",
+        "alt": "Booker Murray [600x400]",
+        "credit": "Joe Camporeale-Imagn Images"
+      },
+      "teams": [
+        "New Orleans Pelicans",
+        "Phoenix Suns"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50734635",
+      "slug": "ex-nba-player-malik-beasley-pleads-guilty-to-altering-play-to-aid-gamble-50734635",
+      "title": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
+      "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
+      "published": "2026-12-09T22:47:50.000Z",
+      "updated": "2026-12-09T22:47:50.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+      "author": "Michael Rothstein",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1202/r1754612_1296x729_16-9.jpg",
+        "alt": "Detroit Pistons guard Malik Beasley reacts during the second half of Game 1 in an NBA basketball first-round playoff series against the New York Knicks, April 19, 2025, in New York.",
+        "credit": "AP Photo/Julia Demaree Nikhinson"
+      },
+      "teams": [
+        "Milwaukee Bucks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50734990",
+      "slug": "kawhi-leonard-assigned-to-g-league-for-practice-amid-knee-rehab-50734990",
+      "title": "Kawhi Leonard assigned to G League for practice amid knee rehab",
+      "summary": "Kawhi Leonard was assigned to the Raptors' G League affiliate on Wednesday and there's optimism he could return to the court in the coming weeks.",
+      "published": "2026-12-09T22:25:51.000Z",
+      "updated": "2026-12-09T22:25:51.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1022/r1734364_600x400_3-2.jpg",
+        "alt": "Kawhi Leonard [600x400]",
+        "credit": "Photo by Cole Burston/Getty Images"
+      },
+      "teams": [
+        "Toronto Raptors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50734546",
+      "slug": "king-of-new-york-knicks-star-brunson-named-times-2026-athlete-of-the-yea-50734546",
+      "title": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
+      "summary": "After a season that included an NBA title, the NBA Cup and spreading his influence as the \"King of New York,\" Knicks guard Jalen Brunson was named Time magazine's \"Athlete of the Year\" on Wednesday.",
+      "published": "2026-12-09T21:15:20.000Z",
+      "updated": "2026-12-09T21:15:20.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
+      "author": "Kalan Hooks",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0616/r1674413_600x400_3-2.jpg",
+        "alt": "Jalen Brunson  [600x400]",
+        "credit": "Jim Poorten/NBAE via Getty Images"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50727843",
+      "slug": "raptors-kawhi-leonard-knee-says-not-playing-is-frustrating-50727843",
+      "title": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+      "summary": "Kawhi Leonard (knee) says it's frustrating not to be able to help Toronto win, but he's crediting his teammates for playing well without him.",
+      "published": "2026-12-09T19:52:47.000Z",
+      "updated": "2026-12-09T19:52:47.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757574_600x400_3-2.jpg",
+        "alt": "Kawhi Leonard [600x400]",
+        "credit": "Kenny Giarla/NBAE via Getty Images"
+      },
+      "teams": [
+        "Toronto Raptors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
+      "published": "2026-12-09T17:42:02.000Z",
+      "updated": "2026-12-09T17:42:02.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
+        "alt": "Anthony Davis of the Washington Wizards looks on during the game against the Memphis Grizzlies on Nov. 16, 2026, at Capital One Arena in Washington, DC.",
+        "credit": "Photo by Kenny Giarla/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50717440",
+      "slug": "top-moments-highlights-as-spurs-celtics-advance-to-nba-cup-final-in-indi-50717440",
+      "title": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
+      "summary": "The San Antonio Spurs and Boston Celtics advanced after winning their respective NBA Cup semifinals on Tuesday.",
+      "published": "2026-12-09T13:10:36.000Z",
+      "updated": "2026-12-09T13:10:36.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757575_608x342_16-9.jpg",
+        "alt": "spurs grizz live file [608x342]",
+        "credit": "(Photo by Joe Murphy/NBAE via Getty Images)"
+      },
+      "teams": [
+        "Atlanta Hawks",
+        "Boston Celtics",
+        "San Antonio Spurs",
+        "Memphis Grizzlies"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50658808",
+      "slug": "what-to-make-of-the-early-season-nba-injury-wave-theories-potential-solu-50658808",
+      "title": "What to make of the early-season NBA injury wave: Theories, potential solutions",
+      "summary": "Players, coaches and league insiders offer their thoughts on the early-season injury onslaught that has impacted the NBA for years.",
+      "published": "2026-12-09T12:09:54.000Z",
+      "updated": "2026-12-09T12:09:54.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1202/16x9.png",
+        "alt": "Is the NBA's injury epidemic real, imagined or somewhere in-between?",
+        "credit": "ESPN"
+      },
+      "teams": [
+        "Oklahoma City Thunder",
+        "Minnesota Timberwolves",
+        "Golden State Warriors",
+        "Toronto Raptors",
+        "Detroit Pistons",
+        "Indiana Pacers",
+        "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50730962",
+      "slug": "tatum-makes-season-high-7-3s-as-the-celtics-beat-the-hawks-111-97-to-rea-50730962",
+      "title": "Tatum makes season-high 7 3s as the Celtics beat the Hawks 111-97 to reach the NBA Cup final",
+      "summary": "Jayson Tatum scored 33 points, making a season-high seven 3-pointers, and the Boston Celtics beat the Atlanta Hawks 111-97 on Tuesday night to advance to the NBA Cup final.",
+      "published": "2026-12-09T12:09:37.000Z",
+      "updated": "2026-12-09T12:09:37.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937079",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Atlanta Hawks",
+        "Boston Celtics"
+      ],
+      "matchup": "Boston Celtics @ Atlanta Hawks"
+    },
+    {
+      "id": "50725768",
+      "slug": "nba-power-rankings-where-all-30-teams-rank-this-week-50725768",
+      "title": "NBA Power Rankings: Where all 30 teams rank this week",
+      "summary": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams.",
+      "published": "2026-12-09T12:07:27.000Z",
+      "updated": "2026-12-09T12:07:27.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons",
+      "author": "NBA Insiders",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/nba_power_rankings_26_12_09_16x9_1296x729.jpg",
+        "alt": "NBA Power Rankings 12-9",
+        "credit": "ESPN Illustration"
+      },
+      "teams": [
+        "Philadelphia 76ers",
+        "Boston Celtics",
+        "Detroit Pistons",
+        "Atlanta Hawks",
+        "New York Knicks",
+        "Toronto Raptors",
+        "Cleveland Cavaliers",
+        "Miami Heat",
+        "Charlotte Hornets",
+        "Washington Wizards",
+        "Indiana Pacers",
+        "Orlando Magic",
+        "Brooklyn Nets",
+        "Chicago Bulls",
+        "Milwaukee Bucks",
+        "Los Angeles Lakers",
+        "San Antonio Spurs",
+        "Oklahoma City Thunder",
+        "Golden State Warriors",
+        "Minnesota Timberwolves",
+        "Houston Rockets",
+        "Memphis Grizzlies",
+        "Portland Trail Blazers",
+        "Dallas Mavericks",
+        "Denver Nuggets",
+        "New Orleans Pelicans",
+        "Phoenix Suns",
+        "LA Clippers",
+        "Sacramento Kings",
+        "Utah Jazz"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50728431",
+      "slug": "spurs-dylan-harper-keldon-johnson-exit-nba-cup-semifinal-win-with-injuri-50728431",
+      "title": "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries",
+      "summary": "Spurs guard Dylan Harper injured his right ankle in the first quarter of Tuesday night's NBA Cup semifinal against the Grizzlies and was ruled out. Forward Keldon Johnson also sustained a right hamstring injury in the fourth quarter.",
+      "published": "2026-12-09T07:35:46.000Z",
+      "updated": "2026-12-09T07:35:46.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury",
+      "author": "Michael C. Wright",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757584_600x400_3-2.jpg",
+        "alt": "Dylan Harper [600x400]",
+        "credit": "Justin Ford/Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50729150",
+      "slug": "victor-wembanyama-drops-35-as-spurs-steamroll-grizzlies-to-reach-nba-cup-50729150",
+      "title": "Victor Wembanyama drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+      "summary": "Victor Wembanyama scored 20 of his 35 points in the first quarter, and the Spurs reached the NBA Cup final with a wire-to-wire 109-91 win over the Grizzlies.",
+      "published": "2026-12-09T07:33:43.000Z",
+      "updated": "2026-12-09T07:33:43.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757598_600x400_3-2.jpg",
+        "alt": "Victor Wembanyama [600x400]",
+        "credit": "Petre Thomas-Imagn Images"
+      },
+      "teams": [
+        "Memphis Grizzlies",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "49577473",
+      "slug": "2026-nba-cup-schedule-scores-semifinal-takeaways-and-updates-49577473",
+      "title": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
+      "published": "2026-12-09T07:12:17.000Z",
+      "updated": "2026-12-09T07:12:17.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-semifinal-highlights-updates",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
+        "alt": "wemby [608x342]",
+        "credit": "Photo by Joe Murphy/NBAE via Getty Images"
+      },
+      "teams": [
+        "Boston Celtics",
+        "Atlanta Hawks",
+        "Dallas Mavericks",
+        "Detroit Pistons",
+        "Memphis Grizzlies",
+        "Philadelphia 76ers",
+        "Portland Trail Blazers",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50729115",
+      "slug": "wembanyama-has-35-points-and-14-rebounds-as-the-spurs-beat-the-grizzlies-50729115",
+      "title": "Wembanyama has 35 points and 14 rebounds as the Spurs beat the Grizzlies to reach the NBA Cup final",
+      "summary": "Victor Wembanyama had 35 points and 14 rebounds, Stephon Castle added 20 points and the San Antonio Spurs built an early lead and led wire-to-wire Tuesday night in a 109-91 victory over the Memphis Grizzlies that sent them to the NBA Cup final.",
+      "published": "2026-12-09T06:40:32.000Z",
+      "updated": "2026-12-09T06:40:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937080",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Memphis Grizzlies",
+        "San Antonio Spurs"
+      ],
+      "matchup": "San Antonio Spurs @ Memphis Grizzlies"
+    },
+    {
+      "id": "50727809",
+      "slug": "celtics-beat-hawks-behind-jayson-tatum-to-reach-nba-cup-final-50727809",
+      "title": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
+      "summary": "Jayson Tatum scored 33 points, making a season-high seven 3-pointers, and the Celtics beat the Hawks 111-97 on Tuesday night to advance to the NBA Cup final, where they will face the Spurs at Hinkle Fieldhouse.",
+      "published": "2026-12-09T06:31:55.000Z",
+      "updated": "2026-12-09T06:31:55.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final",
+      "author": "David Dennis Jr.",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757576_600x400_3-2.jpg",
+        "alt": "Jayson Tatum [600x400]",
+        "credit": "Kevin C. Cox/Getty Images"
+      },
+      "teams": [
+        "Boston Celtics",
+        "Atlanta Hawks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50723633",
+      "slug": "grizzlies-without-ty-jerome-jerami-grant-in-nba-cup-semifinal-vs-spurs-50723633",
+      "title": "Grizzlies without Ty Jerome, Jerami Grant in NBA Cup semifinal vs. Spurs",
+      "summary": "Memphis Grizzlies guard Ty Jerome and forward Jerami Grant will miss Tuesday's NBA Cup semifinal against the San Antonio Spurs, the team announced.",
+      "published": "2026-12-09T02:57:31.000Z",
+      "updated": "2026-12-09T02:57:31.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
+      "author": "Anthony Gharib",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1104/r1741065_600x400_3-2.jpg",
+        "alt": "Ty Jerome #2 of the Memphis Grizzlies brings the ball up the court during the game against the Sacramento Kings on October 25, 2026 at Golden 1 Center in Sacramento, California.",
+        "credit": "Rocky Widner/NBAE via Getty Images"
+      },
+      "teams": [
+        "Memphis Grizzlies"
+      ],
+      "matchup": null
+    },
     {
       "id": "50721156",
       "slug": "sources-nancy-walton-laurie-group-favorite-to-win-bid-for-nbas-las-vegas-50721156",
@@ -70,44 +430,6 @@
         "Sacramento Kings",
         "Milwaukee Bucks"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50723633",
-      "slug": "grizzlies-leading-scorer-ty-jerome-hamstring-to-miss-nba-cup-semi-vs-spu-50723633",
-      "title": "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs",
-      "summary": "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.",
-      "published": "2026-12-08T18:43:13.000Z",
-      "updated": "2026-12-08T18:43:13.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs",
-      "author": "Anthony Gharib",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1104/r1741065_600x400_3-2.jpg",
-        "alt": "Ty Jerome #2 of the Memphis Grizzlies brings the ball up the court during the game against the Sacramento Kings on October 25, 2026 at Golden 1 Center in Sacramento, California.",
-        "credit": "Rocky Widner/NBAE via Getty Images"
-      },
-      "teams": [
-        "Memphis Grizzlies"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "published": "2026-12-08T17:40:59.000Z",
-      "updated": "2026-12-08T17:40:59.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1206/r1756603_608x342_16-9.jpg",
-        "alt": "Anthony Davis of the Washington Wizards looks on during the game against the Memphis Grizzlies on Nov. 16, 2026, at Capital One Arena in Washington, DC.",
-        "credit": "Photo by Kenny Giarla/NBAE via Getty Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
@@ -621,33 +943,6 @@
       "teams": [
         "Detroit Pistons",
         "Boston Celtics"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "49577473",
-      "slug": "2026-nba-cup-schedule-scores-quarterfinal-takeaways-and-updates-49577473",
-      "title": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals.",
-      "published": "2026-12-06T07:51:33.000Z",
-      "updated": "2026-12-06T07:51:33.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1206/r1756170_1296x729_16-9.jpg",
-        "alt": "Jayson Tatum",
-        "credit": "Chris Schwegler/NBAE via Getty Images"
-      },
-      "teams": [
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Dallas Mavericks",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Philadelphia 76ers",
-        "Portland Trail Blazers",
-        "San Antonio Spurs"
       ],
       "matchup": null
     },
@@ -3220,271 +3515,6 @@
         "San Antonio Spurs"
       ],
       "matchup": "San Antonio Spurs @ Portland Trail Blazers"
-    },
-    {
-      "id": "50601999",
-      "slug": "deanthony-melton-scores-24-points-matches-career-high-with-eight-3s-as-w-50601999",
-      "title": "De'Anthony Melton scores 24 points, matches career high with eight 3s as Warriors beat Kings 129-110",
-      "summary": "De'Anthony Melton scored 24 points and matched his career high with eight 3-pointers and the Golden State Warriors made 20 total 3s on the way to a 129-110 win over the Sacramento Kings in an NBA Cup game on Wednesday night.",
-      "published": "2026-11-26T05:33:42.000Z",
-      "updated": "2026-11-26T05:33:42.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909324",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Golden State Warriors",
-        "Sacramento Kings"
-      ],
-      "matchup": "Sacramento Kings @ Golden State Warriors"
-    },
-    {
-      "id": "50601173",
-      "slug": "timberwolves-beat-the-thunder-113-106-to-improve-to-3-0-in-nba-cup-play-50601173",
-      "title": "Timberwolves beat the Thunder 113-106 to improve to 3-0 in NBA Cup play",
-      "summary": "Jaden McDaniels had 32 points and 10 rebounds, LaMelo Ball added 19 points before leaving with an ankle injury and the Minnesota Timberwolves improved to 3-0 in NBA Cup play with a 113-106 win over the Oklahoma City Thunder on Wednesday night.",
-      "published": "2026-11-26T04:34:32.000Z",
-      "updated": "2026-11-26T04:34:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909320",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Oklahoma City Thunder",
-        "Minnesota Timberwolves"
-      ],
-      "matchup": "Minnesota Timberwolves @ Oklahoma City Thunder"
-    },
-    {
-      "id": "50601463",
-      "slug": "kevin-durant-reaches-33-000-points-as-rockets-beat-suns-50601463",
-      "title": "Kevin Durant reaches 33,000 points as Rockets beat Suns",
-      "summary": "Kevin Durant scored 20 points and became the fifth player in NBA history to reach 33,000 points, helping the Houston Rockets beat the Phoenix Suns 116-104 on Wednesday night.",
-      "published": "2026-11-26T04:20:32.000Z",
-      "updated": "2026-11-26T04:20:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909323",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Houston Rockets",
-        "Phoenix Suns"
-      ],
-      "matchup": "Phoenix Suns @ Houston Rockets"
-    },
-    {
-      "id": "50595534",
-      "slug": "ex-bucks-guard-kevin-porter-jr-signs-with-magic-50595534",
-      "title": "Ex-Bucks guard Kevin Porter Jr. signs with Magic",
-      "summary": "Free agent guard Kevin Porter Jr. has signed with the Magic.",
-      "published": "2026-11-26T03:53:13.000Z",
-      "updated": "2026-11-26T03:53:13.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50595534/agent-kevin-porter-jr-finalizing-2-year-deal-magic",
-      "author": "Shams Charania",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2025/1023/r1564926_1296x729_16-9.jpg",
-        "alt": "Kevin Porter Jr. [1296x729]",
-        "credit": "Michael McLoone-Imagn Images"
-      },
-      "teams": [
-        "Orlando Magic"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50601237",
-      "slug": "randle-scores-28-points-to-lead-nets-past-bucks-104-97-in-nba-cup-action-50601237",
-      "title": "Randle scores 28 points to lead Nets past Bucks 104-97 in NBA Cup action",
-      "summary": "Julius Randle scored 28 points and Noah Clowney had 17 as the Brooklyn Nets beat the Milwaukee Bucks 104-97 to snap a five-game losing streak on Wednesday night in NBA Cup play.",
-      "published": "2026-11-26T03:45:32.000Z",
-      "updated": "2026-11-26T03:45:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909322",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Milwaukee Bucks",
-        "Brooklyn Nets"
-      ],
-      "matchup": "Brooklyn Nets @ Milwaukee Bucks"
-    },
-    {
-      "id": "50601186",
-      "slug": "wells-and-jerome-lead-the-grizzlies-to-a-115-97-win-over-the-clippers-wh-50601186",
-      "title": "Wells and Jerome lead the Grizzlies to a 115-97 win over the Clippers, who fall to 0-9 on the road",
-      "summary": "Jaylen Wells scored 19 points, Ty Jerome added 17 points and seven assists, and the Memphis Grizzles beat the Clippers 115-70 on Wednesday night in an NBA Cup game, dropping Los Angeles to 0-9 on the road.",
-      "published": "2026-11-26T03:42:32.000Z",
-      "updated": "2026-11-26T03:42:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909321",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Memphis Grizzlies",
-        "LA Clippers"
-      ],
-      "matchup": "LA Clippers @ Memphis Grizzlies"
-    },
-    {
-      "id": "50600879",
-      "slug": "knicks-blow-by-the-cavaliers-in-the-fourth-win-121-102-for-sixth-straigh-50600879",
-      "title": "Knicks blow by the Cavaliers in the fourth, win 121-102 for sixth straight victory",
-      "summary": "Jose Alvarado scored a season-high 21 points, Mikal Bridges had a season-best 19 and the New York Knicks rode a blitz by their bench to a 121-102 victory over the Cleveland Cavaliers on Wednesday night that extended their winning streak to six.",
-      "published": "2026-11-26T03:12:35.000Z",
-      "updated": "2026-11-26T03:12:35.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909319",
-      "author": null,
-      "image": null,
-      "teams": [
-        "New York Knicks",
-        "Cleveland Cavaliers"
-      ],
-      "matchup": "Cleveland Cavaliers @ New York Knicks"
-    },
-    {
-      "id": "50600620",
-      "slug": "matas-buzelis-scores-24-as-bulls-hold-on-to-beat-hornets-107-105-for-2nd-50600620",
-      "title": "Matas Buzelis scores 24 as Bulls hold on to beat Hornets 107-105 for 2nd straight win",
-      "summary": "Matas Buzelis scored 24 points, Josh Giddey added 12 points, 11 rebounds and seven assists, and the Chicago Bulls handed the Charlotte Hornets their seventh straight loss 107-105 on Wednesday night.",
-      "published": "2026-11-26T02:44:35.000Z",
-      "updated": "2026-11-26T02:44:35.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909318",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Charlotte Hornets",
-        "Chicago Bulls"
-      ],
-      "matchup": "Chicago Bulls @ Charlotte Hornets"
-    },
-    {
-      "id": "50599517",
-      "slug": "lebron-james-has-his-1st-triple-double-for-the-76ers-in-a-win-over-the-h-50599517",
-      "title": "LeBron James has his 1st triple-double for the 76ers in a win over the Heat",
-      "summary": "LeBron James had 25 points, 12 assists and 10 rebounds for his first triple-double with Philadelphia, and Tyrese Maxey scored 30 points to lead the 76ers to a 111-104 victory over the Miami Heat in an NBA Cup game Wednesday night.",
-      "published": "2026-11-26T00:42:33.000Z",
-      "updated": "2026-11-26T00:42:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909317",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Philadelphia 76ers",
-        "Miami Heat"
-      ],
-      "matchup": "Miami Heat @ Philadelphia 76ers"
-    },
-    {
-      "id": "50597465",
-      "slug": "austin-reaves-rejoins-lakers-for-full-practice-no-call-yet-on-facing-spu-50597465",
-      "title": "Austin Reaves rejoins Lakers for full practice, no call yet on facing Spurs",
-      "summary": "Austin Reaves returned to his first full practice since suffering a left heel bruise, although his status for Friday's game vs. the Spurs is uncertain.",
-      "published": "2026-11-25T22:13:32.000Z",
-      "updated": "2026-11-25T22:13:32.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50597465/austin-reaves-rejoins-lakers-full-practice-tbd-face-spurs",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0509/r1655741_600x600_1-1.jpg",
-        "alt": "Austin Reaves [600x600]",
-        "credit": "Alonzo Adams-Imagn Images"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50596747",
-      "slug": "76ers-joel-embiid-out-vs-heat-misses-second-straight-game-due-to-illness-50596747",
-      "title": "76ers' Joel Embiid out vs. Heat, misses second straight game due to illness",
-      "summary": "76ers center Joel Embiid will miss Wednesday night's game against the Heat with an illness.",
-      "published": "2026-11-25T20:53:38.000Z",
-      "updated": "2026-11-25T20:53:38.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50596747/76ers-star-joel-embiid-vs-heat-due-illness",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0904/r1711559_1296x729_16-9.jpg",
-        "alt": "Embiid\n [1296x729]",
-        "credit": "Kyle Ross-Imagn Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50592935",
-      "slug": "where-to-watch-cade-cunningham-as-deuce-sangfroid-a-pistons-documentary-50592935",
-      "title": "Where to watch 'Cade Cunningham as Deuce Sangfroid,' a Pistons documentary",
-      "summary": "The documentary shows a behind-the-scenes look at the Detroit Pistons star.",
-      "published": "2026-11-25T20:46:52.000Z",
-      "updated": "2026-11-25T20:46:52.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50592935/watch-cade-cunningham-documentary-deuce-sangfroid",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0516/r1658702_608x342_16-9.jpg",
-        "alt": "Cade Cunningham",
-        "credit": "Nathaniel S. Butler/NBA/Getty Images"
-      },
-      "teams": [
-        "Detroit Pistons"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50583781",
-      "slug": "nba-power-rankings-whom-is-each-team-most-thankful-for-this-year-50583781",
-      "title": "NBA Power Rankings: Whom is each team most thankful for this year?",
-      "summary": "Here's where all 30 teams rank this week -- and the one person each franchise should be thanking most.",
-      "published": "2026-11-25T17:23:35.000Z",
-      "updated": "2026-11-25T17:23:35.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
-      "author": "NBA Insiders",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1124/nba_power6_cr_16x9_576x324.jpg",
-        "alt": "Damian Lillard, AJ Dybantsa & Jonathan Kuminga",
-        "credit": "ESPN"
-      },
-      "teams": [
-        "Philadelphia 76ers",
-        "Boston Celtics",
-        "Detroit Pistons",
-        "Atlanta Hawks",
-        "New York Knicks",
-        "Toronto Raptors",
-        "Cleveland Cavaliers",
-        "Miami Heat",
-        "Charlotte Hornets",
-        "Washington Wizards",
-        "Indiana Pacers",
-        "Orlando Magic",
-        "Brooklyn Nets",
-        "Chicago Bulls",
-        "Milwaukee Bucks",
-        "Los Angeles Lakers",
-        "San Antonio Spurs",
-        "Oklahoma City Thunder",
-        "Golden State Warriors",
-        "Minnesota Timberwolves",
-        "Houston Rockets",
-        "Memphis Grizzlies",
-        "Portland Trail Blazers",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "LA Clippers",
-        "Sacramento Kings",
-        "Utah Jazz"
-      ],
-      "matchup": null
     }
   ]
 }
