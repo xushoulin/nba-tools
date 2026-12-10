@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import PlayerAvatar from "@/components/teams/PlayerAvatar";
 import PlayersDirectory, {
   type DirectoryPlayer,
   type DirectoryTeamGroup,
@@ -16,6 +17,10 @@ export const metadata: Metadata = {
 };
 
 const TEAM_BY_ID = new Map(INITIAL_TEAMS.map((t) => [t.id, t]));
+
+// Players appearing in Google Trends' rising queries (US, Dec 2026). Kept as
+// slugs so the block only renders profiles that exist in the local dataset.
+const TRENDING_SLUGS = ["tyler-herro", "isaiah-stewart", "scoot-henderson", "naz-reid", "dylan-harper", "jaylen-brown"];
 
 const PLAYERS_BY_TEAM = (() => {
   const groups = new Map<string, PlayerProfile[]>();
@@ -122,6 +127,47 @@ export default function PlayersIndex() {
           .
         </p>
       </header>
+
+      <section className="card mt-8 p-6">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-bold text-ink">Trending player searches</h2>
+            <p className="mt-1 text-sm text-gray-500">
+              Names rising in US Google Trends right now. Open a profile for career stats, honours and contract context.
+            </p>
+          </div>
+          <Link href="/salaries" className="text-sm font-semibold text-court hover:underline">
+            All salaries →
+          </Link>
+        </div>
+        <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+          {TRENDING_SLUGS.map((slug) => {
+            const player = PLAYER_PROFILES[slug];
+            if (!player) return null;
+            const team = TEAM_BY_ID.get(player.team);
+            return (
+              <Link
+                key={slug}
+                href={`/players/${slug}`}
+                className="flex items-center justify-between gap-2 rounded-lg border border-gray-200 px-3 py-2 transition hover:border-court hover:bg-orange-50/40"
+              >
+                <span className="flex min-w-0 items-center gap-2.5">
+                  <PlayerAvatar name={player.name} teamAbbr={team?.abbr ?? player.team.toUpperCase()} size={28} espnId={player.id} />
+                  <span className="min-w-0">
+                    <span className="block truncate text-sm font-semibold text-ink hover:text-court">{player.name}</span>
+                    <span className="block text-[11px] text-gray-500">
+                      {team?.abbr ?? player.team.toUpperCase()} · {player.pos}
+                    </span>
+                  </span>
+                </span>
+                <span className="shrink-0 text-xs font-bold tabular-nums text-court">
+                  ${player.salary.toFixed(1)}M
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
 
       <PlayersDirectory groups={DIRECTORY_GROUPS} allPlayers={ALL_DIRECTORY_PLAYERS} />
 

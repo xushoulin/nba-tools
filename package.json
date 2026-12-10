@@ -10,7 +10,8 @@
     "start": "node scripts/preview.mjs",
     "lint": "next lint",
     "news": "node scripts/news/build-news.mjs",
-    "schedule": "node scripts/schedule/build-schedule.mjs"
+    "schedule": "node scripts/schedule/build-schedule.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "next": "^15.1.0",
