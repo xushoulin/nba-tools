@@ -4,9 +4,367 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-10T01:14:05.907Z",
+  "generatedAt": "2026-12-11T04:02:19.509Z",
   "count": 180,
   "items": [
+    {
+      "id": "50748327",
+      "slug": "barnes-continues-his-torrid-stretch-as-raptors-beat-bucks-130-119-50748327",
+      "title": "Barnes continues his torrid stretch as Raptors beat Bucks 130-119",
+      "summary": "Scottie Barnes had 27 points and a season-high 11 assists, Jamison Battle scored all 23 of his points in the first half and the Toronto Raptors beat the Milwaukee Bucks 130-119 on Thursday night.",
+      "published": "2026-12-11T03:41:33.000Z",
+      "updated": "2026-12-11T03:41:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937112",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Milwaukee Bucks",
+        "Toronto Raptors"
+      ],
+      "matchup": "Toronto Raptors @ Milwaukee Bucks"
+    },
+    {
+      "id": "50747556",
+      "slug": "dwyane-wades-son-zaire-indicted-on-attempted-murder-animal-cruelty-charg-50747556",
+      "title": "Dwyane Wade's son Zaire indicted on attempted murder, animal cruelty charges",
+      "summary": "Zaire Wade pleaded not guilty to four charges, including attempted murder and animal cruelty, after an indictment was unsealed this week in Los Angeles.",
+      "published": "2026-12-11T03:38:25.000Z",
+      "updated": "2026-12-11T03:38:25.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50747556/dwyane-wade-son-zaire-charged-attempted-murder",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2023/0531/r1180545_600x400_3-2.jpg",
+        "alt": "Zaire Wade [600x400]",
+        "credit": "Julien Bacot/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50748299",
+      "slug": "randle-scores-32-rookie-brown-has-career-high-29-as-nets-beat-pelicans-1-50748299",
+      "title": "Randle scores 32, rookie Brown has career-high 29 as Nets beat Pelicans 121-116 in overtime",
+      "summary": "Julius Randle scored 32 points and rookie Mikel Brown Jr. had a career-high 29 as the Brooklyn Nets held off the New Orleans Pelicans 121-116 in overtime on Thursday night.",
+      "published": "2026-12-11T03:36:32.000Z",
+      "updated": "2026-12-11T03:36:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937110",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Brooklyn Nets",
+        "New Orleans Pelicans"
+      ],
+      "matchup": "New Orleans Pelicans @ Brooklyn Nets"
+    },
+    {
+      "id": "50747544",
+      "slug": "warriors-jimmy-butler-moses-moody-reaching-later-stages-of-rehab-50747544",
+      "title": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
+      "summary": "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process.",
+      "published": "2026-12-11T03:27:28.000Z",
+      "updated": "2026-12-11T03:27:28.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50747544/warriors-jimmy-butler-moses-moody-later-stages-rehab",
+      "author": "Anthony Slater",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0904/r1711560_600x400_3-2.jpg",
+        "alt": "Butler\n [600x400]",
+        "credit": "Robert Edwards-Imagn Images"
+      },
+      "teams": [
+        "Golden State Warriors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50748226",
+      "slug": "antetokounmpo-adebayo-lead-heat-in-139-89-rout-of-cavaliers-50748226",
+      "title": "Antetokounmpo, Adebayo lead Heat in 139-89 rout of Cavaliers",
+      "summary": "Giannis Antetokounmpo scored 21 points, Bam Adebayo had 20 points and 11 rebounds, and the Miami Heat routed the Cleveland Cavaliers 139-89 on Thursday night.",
+      "published": "2026-12-11T03:25:32.000Z",
+      "updated": "2026-12-11T03:25:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937111",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Miami Heat",
+        "Cleveland Cavaliers"
+      ],
+      "matchup": "Cleveland Cavaliers @ Miami Heat"
+    },
+    {
+      "id": "50748150",
+      "slug": "josh-giddey-scores-18-as-the-bulls-squeak-past-the-magic-106-101-ending-50748150",
+      "title": "Josh Giddey scores 18 as the Bulls squeak past the Magic 106-101, ending Orlando's 4-game win streak",
+      "summary": "Josh Giddey had 18 points and eight rebounds, and his floater in the final minute helped the Chicago Bulls beat the Orlando Magic 106-101 on Thursday night.",
+      "published": "2026-12-11T03:17:32.000Z",
+      "updated": "2026-12-11T03:17:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937108",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Orlando Magic",
+        "Chicago Bulls"
+      ],
+      "matchup": "Chicago Bulls @ Orlando Magic"
+    },
+    {
+      "id": "50747823",
+      "slug": "karl-anthony-towns-scores-33-knicks-rally-to-beat-hornets-114-103-to-sna-50747823",
+      "title": "Karl-Anthony Towns scores 33, Knicks rally to beat Hornets 114-103 to snap a 5-game losing streak",
+      "summary": "Karl-Anthony Towns had 33 points and 10 rebounds, Jalen Brunson scored 18 of his 22 points in the second half, and the New York Knicks rallied from a 13-point deficit to beat the Charlotte Hornets 114-103 on Thursday night to snap a five-game losing...",
+      "published": "2026-12-11T02:49:34.000Z",
+      "updated": "2026-12-11T02:49:34.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937107",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Charlotte Hornets",
+        "New York Knicks"
+      ],
+      "matchup": "New York Knicks @ Charlotte Hornets"
+    },
+    {
+      "id": "50747706",
+      "slug": "youngs-key-shot-wizards-20-blocks-lead-to-106-105-win-over-pacers-to-sna-50747706",
+      "title": "Young's key shot, Wizards' 20 blocks lead to 106-105 win over Pacers to snap Indy's streak at 3",
+      "summary": "Trae Young had 26 points and 12 assists, and his floater with 9.1 seconds remaining lifted the Washington Wizards to a 106-105 victory over the Indiana Pacers on Thursday night.",
+      "published": "2026-12-11T02:41:33.000Z",
+      "updated": "2026-12-11T02:41:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401937109",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Washington Wizards",
+        "Indiana Pacers"
+      ],
+      "matchup": "Indiana Pacers @ Washington Wizards"
+    },
+    {
+      "id": "50747562",
+      "slug": "jenkins-collins-lead-short-handed-pistons-to-rout-of-76ers-50747562",
+      "title": "Jenkins, Collins lead short-handed Pistons to rout of 76ers",
+      "summary": "Daniss Jenkins scored 20 points, John Collins added 18 and the Detroit Pistons routed the Philadelphia 76ers 110-93 on Thursday night.",
+      "published": "2026-12-11T02:26:36.000Z",
+      "updated": "2026-12-11T02:26:36.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401938680",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Philadelphia 76ers",
+        "Detroit Pistons"
+      ],
+      "matchup": "Detroit Pistons @ Philadelphia 76ers"
+    },
+    {
+      "id": "50746147",
+      "slug": "magic-johnson-named-2027-met-gala-co-chair-thanks-karl-anthony-towns-50746147",
+      "title": "Magic Johnson named 2027 Met Gala co-chair, thanks Karl-Anthony Towns",
+      "summary": "The Lakers' legend will make his Met Gala debut as a co-chair in May.",
+      "published": "2026-12-10T23:59:50.000Z",
+      "updated": "2026-12-10T23:59:50.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50746147/met-gala-2027-magic-johnson-co-chair",
+      "author": "Brianna Williams",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2019/0410/r526989_608x342_16-9.jpg",
+        "alt": "Magic Johnson",
+        "credit": "Ethan Miller/Getty Images"
+      },
+      "teams": [
+        "Los Angeles Lakers",
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50744538",
+      "slug": "sources-cade-cunningham-expected-to-miss-two-more-weeks-before-knee-reev-50744538",
+      "title": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated",
+      "summary": "Pistons guard Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN.",
+      "published": "2026-12-10T22:13:40.000Z",
+      "updated": "2026-12-10T22:13:40.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2025/1028/r1567087_1296x729_16-9.jpg",
+        "alt": "Cade Cunningham #2 of the Detroit Pistons drives against against the Houston Rockets during the first half at Toyota Center on October 24, 2025 in Houston, Texas.",
+        "credit": "Alex Slitz/Getty Images"
+      },
+      "teams": [
+        "Detroit Pistons"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "49577473",
+      "slug": "2026-nba-cup-schedule-scores-semifinal-takeaways-and-updates-49577473",
+      "title": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
+      "published": "2026-12-10T20:22:47.000Z",
+      "updated": "2026-12-10T20:22:47.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
+        "alt": "wemby [608x342]",
+        "credit": "Photo by Joe Murphy/NBAE via Getty Images"
+      },
+      "teams": [
+        "Boston Celtics",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50744140",
+      "slug": "grizzlies-ty-jerome-hamstring-to-be-reevaluated-in-3-weeks-50744140",
+      "title": "Grizzlies' Ty Jerome (hamstring) to be reevaluated in 3 weeks",
+      "summary": "Grizzlies guard Ty Jerome has been diagnosed with a moderate right hamstring strain and will be reevaluated in three weeks, the team announced Thursday.",
+      "published": "2026-12-10T20:06:43.000Z",
+      "updated": "2026-12-10T20:06:43.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50744140/grizzlies-ty-jerome-least-3-weeks-hamstring-strain",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1104/r1741065_600x400_3-2.jpg",
+        "alt": "Ty Jerome #2 of the Memphis Grizzlies brings the ball up the court during the game against the Sacramento Kings on October 25, 2026 at Golden 1 Center in Sacramento, California.",
+        "credit": "Rocky Widner/NBAE via Getty Images"
+      },
+      "teams": [
+        "Memphis Grizzlies"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50743406",
+      "slug": "grizzlies-isaiah-stewart-fined-60-000-for-improper-conduct-50743406",
+      "title": "Grizzlies' Isaiah Stewart fined $60,000 for improper conduct",
+      "summary": "The NBA fined Memphis Grizzlies forward-center Isaiah Stewart $60,000 on Thursday for improper conduct toward a game official.",
+      "published": "2026-12-10T19:50:37.000Z",
+      "updated": "2026-12-10T19:50:37.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50743406/grizzlies-isaiah-stewart-fined-60000-improper-conduct",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0807/r1698798_600x400_3-2.jpg",
+        "alt": "Andscape Isaiah Stewart [600x400]",
+        "credit": "Elsa/Getty Images"
+      },
+      "teams": [
+        "Memphis Grizzlies"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50742624",
+      "slug": "sources-spurs-keldon-johnson-to-be-out-a-few-weeks-with-hamstring-strain-50742624",
+      "title": "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain",
+      "summary": "Spurs forward Keldon Johnson has sustained a right hamstring strain and will miss at least a few weeks, sources told ESPN's Shams Charania.",
+      "published": "2026-12-10T19:46:16.000Z",
+      "updated": "2026-12-10T19:46:16.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50742624/sources-spurs-keldon-johnson-weeks",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1210/r1758191_1296x729_16-9.jpg",
+        "alt": "Keldon Johnson [1296x729]",
+        "credit": "Justin Ford/Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50741467",
+      "slug": "sources-nba-expansion-committee-recommends-walmart-heiress-bid-for-vegas-50741467",
+      "title": "Sources: NBA expansion committee recommends Walmart heiress' bid for Vegas team",
+      "summary": "The NBA's expansion committee is recommending the Las Vegas bid from Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, at $13 billion for the franchise and a new arena, sources told ESPN.",
+      "published": "2026-12-10T15:15:31.000Z",
+      "updated": "2026-12-10T15:15:31.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team",
+      "author": "Shams Charania and Ramona Shelburne",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
+        "alt": "Las Vegas [600x400]",
+        "credit": "Photo by Joe Raedle/Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50734635",
+      "slug": "ex-nba-player-malik-beasley-pleads-guilty-to-altering-play-to-aid-gamble-50734635",
+      "title": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
+      "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
+      "published": "2026-12-10T12:27:21.000Z",
+      "updated": "2026-12-10T12:27:21.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+      "author": "Michael Rothstein",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1202/r1754612_1296x729_16-9.jpg",
+        "alt": "Detroit Pistons guard Malik Beasley reacts during the second half of Game 1 in an NBA basketball first-round playoff series against the New York Knicks, April 19, 2025, in New York.",
+        "credit": "AP Photo/Julia Demaree Nikhinson"
+      },
+      "teams": [
+        "Milwaukee Bucks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50733807",
+      "slug": "what-karl-anthony-towns-past-can-tell-us-about-his-knicks-future-50733807",
+      "title": "What Karl-Anthony Towns' past can tell us about his Knicks future",
+      "summary": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out.",
+      "published": "2026-12-10T11:41:30.000Z",
+      "updated": "2026-12-10T11:41:30.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1209/nba_kat-owning-his-role_16x9.jpg",
+        "alt": "Karl-Anthony Towns",
+        "credit": "Illustration by ESPN"
+      },
+      "teams": [
+        "New York Knicks",
+        "Minnesota Timberwolves"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50736875",
+      "slug": "lakers-rule-out-luka-doncic-vs-jazz-due-to-calf-contusion-50736875",
+      "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
+      "summary": "Lakers star Luka Doncic will sit out Thursday's home game against the Jazz because of a right calf contusion.",
+      "published": "2026-12-10T02:21:15.000Z",
+      "updated": "2026-12-10T02:21:15.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1118/r1747745_600x600_1-1.jpg",
+        "alt": "Luka Doncic [600x600]",
+        "credit": "Jayne Kamin-Oncea-Imagn Images"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
     {
       "id": "50735327",
       "slug": "dejounte-murray-to-make-suns-debut-thursday-vs-thunder-50735327",
@@ -25,26 +383,6 @@
       "teams": [
         "New Orleans Pelicans",
         "Phoenix Suns"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50734635",
-      "slug": "ex-nba-player-malik-beasley-pleads-guilty-to-altering-play-to-aid-gamble-50734635",
-      "title": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
-      "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
-      "published": "2026-12-09T22:47:50.000Z",
-      "updated": "2026-12-09T22:47:50.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
-      "author": "Michael Rothstein",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1202/r1754612_1296x729_16-9.jpg",
-        "alt": "Detroit Pistons guard Malik Beasley reacts during the second half of Game 1 in an NBA basketball first-round playoff series against the New York Knicks, April 19, 2025, in New York.",
-        "credit": "AP Photo/Julia Demaree Nikhinson"
-      },
-      "teams": [
-        "Milwaukee Bucks"
       ],
       "matchup": null
     },
@@ -278,33 +616,6 @@
       },
       "teams": [
         "Memphis Grizzlies",
-        "San Antonio Spurs"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "49577473",
-      "slug": "2026-nba-cup-schedule-scores-semifinal-takeaways-and-updates-49577473",
-      "title": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
-      "published": "2026-12-09T07:12:17.000Z",
-      "updated": "2026-12-09T07:12:17.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-semifinal-highlights-updates",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
-        "alt": "wemby [608x342]",
-        "credit": "Photo by Joe Murphy/NBAE via Getty Images"
-      },
-      "teams": [
-        "Boston Celtics",
-        "Atlanta Hawks",
-        "Dallas Mavericks",
-        "Detroit Pistons",
-        "Memphis Grizzlies",
-        "Philadelphia 76ers",
-        "Portland Trail Blazers",
         "San Antonio Spurs"
       ],
       "matchup": null
@@ -3195,326 +3506,6 @@
         "New Orleans Pelicans"
       ],
       "matchup": "New Orleans Pelicans @ LA Clippers"
-    },
-    {
-      "id": "50618738",
-      "slug": "cooper-flagg-leads-mavericks-rally-to-beat-suns-finish-4-0-in-nba-cup-gr-50618738",
-      "title": "Cooper Flagg leads Mavericks' rally to beat Suns, finish 4-0 in NBA Cup group play",
-      "summary": "Cooper Flagg scored 34 points and led a late Dallas charge in a 113-109 victory over the Phoenix Suns that left the Mavericks perfect in NBA Cup group play.",
-      "published": "2026-11-28T04:45:32.000Z",
-      "updated": "2026-11-28T04:45:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909332",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Phoenix Suns",
-        "Dallas Mavericks"
-      ],
-      "matchup": "Dallas Mavericks @ Phoenix Suns"
-    },
-    {
-      "id": "50618545",
-      "slug": "grizzlies-top-timberwolves-114-109-to-win-nba-cup-west-group-b-50618545",
-      "title": "Grizzlies top Timberwolves 114-109 to win NBA Cup West Group B",
-      "summary": "Cedric Coward scored 22 points, Javon Small tied a season high with 19 points off the bench, and the Memphis Grizzlies won the NBA Cup West Group B on Friday with a 114-109 win over the Minnesota Timberwolves.",
-      "published": "2026-11-28T04:16:33.000Z",
-      "updated": "2026-11-28T04:16:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909331",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Minnesota Timberwolves",
-        "Memphis Grizzlies"
-      ],
-      "matchup": "Memphis Grizzlies @ Minnesota Timberwolves"
-    },
-    {
-      "id": "50618267",
-      "slug": "johnson-helps-hawks-close-out-nba-cup-group-stage-with-87-86-win-over-ce-50618267",
-      "title": "Johnson helps Hawks close out NBA Cup group stage with 87-86 win over Celtics",
-      "summary": "Jalen Johnson had 24 points, Nickeil Alexander-Walker scored Atlanta’s final four points as part of a 20-point night and the Hawks beat the Boston Celtics 87-86 on Friday in the final NBA Cup group-stage game for both teams.",
-      "published": "2026-11-28T03:45:33.000Z",
-      "updated": "2026-11-28T03:45:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909330",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Boston Celtics",
-        "Atlanta Hawks"
-      ],
-      "matchup": "Atlanta Hawks @ Boston Celtics"
-    },
-    {
-      "id": "50617667",
-      "slug": "antetokounmpo-has-22-points-and-23-rebounds-as-the-heat-stop-the-knicks-50617667",
-      "title": "Antetokounmpo has 22 points and 23 rebounds as the Heat stop the Knicks' 6-game winning streak",
-      "summary": "Giannis Antetokounmpo had 22 points and a career-high 23 rebounds, Bam Adebayo scored 25 points and the Miami Heat ended the New York Knicks' six-game winning streak and NBA Cup title reign with a 108-105 victory Friday night.",
-      "published": "2026-11-28T03:37:32.000Z",
-      "updated": "2026-11-28T03:37:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909326",
-      "author": null,
-      "image": null,
-      "teams": [
-        "New York Knicks",
-        "Miami Heat"
-      ],
-      "matchup": "Miami Heat @ New York Knicks"
-    },
-    {
-      "id": "50618105",
-      "slug": "lebron-james-and-76ers-breeze-past-pacers-111-87-advance-to-nba-cup-knoc-50618105",
-      "title": "LeBron James and 76ers breeze past Pacers 111-87, advance to NBA Cup knockout round",
-      "summary": "LeBron James had 21 points, seven rebounds and six assists, and the Philadelphia 76ers breezed past the Indiana Pacers 111-87 on Friday night to win East Group B and advance to the knockout round of the",
-      "published": "2026-11-28T03:36:44.000Z",
-      "updated": "2026-11-28T03:36:44.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909328",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Indiana Pacers",
-        "Philadelphia 76ers"
-      ],
-      "matchup": "Philadelphia 76ers @ Indiana Pacers"
-    },
-    {
-      "id": "50618098",
-      "slug": "raptors-beat-nets-in-final-nba-cup-group-stage-game-for-both-teams-50618098",
-      "title": "Raptors beat Nets in final NBA Cup group-stage game for both teams",
-      "summary": "Scottie Barnes scored 34 points and the Toronto Raptors beat the Brooklyn Nets 124-100 on Friday night in the final NBA Cup group-stage game for both teams.",
-      "published": "2026-11-28T03:30:52.000Z",
-      "updated": "2026-11-28T03:30:52.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909329",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Toronto Raptors",
-        "Brooklyn Nets"
-      ],
-      "matchup": "Brooklyn Nets @ Toronto Raptors"
-    },
-    {
-      "id": "50616033",
-      "slug": "mri-on-76ers-star-jaylen-browns-left-hamstring-showed-no-new-injury-50616033",
-      "title": "MRI on 76ers star Jaylen Brown's left hamstring showed no new injury",
-      "summary": "An MRI on Philadelphia 76ers forward Jaylen Brown's left hamstring revealed no aggravation or new injury, the Sixers announced Friday.",
-      "published": "2026-11-28T00:31:40.000Z",
-      "updated": "2026-11-28T00:31:40.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751408_600x400_3-2.jpg",
-        "alt": "261125 Jaylen Brown [600x400]",
-        "credit": "Mitchell Leff/Getty Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50615568",
-      "slug": "wizards-rookie-felix-okpara-punches-rob-dillingham-in-g-league-tilt-50615568",
-      "title": "Wizards rookie Felix Okpara punches Rob Dillingham in G League tilt",
-      "summary": "Wizards two-way forward Felix Okpara threw a punch at Westchester Knicks guard Rob Dillingham, sparking a brief fight during a G League game Friday night.",
-      "published": "2026-11-28T00:05:39.000Z",
-      "updated": "2026-11-28T00:05:39.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50615568/wizards-rookie-okpara-punches-dillingham-g-league-tilt",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1127/r1752248_600x400_3-2.jpg",
-        "alt": "Rob Dillingham [600x400]",
-        "credit": "Photo by Julia Bellini/NBAE via Getty Images"
-      },
-      "teams": [
-        "Washington Wizards",
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50613364",
-      "slug": "lakers-austin-reaves-available-vs-spurs-after-missing-5-games-with-heel-50613364",
-      "title": "Lakers' Austin Reaves available vs. Spurs after missing 5 games with heel bruise",
-      "summary": "Lakers guard Austin Reaves is available to play in Friday night's NBA Cup matchup against the Spurs after missing the past five games with a heel bruise.",
-      "published": "2026-11-27T20:25:53.000Z",
-      "updated": "2026-11-27T20:25:53.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50613364/lakers-reaves-available-missing-5-games-heel-bruise",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1111/r1744439_600x400_3-2.jpg",
-        "alt": "McMenamin AR lede [600x400]",
-        "credit": "Gregory Shamus/Getty Images)"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50613102",
-      "slug": "timberwolves-downgrade-star-lamelo-ball-to-out-with-ankle-sprain-50613102",
-      "title": "Timberwolves downgrade star LaMelo Ball to out with ankle sprain",
-      "summary": "The Minnesota Timberwolves downgraded star guard LaMelo Ball to out for Friday night's NBA Cup game vs. the Memphis Grizzlies due to a left ankle sprain.",
-      "published": "2026-11-27T19:06:33.000Z",
-      "updated": "2026-11-27T19:06:33.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50613102/timberwolves-downgrade-lamelo-ball-ankle-sprain",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751519_600x400_3-2.jpg",
-        "alt": "LaMelo Ball [600x400]",
-        "credit": "Alonzo Adams-Imagn Images"
-      },
-      "teams": [
-        "Minnesota Timberwolves"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50599642",
-      "slug": "why-walker-kessler-is-the-x-factor-for-luka-doncic-and-the-lakers-this-s-50599642",
-      "title": "Why Walker Kessler is the X factor for Luka Doncic and the Lakers this season",
-      "summary": "Doncic's first request when he became a Laker? Get an 'A-list' big man. It took a year, but Kessler is that man in Los Angeles.",
-      "published": "2026-11-27T14:40:36.000Z",
-      "updated": "2026-11-27T14:40:36.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50599642/los-angeles-lakers-luka-doncic-walker-kessler-nba",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751451_576x324_16-9.jpg",
-        "alt": "Kessler -- McMenamin lede [576x324]",
-        "credit": "AP Photo/Mark J. Terrill"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50606614",
-      "slug": "jaylen-brown-out-against-pacers-joel-embiid-illness-questionable-50606614",
-      "title": "Jaylen Brown out against Pacers; Joel Embiid (illness) questionable",
-      "summary": "The 76ers' Jaylen Brown (hamstring) is out for Friday's NBA Cup game against the Pacers. Joel Embiid (illness) is questionable.",
-      "published": "2026-11-26T22:45:16.000Z",
-      "updated": "2026-11-26T22:45:16.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50606614/76ers-jaylen-brown-hamstring-friday-pacers",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751810_2_600x400_3-2.jpg",
-        "alt": "Jaylen Brown Joel Embiid [600x400]",
-        "credit": "David Dow/NBAE via Getty Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50599296",
-      "slug": "76ers-jaylen-brown-exits-with-recurrence-of-hamstring-issue-50599296",
-      "title": "76ers' Jaylen Brown exits with recurrence of hamstring issue",
-      "summary": "Jaylen Brown exited the 76ers' NBA Cup game against the Heat and was ruled out because of left hamstring tightness.",
-      "published": "2026-11-26T19:43:10.000Z",
-      "updated": "2026-11-26T19:43:10.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50599296/76ers-jaylen-brown-exits-recurrence-hamstring-issue",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751408_600x400_3-2.jpg",
-        "alt": "261125 Jaylen Brown [600x400]",
-        "credit": "Mitchell Leff/Getty Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50601570",
-      "slug": "timberwolves-lamelo-ball-limps-off-vs-okc-after-hurting-left-ankle-50601570",
-      "title": "Timberwolves' LaMelo Ball limps off vs. OKC after hurting left ankle",
-      "summary": "The Timberwolves did not have an update on the status of LaMelo Ball's left ankle after he was injured late in a win over the Thunder.",
-      "published": "2026-11-26T18:13:44.000Z",
-      "updated": "2026-11-26T18:13:44.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50601570/timberwolves-lamelo-ball-limps-hurting-left-ankle",
-      "author": "Tim MacMahon",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751519_600x400_3-2.jpg",
-        "alt": "LaMelo Ball [600x400]",
-        "credit": "Alonzo Adams-Imagn Images"
-      },
-      "teams": [
-        "Minnesota Timberwolves"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50601303",
-      "slug": "lebron-james-dusts-off-the-cape-to-save-76ers-with-triple-double-50601303",
-      "title": "LeBron James dusts 'off the cape' to save 76ers with triple-double",
-      "summary": "The soon-to-be 42-year-old LeBron James showed his ability to put the 76ers on his back with a 25-point triple-double in Wednesday's NBA Cup win over the Heat.",
-      "published": "2026-11-26T14:27:36.000Z",
-      "updated": "2026-11-26T14:27:36.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50601303/lebron-dusts-cape-save-76ers-triple-double",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1126/r1751501_600x400_3-2.jpg",
-        "alt": "LeBron James [600x400]",
-        "credit": "Photo by Mitchell Leff/Getty Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50600508",
-      "slug": "knicks-assistant-coach-chris-jent-returns-to-team-50600508",
-      "title": "Knicks assistant coach Chris Jent returns to team",
-      "summary": "Chris Jent was back on New York's bench for Wednesday night's NBA Cup win against Cleveland after a monthlong absence.",
-      "published": "2026-11-26T12:03:45.000Z",
-      "updated": "2026-11-26T12:03:45.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50600508/knicks-assistant-coach-chris-jent-returns-team",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1028/r1737300_600x400_3-2.jpg",
-        "alt": "Chris Jent [600x400]",
-        "credit": "Kirby Lee-Imagn Images"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50602186",
-      "slug": "avdija-lillard-lead-trail-blazers-to-116-111-win-over-spurs-in-nba-cup-p-50602186",
-      "title": "Avdija, Lillard lead Trail Blazers to 116-111 win over Spurs in NBA Cup play",
-      "summary": "Deni Avdija scored 33 points to lead the Portland Trail Blazers to a 116-111 win over the San Antonio Spurs in both teams’ third NBA Cup matchup of the group stage on Wednesday.",
-      "published": "2026-11-26T05:56:40.000Z",
-      "updated": "2026-11-26T05:56:40.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401909325",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Portland Trail Blazers",
-        "San Antonio Spurs"
-      ],
-      "matchup": "San Antonio Spurs @ Portland Trail Blazers"
     }
   ]
 }
