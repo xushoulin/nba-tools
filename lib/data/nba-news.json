@@ -4,16 +4,192 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-12T03:54:14.584Z",
+  "generatedAt": "2026-12-13T02:31:27.514Z",
   "count": 180,
   "items": [
+    {
+      "id": "50765387",
+      "slug": "spencer-and-coward-each-score-25-as-the-grizzlies-beat-the-bucks-136-103-50765387",
+      "title": "Spencer and Coward each score 25 as the Grizzlies beat the Bucks 136-103",
+      "summary": "Cam Spencer and Cedric Coward scored 25 points apiece to lead the Memphis Grizzlies to a 136-103 victory over the Milwaukee Bucks on Saturday.",
+      "published": "2026-12-13T00:47:32.000Z",
+      "updated": "2026-12-13T00:47:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910090",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Memphis Grizzlies",
+        "Milwaukee Bucks"
+      ],
+      "matchup": "Milwaukee Bucks @ Memphis Grizzlies"
+    },
+    {
+      "id": "50765129",
+      "slug": "sources-veteran-f-tobias-harris-set-to-make-season-debut-for-depleted-sp-50765129",
+      "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+      "summary": "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.",
+      "published": "2026-12-13T00:35:25.000Z",
+      "updated": "2026-12-13T00:35:25.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759241_600x400_3-2.jpg",
+        "alt": "Tobias Harris [600x400]",
+        "credit": "Photo by Ryan Stetz/NBAE via Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50762210",
+      "slug": "warriors-draymond-green-to-miss-2nd-straight-game-no-setbacks-for-moses-50762210",
+      "title": "Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody",
+      "summary": "Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement.",
+      "published": "2026-12-12T20:10:53.000Z",
+      "updated": "2026-12-12T20:10:53.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game",
+      "author": "Anthony Slater",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1130/r1753402_600x400_3-2.jpg",
+        "alt": "Green [600x400]",
+        "credit": "Photo by Lachlan Cunningham/Getty Images"
+      },
+      "teams": [
+        "Golden State Warriors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50761975",
+      "slug": "mavs-kyrie-irving-has-thumb-fracture-but-wont-need-surgery-50761975",
+      "title": "Mavs' Kyrie Irving has thumb fracture but won't need surgery",
+      "summary": "Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced.",
+      "published": "2026-12-12T19:21:05.000Z",
+      "updated": "2026-12-12T19:21:05.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1022/r1734397_2_1296x729_16-9.jpg",
+        "alt": "261021 Kyrie on fine - news [1296x729]",
+        "credit": "AP Photo/Karen Warren"
+      },
+      "teams": [
+        "Dallas Mavericks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50755458",
+      "slug": "nba-admits-costly-missed-call-by-referee-late-in-lakers-loss-to-jazz-50755458",
+      "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+      "summary": "The NBA admitted it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, which Utah won with a 3-pointer before the final buzzer.",
+      "published": "2026-12-12T18:53:15.000Z",
+      "updated": "2026-12-12T18:53:15.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1211/r1758841_600x400_3-2.jpg",
+        "alt": "JJ Redick [600x400]",
+        "credit": "Harry How/Getty Images"
+      },
+      "teams": [
+        "Los Angeles Lakers",
+        "Utah Jazz"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50756601",
+      "slug": "adam-silver-anticipates-vote-on-nba-expansion-to-come-in-relatively-near-50756601",
+      "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+      "summary": "NBA commissioner Adam Silver says the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franchises.",
+      "published": "2026-12-12T17:45:41.000Z",
+      "updated": "2026-12-12T17:45:41.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+      "author": "Ben Golliver",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1212/r1758892_600x400_3-2.jpg",
+        "alt": "Adam Silver  [600x400]",
+        "credit": "Andy Lyons/Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50757102",
+      "slug": "deaaron-fox-exits-spurs-nba-cup-loss-to-celtics-with-hamstring-injury-50757102",
+      "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
+      "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter.",
+      "published": "2026-12-12T17:19:03.000Z",
+      "updated": "2026-12-12T17:19:03.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
+      "author": "Michael C. Wright",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1212/r1758931_600x400_3-2.jpg",
+        "alt": "De'Aaron Fox [600x400]",
+        "credit": "Melissa Tamez/NBAE via Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50757826",
+      "slug": "luka-doncic-gifts-over-140-espresso-machines-to-lakers-players-and-staff-50757826",
+      "title": "Luka Doncic gifts over 140 espresso machines to Lakers players and staff",
+      "summary": "The superstar guard was in a gift-giving mood on Friday.",
+      "published": "2026-12-12T16:06:32.000Z",
+      "updated": "2026-12-12T16:06:32.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50757826/luka-doncic-espresso-machine-gifts-lakers",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1212/r1758925_608x342_16-9.jpg",
+        "alt": "luka gift [608x342]",
+        "credit": "Lakers/X"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50758195",
+      "slug": "celtics-jayson-tatum-says-no-to-raising-nba-cup-banner-to-td-garden-raft-50758195",
+      "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+      "summary": "Jayson Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships\" and is opposed to raising a banner to commemorate the Celtics' NBA Cup title.",
+      "published": "2026-12-12T15:23:40.000Z",
+      "updated": "2026-12-12T15:23:40.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+      "author": "Ben Golliver",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1212/r1758930_600x400_3-2.jpg",
+        "alt": "Jayson Tatum [600x400]",
+        "credit": "Trevor Ruszkowski-Imagn Images"
+      },
+      "teams": [
+        "Boston Celtics"
+      ],
+      "matchup": null
+    },
     {
       "id": "50755606",
       "slug": "nba-cup-winners-losers-all-tourney-team-tatum-wemby-lead-standouts-50755606",
       "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
       "summary": "With the 2026 NBA Cup in the books, Ben Golliver breaks down the best and worst from Year 4.",
-      "published": "2026-12-12T03:50:49.000Z",
-      "updated": "2026-12-12T03:50:49.000Z",
+      "published": "2026-12-12T07:27:42.000Z",
+      "updated": "2026-12-12T07:27:42.000Z",
       "kind": "Story",
       "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
       "author": "Ben Golliver",
@@ -31,12 +207,33 @@
       "matchup": null
     },
     {
+      "id": "49577473",
+      "slug": "2026-nba-cup-schedule-scores-takeaways-and-updates-49577473",
+      "title": "2026 NBA Cup: Schedule, scores, takeaways and updates",
+      "summary": "Here's everything you need to know about the fourth annual in-season tournament.",
+      "published": "2026-12-12T04:30:31.000Z",
+      "updated": "2026-12-12T04:30:31.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1212/r1758880_1296x729_16-9.jpg",
+        "alt": "Tatum [1296x729]",
+        "credit": "Photo by Nathaniel S. Butler/NBAE via Getty Images"
+      },
+      "teams": [
+        "Boston Celtics",
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
       "id": "50757289",
       "slug": "celtics-deny-victor-wembanyama-in-another-trophy-bid-top-spurs-94-84-for-50757289",
       "title": "Celtics deny Victor Wembanyama in another trophy bid, top Spurs 94-84 for NBA Cup title",
       "summary": "Even in a game that doesn't really count, the Boston Celtics can still play airtight defense.",
-      "published": "2026-12-12T03:46:32.000Z",
-      "updated": "2026-12-12T03:46:32.000Z",
+      "published": "2026-12-12T04:22:32.000Z",
+      "updated": "2026-12-12T04:22:32.000Z",
       "kind": "Recap",
       "url": "https://www.espn.com/nba/recap?gameId=401909456",
       "author": null,
@@ -48,61 +245,23 @@
       "matchup": "San Antonio Spurs @ Boston Celtics"
     },
     {
-      "id": "50757102",
-      "slug": "spurs-deaaron-fox-exits-nba-cup-final-with-hamstring-injury-50757102",
-      "title": "Spurs' De'Aaron Fox exits NBA Cup final with hamstring injury",
-      "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter Friday night.",
-      "published": "2026-12-12T03:37:57.000Z",
-      "updated": "2026-12-12T03:37:57.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
-      "author": "Michael C. Wright",
+      "id": "50744972",
+      "slug": "nba-cup-final-live-updates-top-moments-highlights-from-celtics-nba-cup-w-50744972",
+      "title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+      "summary": "The NBA Cup final was on Friday in Indianapolis, with the Boston Celtics defeating the San Antonio Spurs.",
+      "published": "2026-12-12T04:13:00.000Z",
+      "updated": "2026-12-12T04:13:00.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights",
+      "author": "ESPN staff",
       "image": {
-        "url": "https://a.espncdn.com/photo/2026/1212/r1758907_600x400_3-2.jpg",
-        "alt": "De'Aaron Fox [600x400]",
-        "credit": "Trevor Ruszkowski/Imagn Images"
+        "url": "https://a.espncdn.com/photo/2026/1210/r1758377_608x342_16-9.jpg",
+        "alt": "nba cup live file [608x342]",
+        "credit": "(Photos by Adam Pantozzi/NBAE via Getty Images)"
       },
       "teams": [
+        "Boston Celtics",
         "San Antonio Spurs"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50756601",
-      "slug": "adam-silver-anticipates-vote-on-nba-expansion-to-come-in-relatively-near-50756601",
-      "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
-      "summary": "NBA commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on the possible expansion to Las Vegas and Seattle in advance of a vote to approve a new franchise or franchises.",
-      "published": "2026-12-12T02:37:15.000Z",
-      "updated": "2026-12-12T02:37:15.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
-      "author": "Ben Golliver",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1212/r1758892_600x400_3-2.jpg",
-        "alt": "Adam Silver  [600x400]",
-        "credit": "Andy Lyons/Getty Images"
-      },
-      "teams": [],
-      "matchup": null
-    },
-    {
-      "id": "50755458",
-      "slug": "nba-admits-costly-missed-call-by-referee-late-in-lakers-loss-to-jazz-50755458",
-      "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
-      "summary": "The NBA admits it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer.",
-      "published": "2026-12-12T01:33:05.000Z",
-      "updated": "2026-12-12T01:33:05.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1211/r1758841_600x400_3-2.jpg",
-        "alt": "JJ Redick [600x400]",
-        "credit": "Harry How/Getty Images"
-      },
-      "teams": [
-        "Los Angeles Lakers",
-        "Utah Jazz"
       ],
       "matchup": null
     },
@@ -122,27 +281,6 @@
         "credit": "Photo by Catalina Fragoso/NBAE via Getty Images"
       },
       "teams": [],
-      "matchup": null
-    },
-    {
-      "id": "50744972",
-      "slug": "nba-cup-final-live-updates-top-moments-highlights-from-spurs-celtics-50744972",
-      "title": "NBA Cup final: Live updates, top moments, highlights from Spurs-Celtics",
-      "summary": "The NBA Cup final is on Friday in Indianapolis between the San Antonio Spurs and Boston Celtics.",
-      "published": "2026-12-12T00:00:23.000Z",
-      "updated": "2026-12-12T00:00:23.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1210/r1758377_608x342_16-9.jpg",
-        "alt": "nba cup live file [608x342]",
-        "credit": "(Photos by Adam Pantozzi/NBAE via Getty Images)"
-      },
-      "teams": [
-        "Boston Celtics",
-        "San Antonio Spurs"
-      ],
       "matchup": null
     },
     {
@@ -624,27 +762,6 @@
       },
       "teams": [
         "Detroit Pistons"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "49577473",
-      "slug": "2026-nba-cup-schedule-scores-semifinal-takeaways-and-updates-49577473",
-      "title": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
-      "summary": "Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the NBA Cup final.",
-      "published": "2026-12-10T20:22:47.000Z",
-      "updated": "2026-12-10T20:22:47.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1209/r1757597_608x342_16-9.jpg",
-        "alt": "wemby [608x342]",
-        "credit": "Photo by Joe Murphy/NBAE via Getty Images"
-      },
-      "teams": [
-        "Boston Celtics",
-        "San Antonio Spurs"
       ],
       "matchup": null
     },
@@ -3412,114 +3529,6 @@
         "Atlanta Hawks"
       ],
       "matchup": "Atlanta Hawks @ New York Knicks"
-    },
-    {
-      "id": "50640024",
-      "slug": "sources-jazz-signing-free-agent-guard-cam-thomas-to-2-year-deal-50640024",
-      "title": "Sources: Jazz signing free agent guard Cam Thomas to 2-year deal",
-      "summary": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, sources told ESPN's Shams Charania on Sunday.",
-      "published": "2026-11-30T01:10:44.000Z",
-      "updated": "2026-11-30T01:10:44.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0324/r1632984_600x400_3-2.jpg",
-        "alt": "Cam Thomas [600x400]",
-        "credit": "Joe Camporeale-Imagn Images"
-      },
-      "teams": [
-        "Utah Jazz"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50639792",
-      "slug": "keyonte-george-scores-33-points-to-help-the-struggling-jazz-beat-the-sun-50639792",
-      "title": "Keyonte George scores 33 points to help the struggling Jazz beat the Suns",
-      "summary": "Keyonte George scored 33 points and the Utah Jazz beat the Phoenix Suns 112-105 on Sunday to end a four-game losing streak and improve to 4-17.",
-      "published": "2026-11-30T00:35:32.000Z",
-      "updated": "2026-11-30T00:35:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910053",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Utah Jazz",
-        "Phoenix Suns"
-      ],
-      "matchup": "Phoenix Suns @ Utah Jazz"
-    },
-    {
-      "id": "50639246",
-      "slug": "doncic-scores-38-and-keys-fourth-quarter-burst-as-lakers-hold-off-grizzl-50639246",
-      "title": "Doncic scores 38 and keys fourth-quarter burst as Lakers hold off Grizzlies 103-95",
-      "summary": "Luka Doncic scored 38 points, including 10 in the closing minutes to turn away a Memphis rally as the Los Angeles Lakers defeated the Grizzlies 103-95 on Sunday.",
-      "published": "2026-11-29T23:50:32.000Z",
-      "updated": "2026-11-29T23:50:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910051",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Memphis Grizzlies",
-        "Los Angeles Lakers"
-      ],
-      "matchup": "Los Angeles Lakers @ Memphis Grizzlies"
-    },
-    {
-      "id": "50639207",
-      "slug": "wembanyama-has-40-points-10-rebounds-seven-blocks-in-powering-spurs-past-50639207",
-      "title": "Wembanyama has 40 points, 10 rebounds, seven blocks in powering Spurs past Celtics 126-105",
-      "summary": "Victor Wembanyama had 40 points, 10 rebounds and seven blocks and the San Antonio Spurs rolled to a 126-105 victory over the Boston Celtics on Sunday.",
-      "published": "2026-11-29T23:42:32.000Z",
-      "updated": "2026-11-29T23:42:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910052",
-      "author": null,
-      "image": null,
-      "teams": [
-        "San Antonio Spurs",
-        "Boston Celtics"
-      ],
-      "matchup": "Boston Celtics @ San Antonio Spurs"
-    },
-    {
-      "id": "50639020",
-      "slug": "antetokounmpo-scores-36-in-rare-reserve-appearance-leads-heat-to-124-119-50639020",
-      "title": "Antetokounmpo scores 36 in rare reserve appearance, leads Heat to 124-119 win over Cavaliers",
-      "summary": "Giannis Antetokounmpo scored 36 points after coming off the bench for the first time in 11 years and Bam Adebayo added 19, leading the Miami Heat to a 124-119 win over the Cleveland Cavaliers on Sunday.",
-      "published": "2026-11-29T23:31:33.000Z",
-      "updated": "2026-11-29T23:31:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910054",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Cleveland Cavaliers",
-        "Miami Heat"
-      ],
-      "matchup": "Miami Heat @ Cleveland Cavaliers"
-    },
-    {
-      "id": "50635048",
-      "slug": "wizards-prez-cites-lack-of-effort-accountability-as-reason-for-coaching-50635048",
-      "title": "Wizards prez cites lack of effort, accountability as reason for coaching change",
-      "summary": "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.",
-      "published": "2026-11-29T18:53:03.000Z",
-      "updated": "2026-11-29T18:53:03.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1129/r1753113_1296x729_16-9.jpg",
-        "alt": "Brian Keefe [1296x729]",
-        "credit": "Stephen Gosling/NBAE via Getty Images"
-      },
-      "teams": [
-        "Washington Wizards"
-      ],
-      "matchup": null
     }
   ]
 }
