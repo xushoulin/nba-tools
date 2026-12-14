@@ -4,9 +4,372 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-13T02:31:27.514Z",
+  "generatedAt": "2026-12-14T02:17:36.995Z",
   "count": 180,
   "items": [
+    {
+      "id": "50776271",
+      "slug": "lakers-star-luka-doncic-calf-to-miss-game-vs-pelicans-50776271",
+      "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
+      "summary": "Luka Doncic will miss a second straight game because of a right calf contusion when the Lakers host the Pelicans on Monday night.",
+      "published": "2026-12-14T02:03:42.000Z",
+      "updated": "2026-12-14T02:03:42.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
+      "author": "Dave McMenamin",
+      "image": null,
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50776240",
+      "slug": "hawkins-and-buzelis-help-the-bulls-cool-off-the-rockets-with-a-115-107-w-50776240",
+      "title": "Hawkins and Buzelis help the Bulls cool off the Rockets with a 115-107 win",
+      "summary": "Jordan Hawkins scored 19 points, Matas Buzelis had 18 and the Chicago Bulls stopped Houston's seven-game win streak with a 115-107 victory over the Rockets on Sunday night.",
+      "published": "2026-12-14T01:33:33.000Z",
+      "updated": "2026-12-14T01:33:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910101",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Chicago Bulls",
+        "Houston Rockets"
+      ],
+      "matchup": "Houston Rockets @ Chicago Bulls"
+    },
+    {
+      "id": "50775823",
+      "slug": "ivica-zubac-scores-28-as-the-pacers-beat-the-pistons-122-108-50775823",
+      "title": "Ivica Zubac scores 28 as the Pacers beat the Pistons 122-108",
+      "summary": "Ivica Zubac put together his best game of the season with 28 points and 16 rebounds to lead the Indiana Pacers to a 122-108 victory over the Detroit Pistons on Sunday.",
+      "published": "2026-12-14T00:52:34.000Z",
+      "updated": "2026-12-14T00:52:34.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910100",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Indiana Pacers",
+        "Detroit Pistons"
+      ],
+      "matchup": "Detroit Pistons @ Indiana Pacers"
+    },
+    {
+      "id": "50774288",
+      "slug": "tatum-leads-the-celtics-past-the-nets-115-105-in-their-return-from-the-n-50774288",
+      "title": "Tatum leads the Celtics past the Nets 115-105 in their return from the NBA Cup title",
+      "summary": "Jayson Tatum had 36 points and 11 assists, Derrick White added 22 points and the Boston Celtics returned to action following their",
+      "published": "2026-12-14T00:02:47.000Z",
+      "updated": "2026-12-14T00:02:47.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910098",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Brooklyn Nets",
+        "Boston Celtics"
+      ],
+      "matchup": "Boston Celtics @ Brooklyn Nets"
+    },
+    {
+      "id": "50774659",
+      "slug": "thunder-rally-in-the-4th-quarter-and-beat-the-raptors-116-110-50774659",
+      "title": "Thunder rally in the 4th quarter and beat the Raptors 116-110",
+      "summary": "Shai Gilgeous-Alexander scored 32 points, and the Oklahoma City Thunder rallied in the fourth quarter for a 116-110 win over the Toronto Raptors on Sunday.",
+      "published": "2026-12-13T23:29:47.000Z",
+      "updated": "2026-12-13T23:29:47.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910099",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Oklahoma City Thunder",
+        "Toronto Raptors"
+      ],
+      "matchup": "Toronto Raptors @ Oklahoma City Thunder"
+    },
+    {
+      "id": "50773886",
+      "slug": "sources-spurs-deaaron-fox-to-miss-several-weeks-with-hamstring-strain-50773886",
+      "title": "Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain",
+      "summary": "Spurs guard De'Aaron Fox joined San Antonio's lengthy injury list and is expected to miss several weeks due to a right hamstring strain.",
+      "published": "2026-12-13T23:12:52.000Z",
+      "updated": "2026-12-13T23:12:52.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50773886/sourcesspurs-fox-hamstring-strain-miss-several-weeks",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759623_600x400_3-2.jpg",
+        "alt": "Fox [600x400]",
+        "credit": "Trevor Ruszkowski-Imagn Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50773253",
+      "slug": "sources-magics-franz-wagner-out-at-least-7-10-days-with-ankle-sprain-50773253",
+      "title": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
+      "summary": "Orlando Magic star Franz Wagner will be reevaluated in 7-10 days with a left ankle sprain, sources told ESPN.",
+      "published": "2026-12-13T22:22:01.000Z",
+      "updated": "2026-12-13T22:22:01.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759254_600x400_3-2.jpg",
+        "alt": "Franz Wagner #22 of the Orlando Magic drives to the basket  [600x400]",
+        "credit": "Jesse D. Garrabrant/NBAE via Getty Images"
+      },
+      "teams": [
+        "Orlando Magic"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50766283",
+      "slug": "magic-forward-franz-wagner-exits-vs-76ers-with-ankle-injury-50766283",
+      "title": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
+      "summary": "Magic forward Franz Wagner suffered a left ankle sprain in the third quarter against the Sixers and was ruled out.",
+      "published": "2026-12-13T20:20:54.000Z",
+      "updated": "2026-12-13T20:20:54.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0416/r1644244_600x400_3-2.jpg",
+        "alt": "Franz Wagner [600x400]",
+        "credit": "David Dow/NBAE via Getty Images"
+      },
+      "teams": [
+        "Orlando Magic"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50766986",
+      "slug": "hawks-jalen-johnson-hurts-left-ankle-exits-vs-trail-blazers-50766986",
+      "title": "Hawks' Jalen Johnson hurts left ankle, exits vs. Trail Blazers",
+      "summary": "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter against the Trail Blazers.",
+      "published": "2026-12-13T19:31:04.000Z",
+      "updated": "2026-12-13T19:31:04.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50766986/hawks-jalen-johnson-hurts-left-ankle-vs-blazers-ruled-out",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
+        "alt": "261212 Jalen Johnson [600x400]",
+        "credit": "Troy Wayrynen-Imagn Images"
+      },
+      "teams": [
+        "Atlanta Hawks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50767516",
+      "slug": "cavaliers-shrug-off-boos-have-no-doubt-they-will-overcome-slump-50767516",
+      "title": "Cavaliers shrug off boos, have 'no doubt' they will overcome slump",
+      "summary": "The Cavaliers were booed by their fans after a fourth consecutive home loss, but the team maintained it has the ability to break out of this recent rut.",
+      "published": "2026-12-13T16:59:21.000Z",
+      "updated": "2026-12-13T16:59:21.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
+      "author": "Anthony Slater",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759326_600x400_3-2.jpg",
+        "alt": "Donovan Mitchell [600x400]",
+        "credit": "AP Photo/Tim Phillis"
+      },
+      "teams": [
+        "Cleveland Cavaliers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50767822",
+      "slug": "mike-brown-remains-optimistic-as-knicks-struggles-against-easts-elite-mo-50767822",
+      "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+      "summary": "The defending champion Knicks fell to 1-6 against the East's top six teams with Saturday's loss to Miami, but coach Mike Brown remains confident the team will \"figure it out.\"",
+      "published": "2026-12-13T16:54:04.000Z",
+      "updated": "2026-12-13T16:54:04.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759337_600x400_3-2.jpg",
+        "alt": "Jalen Brunson [600x400]",
+        "credit": "Photo by Eric Espada/NBAE via Getty Images"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50767389",
+      "slug": "scuffling-76ers-booed-after-hard-to-watch-loss-to-magic-50767389",
+      "title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
+      "summary": "The Sixers were booed for most of the night following another lifeless performance in a 118-100 loss to the Magic, their third straight defeat.",
+      "published": "2026-12-13T16:31:32.000Z",
+      "updated": "2026-12-13T16:31:32.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759323_600x400_3-2.jpg",
+        "alt": "261213 Tyrese Maxey [600x400]",
+        "credit": "Bill Streicher-Imagn Images"
+      },
+      "teams": [
+        "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50765129",
+      "slug": "sources-veteran-f-tobias-harris-set-to-make-season-debut-for-depleted-sp-50765129",
+      "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+      "summary": "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.",
+      "published": "2026-12-13T06:20:58.000Z",
+      "updated": "2026-12-13T06:20:58.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1213/r1759241_600x400_3-2.jpg",
+        "alt": "Tobias Harris [600x400]",
+        "credit": "Photo by Ryan Stetz/NBAE via Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50767586",
+      "slug": "hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114-50767586",
+      "title": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114",
+      "summary": "Nickeil Alexander-Walker scored 24 points, Kingston Flemings had 16 points and 17 assists and the Atlanta Hawks overcame a 16-point deficit to beat the Portland Trail Blazers 121-114 on Saturday night.",
+      "published": "2026-12-13T05:43:32.000Z",
+      "updated": "2026-12-13T05:43:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910097",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Portland Trail Blazers",
+        "Atlanta Hawks"
+      ],
+      "matchup": "Atlanta Hawks @ Portland Trail Blazers"
+    },
+    {
+      "id": "50767393",
+      "slug": "murray-scores-31-points-and-nuggets-race-past-jazz-after-adelmans-ejecti-50767393",
+      "title": "Murray scores 31 points and Nuggets race past Jazz after Adelman's ejection",
+      "summary": "Jamal Murray scored 31 points to lead hot-shooting Denver to a 137-123 victory over the Utah Jazz on Saturday night after Nuggets coach David Adelman was ejected.",
+      "published": "2026-12-13T05:21:32.000Z",
+      "updated": "2026-12-13T05:21:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910096",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Utah Jazz",
+        "Denver Nuggets"
+      ],
+      "matchup": "Denver Nuggets @ Utah Jazz"
+    },
+    {
+      "id": "50767160",
+      "slug": "bones-hyland-scores-28-points-leading-the-timberwolves-past-the-suns-131-50767160",
+      "title": "Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119",
+      "summary": "Bones Hyland scored 28 points, Zyon Pullin added a career-high 25 and the Minnesota Timberwolves never trailed in a 131-119 victory over the Phoenix Suns on Saturday night.",
+      "published": "2026-12-13T05:05:33.000Z",
+      "updated": "2026-12-13T05:05:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910095",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Phoenix Suns",
+        "Minnesota Timberwolves"
+      ],
+      "matchup": "Minnesota Timberwolves @ Phoenix Suns"
+    },
+    {
+      "id": "50766967",
+      "slug": "antetokounmpo-scores-23-heat-hold-off-knicks-104-98-and-send-nba-champs-50766967",
+      "title": "Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
+      "summary": "Giannis Antetokounmpo scored 23 points, including a huge 3-pointer for Miami with 2:01 left to halt a New York rally, and the Heat beat the Knicks 104-98 on Saturday night to drop the defending NBA champions to 1-6 in their last seven games.",
+      "published": "2026-12-13T04:14:33.000Z",
+      "updated": "2026-12-13T04:14:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910094",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Miami Heat",
+        "New York Knicks"
+      ],
+      "matchup": "New York Knicks @ Miami Heat"
+    },
+    {
+      "id": "50766724",
+      "slug": "yaxel-lendeborg-scores-27-stephen-curry-24-as-warriors-roll-to-116-106-w-50766724",
+      "title": "Yaxel Lendeborg scores 27, Stephen Curry 24 as Warriors roll to 116-106 win over slumping Cavaliers",
+      "summary": "Rookie Yaxel Lendeborg scored 27, Stephen Curry added 24 in his third game back from injury and the Golden State Warriors began a five-game road trip with a 116-106 win over the slumping Cleveland Cavaliers on Saturday night.",
+      "published": "2026-12-13T03:48:32.000Z",
+      "updated": "2026-12-13T03:48:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910093",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Cleveland Cavaliers",
+        "Golden State Warriors"
+      ],
+      "matchup": "Golden State Warriors @ Cleveland Cavaliers"
+    },
+    {
+      "id": "50766523",
+      "slug": "wagner-scores-18-before-sprained-left-ankle-as-magic-send-76ers-to-3rd-s-50766523",
+      "title": "Wagner scores 18 before sprained left ankle as Magic send 76ers to 3rd straight loss, 118-100",
+      "summary": "Franz Wagner scored 18 points before leaving with a sprained left ankle, Jalen Suggs had 22 points and the Orlando Magic beat Philadelphia 118-100 on Saturday night, a season-high third straight loss for the 76ers.",
+      "published": "2026-12-13T03:18:38.000Z",
+      "updated": "2026-12-13T03:18:38.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910092",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Philadelphia 76ers",
+        "Orlando Magic"
+      ],
+      "matchup": "Orlando Magic @ Philadelphia 76ers"
+    },
+    {
+      "id": "50766294",
+      "slug": "miller-helps-the-hornets-rally-from-a-23-point-deficit-to-beat-the-wizar-50766294",
+      "title": "Miller helps the Hornets rally from a 23-point deficit to beat the Wizards 96-90",
+      "summary": "Brandon Miller scored 25 points and the Charlotte Hornets erased an early 23-point deficit and a late 11-point margin en route to a 96-90 victory over the Washington Wizards on Saturday night.",
+      "published": "2026-12-13T02:59:32.000Z",
+      "updated": "2026-12-13T02:59:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910091",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Washington Wizards",
+        "Charlotte Hornets"
+      ],
+      "matchup": "Charlotte Hornets @ Washington Wizards"
+    },
     {
       "id": "50765387",
       "slug": "spencer-and-coward-each-score-25-as-the-grizzlies-beat-the-bucks-136-103-50765387",
@@ -23,26 +386,6 @@
         "Milwaukee Bucks"
       ],
       "matchup": "Milwaukee Bucks @ Memphis Grizzlies"
-    },
-    {
-      "id": "50765129",
-      "slug": "sources-veteran-f-tobias-harris-set-to-make-season-debut-for-depleted-sp-50765129",
-      "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
-      "summary": "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.",
-      "published": "2026-12-13T00:35:25.000Z",
-      "updated": "2026-12-13T00:35:25.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1213/r1759241_600x400_3-2.jpg",
-        "alt": "Tobias Harris [600x400]",
-        "credit": "Photo by Ryan Stetz/NBAE via Getty Images"
-      },
-      "teams": [
-        "San Antonio Spurs"
-      ],
-      "matchup": null
     },
     {
       "id": "50762210",
@@ -3158,377 +3501,6 @@
         "Minnesota Timberwolves"
       ],
       "matchup": null
-    },
-    {
-      "id": "50648045",
-      "slug": "sources-wizards-pres-called-players-soft-week-before-keefes-firing-50648045",
-      "title": "Sources: Wizards pres. called players soft week before Keefe's firing",
-      "summary": "Wizards president Michael Winger called out coaches and players -- including Anthony Davis and Trae Young -- at shootaround one week before the team's decision to fire coach Brian Keefe.",
-      "published": "2026-11-30T23:30:28.000Z",
-      "updated": "2026-11-30T23:30:28.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50648045/wiz-pres-called-team-week-keefe-fired",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753751_600x400_3-2.jpg",
-        "alt": "Trae Young Anthony Davis  [600x400]",
-        "credit": "Photo by Melissa Tamez/Icon Sportswire"
-      },
-      "teams": [
-        "Washington Wizards"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50647734",
-      "slug": "commissioner-adam-silver-says-miami-perfect-host-for-2028-all-star-weeke-50647734",
-      "title": "Commissioner Adam Silver says Miami perfect host for 2028 All-Star Weekend",
-      "summary": "The NBA made what has been known for weeks official Monday with the announcement that the 2028 All-Star Game is coming to the home arena of the Heat.",
-      "published": "2026-11-30T23:06:08.000Z",
-      "updated": "2026-11-30T23:06:08.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753742_600x600_1-1.jpg",
-        "alt": "Adam Silver  [600x600]",
-        "credit": "Sam Navarro-Imagn Images"
-      },
-      "teams": [
-        "Miami Heat"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50647144",
-      "slug": "bucks-center-myles-turner-out-6-weeks-with-sprained-mcl-in-right-knee-50647144",
-      "title": "Bucks center Myles Turner out 6 weeks with sprained MCL in right knee",
-      "summary": "Milwaukee Bucks center Myles Turner will miss at least six weeks with a sprained MCL in his right knee, the team announced Monday.",
-      "published": "2026-11-30T21:24:07.000Z",
-      "updated": "2026-11-30T21:24:07.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee",
-      "author": "Jamal Collier",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753704_600x400_3-2.jpg",
-        "alt": "Myles Turner [600x400]",
-        "credit": "Patrick McDermott/Getty Images"
-      },
-      "teams": [
-        "Milwaukee Bucks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50647075",
-      "slug": "cavs-evan-mobley-cleared-expected-to-return-in-1-2-weeks-50647075",
-      "title": "Cavs' Evan Mobley cleared, expected to return in 1-2 weeks",
-      "summary": "Cavs forward Evan Mobley has been cleared for full basketball activities and is expected to progress toward a return over the next 1-2 weeks, the team announced Monday.",
-      "published": "2026-11-30T20:38:40.000Z",
-      "updated": "2026-11-30T20:38:40.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50647075/cavs-evan-mobley-cleared-expected-return-1-2-weeks",
-      "author": "Jamal Collier",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0609/r1670492_600x400_3-2.jpg",
-        "alt": "Evan Mobley\n [600x400]",
-        "credit": "Vincent Carchietta-Imagn Images"
-      },
-      "teams": [
-        "Cleveland Cavaliers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50646922",
-      "slug": "defending-champ-knicks-wont-visit-white-house-sources-say-50646922",
-      "title": "Defending champ Knicks won't visit White House, sources say",
-      "summary": "The NBA champion Knicks do not plan to visit the White House, sources told ESPN, confirming a report by The Athletic.",
-      "published": "2026-11-30T20:34:12.000Z",
-      "updated": "2026-11-30T20:34:12.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0614/r1672791_1296x729_16-9.jpg",
-        "alt": "Knicks celebration [1296x729]",
-        "credit": "Ronald Cortes/Getty Images"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50646923",
-      "slug": "pacers-tyrese-haliburton-hamstring-set-to-return-after-16-game-absence-50646923",
-      "title": "Pacers' Tyrese Haliburton (hamstring) set to return after 16-game absence",
-      "summary": "Pacers star Tyrese Haliburton, who has been sidelined since Oct. 26 with a left hamstring injury, will return on Tuesday against the Cavaliers.",
-      "published": "2026-11-30T20:07:18.000Z",
-      "updated": "2026-11-30T20:07:18.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50646923/pacers-haliburton-hamstring-set-return-16-game-absence",
-      "author": "Jamal Collier",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1028/r1737595_600x400_3-2.jpg",
-        "alt": "261028 Haliburton [600x400]",
-        "credit": "Trevor Ruszkowski-Imagn Images"
-      },
-      "teams": [
-        "Indiana Pacers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50598400",
-      "slug": "the-seven-biggest-surprises-trends-of-the-2026-27-nba-season-50598400",
-      "title": "The seven biggest surprises, trends of the 2026-27 NBA season",
-      "summary": "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.",
-      "published": "2026-11-30T11:55:45.000Z",
-      "updated": "2026-11-30T11:55:45.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50598400/nba-biggest-surprises-trends-2026-27-season",
-      "author": "Zach Kram",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753365_608x342_16-9.jpg",
-        "alt": "Grizzlies [608x342]",
-        "credit": "(Photo by Joe Murphy/NBAE via Getty Images)"
-      },
-      "teams": [
-        "Memphis Grizzlies",
-        "Boston Celtics",
-        "Oklahoma City Thunder",
-        "San Antonio Spurs",
-        "Orlando Magic",
-        "Atlanta Hawks",
-        "Detroit Pistons",
-        "Denver Nuggets",
-        "Portland Trail Blazers",
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50640635",
-      "slug": "warriors-stephen-curry-targeting-dec-7-or-10-return-from-oblique-injury-50640635",
-      "title": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
-      "summary": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
-      "published": "2026-11-30T05:10:37.000Z",
-      "updated": "2026-11-30T05:10:37.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
-      "author": "Anthony Slater",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753386_600x400_3-2.jpg",
-        "alt": "Stephen Curry  [600x400]",
-        "credit": "Jeff Chiu/AP"
-      },
-      "teams": [
-        "Golden State Warriors"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50641548",
-      "slug": "giannis-antetokounmpo-comes-off-bench-in-win-says-he-needed-extra-warm-u-50641548",
-      "title": "Giannis Antetokounmpo comes off bench in win, says he needed extra warm-up time",
-      "summary": "Giannis Antetokounmpo started Sunday's game off the bench, explaining after the win that he needed more time to loosen up his body before checking in.",
-      "published": "2026-11-30T05:06:18.000Z",
-      "updated": "2026-11-30T05:06:18.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50641548/giannis-comes-bench-win-needed-extra-warm",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753435_600x400_3-2.jpg",
-        "alt": "Giannis Antetokounmpo [600x400]",
-        "credit": "Scott Galvin-Imagn Images"
-      },
-      "teams": [
-        "Miami Heat"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50641728",
-      "slug": "dosunmu-scores-season-high-34-points-as-timberwolves-handle-kings-116-98-50641728",
-      "title": "Dosunmu scores season-high 34 points as Timberwolves handle Kings 116-98",
-      "summary": "Ayo Dosunmu scored a season-high 34 points and had six rebounds and six assists in the Minnesota Timberwolves' 116-98 win over the Sacramento Kings on Sunday despite being without LaMelo Ball for a second straight game.",
-      "published": "2026-11-30T04:56:32.000Z",
-      "updated": "2026-11-30T04:56:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910060",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Sacramento Kings",
-        "Minnesota Timberwolves"
-      ],
-      "matchup": "Minnesota Timberwolves @ Sacramento Kings"
-    },
-    {
-      "id": "50641429",
-      "slug": "gui-santos-beats-buzzer-with-layup-as-warriors-beat-clippers-105-103-50641429",
-      "title": "Gui Santos beats buzzer with layup as Warriors beat Clippers 105-103",
-      "summary": "Gui Santos made a layup as the final buzzer sounded and the Golden State Warriors beat the Los Angeles Clippers 105-103 on Sunday night after trailing by 16 early.",
-      "published": "2026-11-30T04:01:33.000Z",
-      "updated": "2026-11-30T04:01:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910059",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Golden State Warriors",
-        "LA Clippers"
-      ],
-      "matchup": "LA Clippers @ Golden State Warriors"
-    },
-    {
-      "id": "50641144",
-      "slug": "spurs-victor-wembanyama-valuing-consistency-with-fourth-40-10-5-game-50641144",
-      "title": "Spurs' Victor Wembanyama valuing consistency with fourth 40-10-5 game",
-      "summary": "Victor Wembanyama on Sunday logged his fourth performance this season with at least 40 points, 10 rebounds and five blocks.",
-      "published": "2026-11-30T03:34:39.000Z",
-      "updated": "2026-11-30T03:34:39.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50641144/spurs-victor-wembanyama-consistency-fourth-40-10-5-game",
-      "author": "Michael C. Wright",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753410_600x400_3-2.jpg",
-        "alt": "261129 Happy Wemby - news [600x400]",
-        "credit": "Adam Pantozzi/NBAE via Getty Images"
-      },
-      "teams": [
-        "San Antonio Spurs"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50640607",
-      "slug": "ja-morant-returns-with-24-points-10-assists-to-key-blazers-rally-50640607",
-      "title": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
-      "summary": "Ja Morant had 24 points and 10 assists, including two key ones in the clutch, to lead the Blazers to a comeback win in his first action in nearly a month.",
-      "published": "2026-11-30T03:00:18.000Z",
-      "updated": "2026-11-30T03:00:18.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753379_600x400_3-2.jpg",
-        "alt": "Ja Morant [600x400]",
-        "credit": "Photo by Soobum Im/Getty Images"
-      },
-      "teams": [
-        "Portland Trail Blazers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50640781",
-      "slug": "luka-doncic-makes-cameo-on-the-simpsons-with-mock-jersey-retirement-50640781",
-      "title": "Luka Doncic makes cameo on 'The Simpsons' with mock jersey retirement",
-      "summary": "The Los Angeles Lakers star voiced himself and donned a purple Lakers jersey in Sunday's episode.",
-      "published": "2026-11-30T03:00:09.000Z",
-      "updated": "2026-11-30T03:00:09.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50640781/luka-doncic-simpsons-cameo",
-      "author": "Anthony Gharib",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753382_608x342_16-9.jpg",
-        "alt": "doncic simpsons [608x342]",
-        "credit": "Courtesy of Matt Selman/The Simpsons"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50640065",
-      "slug": "blazers-leading-scorer-avdija-suffers-quad-contusion-in-win-50640065",
-      "title": "Blazers' leading scorer Avdija suffers quad contusion in win",
-      "summary": "Portland Trail Blazers scoring leader Deni Avdija left Sunday against the New Orleans Pelicans with a leg injury.",
-      "published": "2026-11-30T02:31:48.000Z",
-      "updated": "2026-11-30T02:31:48.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury",
-      "author": "Associated Press",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753353_1296x729_16-9.jpg",
-        "alt": "Deni Avdija Blazers Pels_261129 [1296x729]",
-        "credit": "Getty Images"
-      },
-      "teams": [
-        "Portland Trail Blazers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50640549",
-      "slug": "morant-returns-with-24-points-in-portlands-112-109-victory-over-new-orle-50640549",
-      "title": "Morant returns with 24 points in Portland's 112-109 victory over New Orleans",
-      "summary": "Ja Morant returned from injury with 24 points and 10 assists, and the Portland Trail Blazers staged a late comeback for a 112-109 victory over the New Orleans Pelicans on Sunday.",
-      "published": "2026-11-30T02:05:48.000Z",
-      "updated": "2026-11-30T02:05:48.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910058",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Portland Trail Blazers",
-        "New Orleans Pelicans"
-      ],
-      "matchup": "New Orleans Pelicans @ Portland Trail Blazers"
-    },
-    {
-      "id": "50640445",
-      "slug": "franz-wagners-31-points-and-desmond-banes-27-lead-magic-to-108-101-win-o-50640445",
-      "title": "Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons",
-      "summary": "Franz Wagner scored 31 points and Desmond Bane added 27 as the Orlando Magic beat the Detroit Pistons 108-101 on Sunday.",
-      "published": "2026-11-30T01:51:33.000Z",
-      "updated": "2026-11-30T01:51:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910055",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Detroit Pistons",
-        "Orlando Magic"
-      ],
-      "matchup": "Orlando Magic @ Detroit Pistons"
-    },
-    {
-      "id": "50640425",
-      "slug": "barnes-matches-career-high-with-41-points-as-raptors-beat-nuggets-118-10-50640425",
-      "title": "Barnes matches career high with 41 points as Raptors beat Nuggets 118-105",
-      "summary": "Scottie Barnes matched his career high with 41 points and added 10 rebounds, Collin Murray-Boyles scored 18 points and the Toronto Raptors beat Denver 118-105 on Sunday night, snapping a seven-game losing streak against the Nuggets.",
-      "published": "2026-11-30T01:49:32.000Z",
-      "updated": "2026-11-30T01:49:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910057",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Toronto Raptors",
-        "Denver Nuggets"
-      ],
-      "matchup": "Denver Nuggets @ Toronto Raptors"
-    },
-    {
-      "id": "50640404",
-      "slug": "hawks-never-trail-in-a-132-108-victory-over-the-knicks-50640404",
-      "title": "Hawks never trail in a 132-108 victory over the Knicks",
-      "summary": "Jalen Johnson scored 26 points and the Atlanta Hawks never trailed in a 132-108 victory over the New York Knicks on Sunday night.",
-      "published": "2026-11-30T01:41:32.000Z",
-      "updated": "2026-11-30T01:41:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910056",
-      "author": null,
-      "image": null,
-      "teams": [
-        "New York Knicks",
-        "Atlanta Hawks"
-      ],
-      "matchup": "Atlanta Hawks @ New York Knicks"
     }
   ]
 }
