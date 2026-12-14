@@ -20,7 +20,7 @@ const TEAM_BY_ID = new Map(INITIAL_TEAMS.map((t) => [t.id, t]));
 
 // Players appearing in Google Trends' rising queries (US, Dec 2026). Kept as
 // slugs so the block only renders profiles that exist in the local dataset.
-const TRENDING_SLUGS = ["tyler-herro", "isaiah-stewart", "scoot-henderson", "naz-reid", "dylan-harper", "jaylen-brown"];
+const TRENDING_SLUGS = ["cooper-flagg", "luka-doncic", "ty-jerome", "anthony-davis", "tyler-herro", "dylan-harper"];
 
 const PLAYERS_BY_TEAM = (() => {
   const groups = new Map<string, PlayerProfile[]>();
