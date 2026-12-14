@@ -1,0 +1,30 @@
+name: Submit URLs to IndexNow
+
+# Pushes the live sitemap to IndexNow (Bing/Yandex/Seznam/etc.) so search
+# engines learn about new and updated pages without waiting for a crawl.
+# Runs a few minutes after the daily snapshot refresh, plus on demand.
+on:
+  schedule:
+    # 11:20 UTC — 20 minutes after the news/schedule refresh deploys.
+    - cron: "20 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-submit
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Submit the live sitemap
+        run: node scripts/indexnow.mjs
