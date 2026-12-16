@@ -4,7 +4,7 @@
     "url": "https://www.espn.com/nba/scoreboard",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
   },
-  "generatedAt": "2026-12-16T04:54:48.289Z",
+  "generatedAt": "2026-12-16T20:07:14.972Z",
   "count": 155,
   "days": [
     {
@@ -1082,15 +1082,15 @@
         {
           "id": "401910116",
           "tipoff": "2026-12-16T04:00Z",
-          "state": "in",
-          "statusDetail": "Q2 8:04",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "POR",
             "key": "por",
             "slug": "por",
             "name": "Portland Trail Blazers",
             "shortName": "Trail Blazers",
-            "score": 31,
+            "score": 111,
             "winner": false
           },
           "away": {
@@ -1099,8 +1099,8 @@
             "slug": "den",
             "name": "Denver Nuggets",
             "shortName": "Nuggets",
-            "score": 39,
-            "winner": false
+            "score": 120,
+            "winner": true
           },
           "venue": "Moda Center",
           "broadcast": "NBC"
