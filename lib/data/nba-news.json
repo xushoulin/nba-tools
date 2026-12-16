@@ -4,16 +4,266 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-15T08:10:36.400Z",
+  "generatedAt": "2026-12-16T04:54:47.458Z",
   "count": 180,
   "items": [
+    {
+      "id": "50795368",
+      "slug": "blazers-damian-lillard-says-he-doesnt-have-blood-clot-50795368",
+      "title": "Blazers' Damian Lillard says he doesn't have blood clot",
+      "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
+      "published": "2026-12-16T04:53:33.000Z",
+      "updated": "2026-12-16T04:53:33.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1216/r1760584_600x400_3-2.jpg",
+        "alt": "Damian Lillard [600x400]",
+        "credit": "Jaime Valdez-Imagn Images"
+      },
+      "teams": [
+        "Portland Trail Blazers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50795586",
+      "slug": "victor-wembanyama-closes-out-cavaliers-with-19-in-fourth-50795586",
+      "title": "Victor Wembanyama closes out Cavaliers with 19 in fourth",
+      "summary": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers.",
+      "published": "2026-12-16T04:52:36.000Z",
+      "updated": "2026-12-16T04:52:36.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1216/r1760594_600x400_3-2.jpg",
+        "alt": "Wembanyama [600x400]",
+        "credit": "Photo by Jason Miller/Getty Images"
+      },
+      "teams": [
+        "San Antonio Spurs"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50794684",
+      "slug": "doj-damon-jones-sold-injury-info-from-ty-lue-without-clippers-coachs-kno-50794684",
+      "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
+      "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
+      "published": "2026-12-16T04:40:35.000Z",
+      "updated": "2026-12-16T04:40:35.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+      "author": "David Purdum",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1216/r1760564_600x400_3-2.jpg",
+        "alt": "Damon Jones [600x400]",
+        "credit": "AP Photo/Yuki Iwamura"
+      },
+      "teams": [
+        "LA Clippers",
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50791892",
+      "slug": "damian-lillards-second-bout-with-blood-clots-answering-the-biggest-quest-50791892",
+      "title": "Damian Lillard's second bout with blood clots: Answering the biggest questions",
+      "summary": "Here's what our insiders are hearing about Lillard's condition, what it means for the Blazers and how it might impact the rest of the future Hall of Famer's career.",
+      "published": "2026-12-16T04:34:44.000Z",
+      "updated": "2026-12-16T04:34:44.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
+      "author": "NBA insiders",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1215/r1760471_2_576x324_16-9.jpg",
+        "alt": "Lillard FAQ -- lede [576x324]",
+        "credit": "Steph Chambers/Getty Images"
+      },
+      "teams": [
+        "Portland Trail Blazers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50795487",
+      "slug": "victor-wembanyama-takes-control-in-4th-quarter-as-spurs-rally-for-117-11-50795487",
+      "title": "Victor Wembanyama takes control in 4th quarter as Spurs rally for 117-113 victory over Cavaliers",
+      "summary": "Victor Wembanyama scored 29 of his 39 points in the fourth quarter — including nine straight points during a decisive stretch — and the San Antonio Spurs beat the Cleveland Cavaliers 117-113 for their fifth straight win on Tuesday night.",
+      "published": "2026-12-16T04:16:32.000Z",
+      "updated": "2026-12-16T04:16:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910115",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Cleveland Cavaliers",
+        "San Antonio Spurs"
+      ],
+      "matchup": "San Antonio Spurs @ Cleveland Cavaliers"
+    },
+    {
+      "id": "50791460",
+      "slug": "sources-nba-fitness-panel-reviewing-damian-lillard-over-possible-new-blo-50791460",
+      "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
+      "summary": "Damian Lillard is under review by the NBA's Fitness to Play panel over the possibility of a new blood clot in his right calf, sources told ESPN.",
+      "published": "2026-12-16T03:42:05.000Z",
+      "updated": "2026-12-16T03:42:05.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
+      "author": "Shams Charania",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1120/r1748447_1296x729_16-9.jpg",
+        "alt": "Damian Lillard [1296x729]",
+        "credit": "Jeff Hanisch-Imagn Images"
+      },
+      "teams": [
+        "Portland Trail Blazers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50793912",
+      "slug": "lamelo-ball-details-easy-fit-with-surging-timberwolves-50793912",
+      "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
+      "summary": "LaMelo Ball called his transition to Minnesota \"very easy,\" in large part due to his relationship with \"long lost brother\" Anthony Edwards.",
+      "published": "2026-12-16T02:25:49.000Z",
+      "updated": "2026-12-16T02:25:49.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves",
+      "author": "Anthony Gharib",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1216/r1760540_600x400_3-2.jpg",
+        "alt": "LaMelo Ball [600x400]",
+        "credit": "Photo by Chris Gardner/Getty Images"
+      },
+      "teams": [
+        "Minnesota Timberwolves"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50792077",
+      "slug": "sources-nikola-jokic-is-nuggets-only-untouchable-in-trade-talks-50792077",
+      "title": "Sources: Nikola Jokic is Nuggets' only untouchable in trade talks",
+      "summary": "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster.",
+      "published": "2026-12-15T21:37:32.000Z",
+      "updated": "2026-12-15T21:37:32.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
+      "author": "Anthony Slater",
+      "image": null,
+      "teams": [
+        "Denver Nuggets"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "published": "2026-12-15T21:29:07.000Z",
+      "updated": "2026-12-15T21:29:07.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1211/r1758499_608x342_16-9.jpg",
+        "alt": "Michael Porter Jr. of the Brooklyn Nets handles the ball during the game against the New Orleans Pelicans on Dec. 10, 2026 at Barclays Center in Brooklyn, New York.",
+        "credit": "Photo by Catalina Fragoso/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50790760",
+      "slug": "lakers-say-they-intend-to-hold-charter-communications-to-contract-50790760",
+      "title": "Lakers say they intend to hold Charter Communications to contract",
+      "summary": "The Lakers told Charter Communications that its plan \"to broadcast games and collect revenue from those broadcasts while stopping all payments amounts to theft.\"",
+      "published": "2026-12-15T20:08:59.000Z",
+      "updated": "2026-12-15T20:08:59.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
+      "author": "Ramona Shelburne",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+        "alt": "Lakers logo  [1296x729]",
+        "credit": "Jevone Moore/Icon Sportswire via Getty Images"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50790557",
+      "slug": "sources-jazz-rookie-peterson-out-1-2-weeks-with-groin-injury-50790557",
+      "title": "Sources: Jazz rookie Peterson out 1-2 weeks with groin injury",
+      "summary": "Utah Jazz rookie guard Darryn Peterson is expected to miss one to two weeks due to a strained groin, sources told ESPN.",
+      "published": "2026-12-15T17:49:46.000Z",
+      "updated": "2026-12-15T17:49:46.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50790557/sources-jazz-rookie-peterson-1-2-weeks-groin-injury",
+      "author": "Tim MacMahon",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1019/r1732867_600x400_3-2.jpg",
+        "alt": "101926 Darryn Peterson [600x400]",
+        "credit": "Chris Gardner/ Getty Images"
+      },
+      "teams": [
+        "Utah Jazz"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50789313",
+      "slug": "run-it-back-u-s-vs-world-format-returning-for-2027-nba-all-star-game-50789313",
+      "title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
+      "summary": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday.",
+      "published": "2026-12-15T15:54:01.000Z",
+      "updated": "2026-12-15T15:54:01.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1215/r1760319_600x400_3-2.jpg",
+        "alt": "2027 NBA All Star Logo Phoenix [600x400]",
+        "credit": "Kate Frese/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50789260",
+      "slug": "brunson-wins-ap-male-athlete-of-year-after-leading-knicks-to-1st-title-s-50789260",
+      "title": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+      "summary": "Jalen Brunson became just the sixth NBA player to be voted the Associated Press Male Athlete of the Year after his outstanding play led the Knicks to their first championship since 1973.",
+      "published": "2026-12-15T15:18:02.000Z",
+      "updated": "2026-12-15T15:18:02.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1122/r1749349_600x400_3-2.jpg",
+        "alt": "Jalen Brunson [600x400]",
+        "credit": "David Berding/Getty Images"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
     {
       "id": "50786859",
       "slug": "cedric-cowards-44-point-breakout-game-fuels-grizzlies-impresses-warriors-50786859",
       "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
       "summary": "On the same night Warriors star Stephen Curry reached 40 points for the 79th time in his illustrious career, second-year Grizzlies guard Cedric Coward outdueled him with 44 points of his own in a 135-129 win.",
-      "published": "2026-12-15T06:28:12.000Z",
-      "updated": "2026-12-15T06:28:12.000Z",
+      "published": "2026-12-15T13:41:56.000Z",
+      "updated": "2026-12-15T13:41:56.000Z",
       "kind": "HeadlineNews",
       "url": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors",
       "author": "Anthony Slater",
@@ -27,6 +277,23 @@
         "Golden State Warriors"
       ],
       "matchup": null
+    },
+    {
+      "id": "50788614",
+      "slug": "baylor-scheierman-scores-25-celtics-roll-past-wizards-in-134-103-spoil-a-50788614",
+      "title": "Baylor Scheierman scores 25, Celtics roll past Wizards in 134-103, spoil AJ Dybantsa's return",
+      "summary": "Baylor Scheierman scored 25 points and had a career-high 14 rebounds, and the NBA Cup champion Boston Celtics won their sixth straight game, beating the Washington Wizards 134-103 on Monday night.",
+      "published": "2026-12-15T12:20:57.000Z",
+      "updated": "2026-12-15T12:20:57.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910107",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Boston Celtics",
+        "Washington Wizards"
+      ],
+      "matchup": "Washington Wizards @ Boston Celtics"
     },
     {
       "id": "50786333",
@@ -358,24 +625,6 @@
       "teams": [
         "Atlanta Hawks"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.",
-      "published": "2026-12-14T21:03:16.000Z",
-      "updated": "2026-12-14T21:03:16.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1211/r1758499_608x342_16-9.jpg",
-        "alt": "Michael Porter Jr. of the Brooklyn Nets handles the ball during the game against the New Orleans Pelicans on Dec. 10, 2026 at Barclays Center in Brooklyn, New York.",
-        "credit": "Photo by Catalina Fragoso/NBAE via Getty Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
@@ -3211,290 +3460,6 @@
         "Indiana Pacers"
       ],
       "matchup": "Indiana Pacers @ Atlanta Hawks"
-    },
-    {
-      "id": "50671139",
-      "slug": "daniss-jenkins-scores-17-straight-for-detroit-in-4th-quarter-as-pistons-50671139",
-      "title": "Daniss Jenkins scores 17 straight for Detroit in 4th quarter as Pistons beat Grizzlies 97-89",
-      "summary": "Daniss Jenkins scored 22 points, including 17 straight for Detroit during a decisive fourth-quarter stretch, and the Pistons beat the Memphis Grizzlies 97-89 on Wednesday night.",
-      "published": "2026-12-03T03:15:32.000Z",
-      "updated": "2026-12-03T03:15:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910076",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Detroit Pistons",
-        "Memphis Grizzlies"
-      ],
-      "matchup": "Memphis Grizzlies @ Detroit Pistons"
-    },
-    {
-      "id": "50671074",
-      "slug": "paul-george-scores-21-points-to-help-the-celtics-beat-the-hornets-50671074",
-      "title": "Paul George scores 21 points to help the Celtics beat the Hornets",
-      "summary": "Paul George scored 21 points, Payton Pritchard had all 16 of his in the second half and the Boston Celtics beat the Charlotte Hornets 105-99 on Wednesday night.",
-      "published": "2026-12-03T03:10:32.000Z",
-      "updated": "2026-12-03T03:10:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910078",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Boston Celtics",
-        "Charlotte Hornets"
-      ],
-      "matchup": "Charlotte Hornets @ Boston Celtics"
-    },
-    {
-      "id": "50670679",
-      "slug": "maxey-edgecombe-lead-short-handed-76ers-past-jokic-nuggets-50670679",
-      "title": "Maxey, Edgecombe lead short-handed 76ers past Jokic, Nuggets",
-      "summary": "Tyrese Maxey had 26 points, 11 rebounds and seven assists, VJ Edgecombe also scored 26 points and the short-handed Philadelphia 76ers coasted to an 119-103 victory over the Denver Nuggets on Wednesday night.",
-      "published": "2026-12-03T02:32:34.000Z",
-      "updated": "2026-12-03T02:32:34.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910077",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Philadelphia 76ers",
-        "Denver Nuggets"
-      ],
-      "matchup": "Denver Nuggets @ Philadelphia 76ers"
-    },
-    {
-      "id": "50666420",
-      "slug": "sixers-joel-embiid-jaylen-brown-lebron-james-miss-win-over-nuggets-50666420",
-      "title": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
-      "summary": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday's win over the Nuggets.",
-      "published": "2026-12-03T02:24:31.000Z",
-      "updated": "2026-12-03T02:24:31.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
-        "alt": "LeBron James #23 and Joel Embiid #21 of the Philadelphia 76ers confer against the Chicago Bulls during the first half at United Center on November 08, 2026 in Chicago, Illinois.",
-        "credit": "Michael Reaves/Getty Images"
-      },
-      "teams": [
-        "Philadelphia 76ers",
-        "Denver Nuggets",
-        "Atlanta Hawks",
-        "Memphis Grizzlies",
-        "Houston Rockets"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50669153",
-      "slug": "knicks-karl-anthony-towns-out-vs-bucks-with-achilles-soreness-50669153",
-      "title": "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness",
-      "summary": "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.",
-      "published": "2026-12-03T00:30:22.000Z",
-      "updated": "2026-12-03T00:30:22.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1120/r1748381_600x400_3-2.jpg",
-        "alt": "KAT [600x400]",
-        "credit": "Photo by David Sherman/NBAE via Getty Images"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50668839",
-      "slug": "cam-spencer-fined-25k-for-booting-water-bottle-into-stands-after-grizzli-50668839",
-      "title": "Cam Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
-      "summary": "The NBA fined Grizzlies guard Cam Spencer $25,000 after he kicked a water bottle into the stands following Tuesday's 103-97 road loss to the Sixers.",
-      "published": "2026-12-03T00:23:36.000Z",
-      "updated": "2026-12-03T00:23:36.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
-      "author": "Anthony Gharib",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2025/1220/r1591859_600x400_3-2.jpg",
-        "alt": "Cam Spencer #24 of the Memphis Grizzlies dribbles the ball during the game against the Portland Trail Blazers on December 7, 2025 at FedExForum in Memphis, Tennessee.",
-        "credit": "Joe Murphy/NBAE via Getty Images"
-      },
-      "teams": [
-        "Memphis Grizzlies"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50668693",
-      "slug": "raptors-darko-rajakovic-fined-25k-for-postgame-rant-over-officiating-50668693",
-      "title": "Raptors' Darko Rajakovic fined $25K for postgame rant over officiating",
-      "summary": "Raptors coach Darko Rajakovic was hit with a $25,000 fine by the NBA following his rant after Tuesday's loss in which he called the officiating \"complete B.S.\"",
-      "published": "2026-12-03T00:03:53.000Z",
-      "updated": "2026-12-03T00:03:53.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50668693/raptors-rajakovic-fined-25k-rant-officiating",
-      "author": "Anthony Gharib",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2024/0110/r1275547_600x400_3-2.jpg",
-        "alt": "Darko Rajakovic  [600x400]",
-        "credit": "Kiyoshi Mio/USA TODAY Sports"
-      },
-      "teams": [
-        "Toronto Raptors"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50668386",
-      "slug": "kings-zach-lavine-out-at-least-2-more-weeks-due-to-knee-pain-50668386",
-      "title": "Kings' Zach LaVine out at least 2 more weeks due to knee pain",
-      "summary": "Kings guard Zach LaVine will miss at least two more weeks due to pain around the patellar tendon in his right knee,",
-      "published": "2026-12-02T23:10:11.000Z",
-      "updated": "2026-12-02T23:10:11.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50668386/kings-zach-lavine-least-2-more-weeks-due-knee",
-      "author": "Anthony Slater",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2025/1208/r1586771_600x600_1-1.jpg",
-        "alt": "Zach LaVine #8 of the Sacramento Kings dribbles the ball during the game against the Miami Heat   on December 6, 2025 at Kaseya Center in Miami, Florida.",
-        "credit": "Issac Baldizon/NBAE via Getty Images"
-      },
-      "teams": [
-        "Sacramento Kings"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50666789",
-      "slug": "pistons-jalen-duren-sprains-ankle-while-rehabbing-hamstring-out-another-50666789",
-      "title": "Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week",
-      "summary": "The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week.",
-      "published": "2026-12-02T21:17:15.000Z",
-      "updated": "2026-12-02T21:17:15.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50666789/pistons-duren-sprains-ankle-rehabbing-hamstring",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2025/1023/r1564924_600x400_3-2.jpg",
-        "alt": "Jalen Duren [600x400] - Copy",
-        "credit": "(Photo by Brian Sevald/NBAE via Getty Images)"
-      },
-      "teams": [
-        "Detroit Pistons"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50665674",
-      "slug": "rozier-co-defendant-pleads-guilty-admits-to-using-inside-info-in-betting-50665674",
-      "title": "Rozier co-defendant pleads guilty, admits to using inside info in betting case",
-      "summary": "Deniro Laster, a childhood friend and co-defendant of Terry Rozier, pleaded guilty to conspiracy to commit wire fraud Wednesday and admitted using non-public information to bet on an NBA game at the center of their federal gambling case.",
-      "published": "2026-12-02T19:56:46.000Z",
-      "updated": "2026-12-02T19:56:46.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier",
-      "author": "David Purdum",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1117/r1747306_1296x729_16-9.jpg",
-        "alt": "Deniro Laster [1296x729]",
-        "credit": "CHARLY TRIBALLEAU / AFP via Getty Images"
-      },
-      "teams": [
-        "Charlotte Hornets"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50655852",
-      "slug": "nba-power-rankings-our-new-1-30-list-plus-every-teams-big-weakness-50655852",
-      "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-      "summary": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-      "published": "2026-12-02T18:17:58.000Z",
-      "updated": "2026-12-02T18:17:58.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-      "author": "NBA Insiders",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1201/nba_power_rankings_26_12_02_16x9_1296x729.jpg",
-        "alt": "NBA Power Rankings 12-2",
-        "credit": "ESPN Illustration"
-      },
-      "teams": [
-        "Philadelphia 76ers",
-        "Boston Celtics",
-        "Detroit Pistons",
-        "Atlanta Hawks",
-        "New York Knicks",
-        "Toronto Raptors",
-        "Cleveland Cavaliers",
-        "Miami Heat",
-        "Charlotte Hornets",
-        "Washington Wizards",
-        "Indiana Pacers",
-        "Orlando Magic",
-        "Brooklyn Nets",
-        "Chicago Bulls",
-        "Milwaukee Bucks",
-        "Los Angeles Lakers",
-        "San Antonio Spurs",
-        "Oklahoma City Thunder",
-        "Golden State Warriors",
-        "Minnesota Timberwolves",
-        "Houston Rockets",
-        "Memphis Grizzlies",
-        "Portland Trail Blazers",
-        "Dallas Mavericks",
-        "Denver Nuggets",
-        "New Orleans Pelicans",
-        "Phoenix Suns",
-        "LA Clippers",
-        "Sacramento Kings",
-        "Utah Jazz"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50647330",
-      "slug": "as-nikola-jokics-extension-looms-nuggets-search-for-answers-around-their-50647330",
-      "title": "As Nikola Jokic's extension looms, Nuggets search for answers around their star",
-      "summary": "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.",
-      "published": "2026-12-02T13:29:03.000Z",
-      "updated": "2026-12-02T13:29:03.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
-      "author": "Anthony Slater",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1130/r1753719_608x342_16-9.jpg",
-        "alt": "Jokic [608x342]",
-        "credit": "Tyler McFarland/Getty Images"
-      },
-      "teams": [
-        "Denver Nuggets"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50660787",
-      "slug": "76ers-improve-to-13-0-in-clutch-games-after-double-digit-comeback-vs-gri-50660787",
-      "title": "76ers improve to 13-0 in clutch games after double-digit comeback vs. Grizz",
-      "summary": "After helping secure the 76ers' 13th clutch-time win -- this one by way of a double-digit comeback against the Grizzlies -- LeBron James acknowledged, \"I love those clutch moments. It really calms my mind down because I've been in it so many times.\"",
-      "published": "2026-12-02T07:31:03.000Z",
-      "updated": "2026-12-02T07:31:03.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50660787/76ers-improve-13-0-clutch-latest-double-digit-comeback-vs-grizzlies",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1202/r1754353_600x400_3-2.jpg",
-        "alt": "LeBron James [600x400]",
-        "credit": "Bill Streicher/Imagn Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
     }
   ]
 }
