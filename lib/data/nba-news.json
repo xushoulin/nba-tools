@@ -4,9 +4,238 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-19T15:39:56.514Z",
+  "generatedAt": "2026-12-20T15:55:09.812Z",
   "count": 180,
   "items": [
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "published": "2026-12-20T14:58:49.000Z",
+      "updated": "2026-12-20T14:58:49.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1217/r1761052_608x342_16-9.jpg",
+        "alt": "Los Angeles Clippers forward Rui Hachimura (28) reacts against the Phoenix Suns in the first half at Mortgage Matchup Center.",
+        "credit": "Photo by Mark J. Rebilas/Imagn Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50832236",
+      "slug": "whats-next-for-the-bucks-after-the-nba-found-them-guilty-of-cap-circumve-50832236",
+      "title": "What's next for the Bucks after the NBA found them guilty of cap circumvention?",
+      "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
+      "published": "2026-12-20T14:58:03.000Z",
+      "updated": "2026-12-20T14:58:03.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+      "author": "NBA Insiders",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1220/r1762166_608x342_16-9.jpg",
+        "alt": "GTJ [608x342]",
+        "credit": "Sam Navarro/Imagn Images"
+      },
+      "teams": [
+        "Milwaukee Bucks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50832043",
+      "slug": "nba-bucks-guilty-of-circumventing-cap-with-gary-trent-jr-s-deal-50832043",
+      "title": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+      "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks.",
+      "published": "2026-12-20T14:38:43.000Z",
+      "updated": "2026-12-20T14:38:43.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+      "author": "Jamal Collier",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1218/r1761651_600x400_3-2.jpg",
+        "alt": "Milwaukee Bucks guard Gary Trent Jr. (5) plays in the first half of an NBA basketball game Jan. 11, 2026, in Denver.",
+        "credit": "AP Photo/David Zalubowski, File"
+      },
+      "teams": [
+        "Milwaukee Bucks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50835272",
+      "slug": "in-final-outing-as-teenager-cooper-flagg-pours-in-48-points-in-mavericks-50835272",
+      "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
+      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
+      "published": "2026-12-20T12:45:55.000Z",
+      "updated": "2026-12-20T12:45:55.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+      "author": "Tim MacMahon",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1220/r1762249_600x600_1-1.jpg",
+        "alt": "Cooper Flagg [600x600]",
+        "credit": "Getty Images"
+      },
+      "teams": [
+        "Dallas Mavericks",
+        "Chicago Bulls"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50835675",
+      "slug": "short-handed-lakers-a-very-connected-group-close-road-trip-by-topping-nu-50835675",
+      "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
+      "summary": "Down two starters including league MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Los Angeles Lakers outlasted the Nuggets 114-106 on Saturday, with coach JJ Redick calling his team \"a very connected group.\"",
+      "published": "2026-12-20T07:30:25.000Z",
+      "updated": "2026-12-20T07:30:25.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1220/r1762260_600x400_3-2.jpg",
+        "alt": "Austin Reaves [600x400]",
+        "credit": "Christopher Hanewinckel-Imagn Images"
+      },
+      "teams": [
+        "Denver Nuggets",
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50834991",
+      "slug": "reaves-scores-27-lakers-beat-nuggets-without-doncic-114-106-50834991",
+      "title": "Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
+      "summary": "Austin Reaves scored 27 points, and the short-handed Los Angeles Lakers spoiled the debut of three Denver players with a 114-106 win over the Nuggets on Saturday night.",
+      "published": "2026-12-20T05:03:32.000Z",
+      "updated": "2026-12-20T05:03:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910148",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Denver Nuggets",
+        "Los Angeles Lakers"
+      ],
+      "matchup": "Los Angeles Lakers @ Denver Nuggets"
+    },
+    {
+      "id": "50834348",
+      "slug": "flagg-scores-season-high-48-in-final-game-as-a-teen-leading-the-maverick-50834348",
+      "title": "Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107",
+      "summary": "Cooper Flagg scored a season-high 48 points in his final game as a teenager, three short of his NBA high, as the Dallas Mavericks beat the Chicago Bulls 128-107 on Saturday night.",
+      "published": "2026-12-20T04:57:44.000Z",
+      "updated": "2026-12-20T04:57:44.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910147",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Dallas Mavericks",
+        "Chicago Bulls"
+      ],
+      "matchup": "Chicago Bulls @ Dallas Mavericks"
+    },
+    {
+      "id": "50833859",
+      "slug": "alexander-walker-has-24-points-as-hawks-hold-on-for-99-91-win-to-end-mag-50833859",
+      "title": "Alexander-Walker has 24 points as Hawks hold on for 99-91 win to end Magic's hot streak on road",
+      "summary": "Nickeil Alexander-Walker scored 24 points and the Atlanta Hawks held off Orlando's fourth-quarter comeback for a 99-91 win on Saturday night to snap the Magic's streak of six consecutive road wins.",
+      "published": "2026-12-20T02:45:34.000Z",
+      "updated": "2026-12-20T02:45:34.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910146",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Atlanta Hawks",
+        "Orlando Magic"
+      ],
+      "matchup": "Orlando Magic @ Atlanta Hawks"
+    },
+    {
+      "id": "50829165",
+      "slug": "nuggets-newcomers-to-make-team-debut-vs-lakers-doncic-ruled-out-50829165",
+      "title": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
+      "summary": "Denver's newly acquired trio of veterans are set to make their Nuggets debuts Saturday night against the Lakers.",
+      "published": "2026-12-20T02:26:59.000Z",
+      "updated": "2026-12-20T02:26:59.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1219/r1762038_600x400_3-2.jpg",
+        "alt": "Hachimura [600x400]",
+        "credit": "Jerome Miron-Imagn Images"
+      },
+      "teams": [
+        "Denver Nuggets",
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50833461",
+      "slug": "toumani-camaras-eight-points-in-ot-help-trail-blazers-end-hornets-4-game-50833461",
+      "title": "Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108",
+      "summary": "Ja Morant scored a season-high 31 points, Toumani Camara scored eight of his 23 points in overtime and the Portland Trail Blazers overcame a 12-point second-half deficit and beat the Charlotte Hornets 119-108 on Saturday night.",
+      "published": "2026-12-20T02:01:41.000Z",
+      "updated": "2026-12-20T02:01:41.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910145",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Charlotte Hornets",
+        "Portland Trail Blazers"
+      ],
+      "matchup": "Portland Trail Blazers @ Charlotte Hornets"
+    },
+    {
+      "id": "50830798",
+      "slug": "sources-knicks-coaches-staffers-have-now-all-received-rings-50830798",
+      "title": "Sources: Knicks coaches, staffers have now all received rings",
+      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
+      "published": "2026-12-19T23:20:21.000Z",
+      "updated": "2026-12-19T23:20:21.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1219/r1762119_600x400_3-2.jpg",
+        "alt": "Knicks rings [600x400]",
+        "credit": "Photo by Jesse D. Garrabrant/NBAE via Getty Images"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50829048",
+      "slug": "thunder-lose-ajay-mitchell-for-season-with-torn-acl-mcl-50829048",
+      "title": "Thunder lose Ajay Mitchell for season with torn ACL, MCL",
+      "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+      "published": "2026-12-19T20:33:18.000Z",
+      "updated": "2026-12-19T20:33:18.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+      "author": "Tim MacMahon",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1219/r1761820_600x400_3-2.jpg",
+        "alt": "Ajay Mitchell [600x400]",
+        "credit": "Photo by Jared C. Tilton/Getty Images"
+      },
+      "teams": [
+        "Oklahoma City Thunder"
+      ],
+      "matchup": null
+    },
     {
       "id": "50824076",
       "slug": "lakers-matisse-thybulle-misses-second-half-vs-wolves-with-right-knee-con-50824076",
@@ -328,24 +557,6 @@
       "teams": [
         "Indiana Pacers"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-      "published": "2026-12-18T15:57:53.000Z",
-      "updated": "2026-12-18T15:57:53.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1217/r1761052_608x342_16-9.jpg",
-        "alt": "Los Angeles Clippers forward Rui Hachimura (28) reacts against the Phoenix Suns in the first half at Mortgage Matchup Center.",
-        "credit": "Photo by Mark J. Rebilas/Imagn Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
@@ -3267,214 +3478,6 @@
       },
       "teams": [
         "Chicago Bulls"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50719313",
-      "slug": "sources-buss-family-expected-to-sell-lakers-stake-to-josh-kushner-bob-ig-50719313",
-      "title": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
-      "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owner after the NBA formalizes the transaction.",
-      "published": "2026-12-08T05:17:30.000Z",
-      "updated": "2026-12-08T05:17:30.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
-      "author": "Shams Charania and Ramona Shelburne",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1208/r1757134_600x400_3-2.jpg",
-        "alt": "Bob Iger, Jeanie Buss and Joshua Kushner [600x400]",
-        "credit": "Allen Berezovsky/Getty Images"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50719186",
-      "slug": "scottie-barnes-equals-raptors-record-with-career-high-54-points-in-117-1-50719186",
-      "title": "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets",
-      "summary": "Scottie Barnes matched a Toronto record with 54 points and the Raptors beat Charlotte 117-111 on Monday night, handing the struggling Hornets their ninth straight road loss.",
-      "published": "2026-12-08T04:35:47.000Z",
-      "updated": "2026-12-08T04:35:47.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401937104",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Toronto Raptors",
-        "Charlotte Hornets"
-      ],
-      "matchup": "Charlotte Hornets @ Toronto Raptors"
-    },
-    {
-      "id": "50719452",
-      "slug": "stephen-curry-scores-47-in-his-return-from-injury-and-the-warriors-hold-50719452",
-      "title": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
-      "summary": "Stephen Curry scored 47 points in his return from a nine-game absence, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 on Monday night.",
-      "published": "2026-12-08T04:14:48.000Z",
-      "updated": "2026-12-08T04:14:48.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401937106",
-      "author": null,
-      "image": null,
-      "teams": [
-        "New Orleans Pelicans",
-        "Golden State Warriors"
-      ],
-      "matchup": "Golden State Warriors @ New Orleans Pelicans"
-    },
-    {
-      "id": "50719118",
-      "slug": "nets-win-consecutive-games-for-first-time-this-season-with-118-91-victor-50719118",
-      "title": "Nets win consecutive games for first time this season with 118-91 victory over Bulls",
-      "summary": "Julius Randle scored 24 points and the Brooklyn Nets cruised to a 118-91 victory over the Chicago Bulls on Monday night, winning consecutive games for the first time this season.",
-      "published": "2026-12-08T03:38:33.000Z",
-      "updated": "2026-12-08T03:38:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401937105",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Chicago Bulls",
-        "Brooklyn Nets"
-      ],
-      "matchup": "Brooklyn Nets @ Chicago Bulls"
-    },
-    {
-      "id": "50717428",
-      "slug": "heat-rule-giannis-antetokounmpo-out-lose-klay-thompson-to-rolled-ankle-50717428",
-      "title": "Heat rule Giannis Antetokounmpo out, lose Klay Thompson to rolled ankle",
-      "summary": "The Heat ruled out Giannis Antetokounmpo for Monday's 138-110 loss to the Pacers because of left toe soreness, then lost Klay Thompson during the game because of a rolled left ankle.",
-      "published": "2026-12-08T03:12:11.000Z",
-      "updated": "2026-12-08T03:12:11.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
-      "author": "Cameron Wolfe",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1118/r1747757_600x400_3-2.jpg",
-        "alt": "Giannis Antetokounmpo #7 of the Miami Heat controls the ball against the Houston Rockets during the first half at Kaseya Center on November 16, 2026 in Miami, Florida.",
-        "credit": "Carmen Mandato/Getty Images"
-      },
-      "teams": [
-        "Miami Heat"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50718850",
-      "slug": "tyrese-haliburton-makes-6-3-pointers-scores-season-high-33-as-pacers-rol-50718850",
-      "title": "Tyrese Haliburton makes 6 3-pointers, scores season-high 33 as Pacers roll to 138-110 win over Heat",
-      "summary": "Tyrese Haliburton made six of Indiana's 20 3-pointers and scored a season-high 33 points in just 21 minutes as the Pacers rolled to a 138-110 victory over the Miami Heat on Monday night.",
-      "published": "2026-12-08T02:58:32.000Z",
-      "updated": "2026-12-08T02:58:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401937103",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Indiana Pacers",
-        "Miami Heat"
-      ],
-      "matchup": "Miami Heat @ Indiana Pacers"
-    },
-    {
-      "id": "50716443",
-      "slug": "knicks-owner-dolan-gives-trump-championship-ring-staffers-still-waiting-50716443",
-      "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
-      "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
-      "published": "2026-12-08T00:31:32.000Z",
-      "updated": "2026-12-08T00:31:32.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
-        "alt": "Donald Trump, James Dolan",
-        "credit": "Nathan Howard/Reuters via Imagn Images"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50713664",
-      "slug": "michael-jordan-gifts-20-million-to-nba-players-legacy-fund-50713664",
-      "title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
-      "summary": "Retired NBA legend Michael Jordan has gifted $20 million to the NBA Players Legacy Fund, the NBA and the National Basketball Players Association announced Monday.",
-      "published": "2026-12-07T15:39:29.000Z",
-      "updated": "2026-12-07T15:39:29.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50713664/michael-jordan-gifts-20-million-nba-players-legacy-fund",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2021/0213/r814202_1296x729_16-9.jpg",
-        "alt": "Michael Jordan",
-        "credit": "AP Photo/Thibault Camus, File"
-      },
-      "teams": [],
-      "matchup": null
-    },
-    {
-      "id": "50453060",
-      "slug": "what-the-lakers-need-from-their-now-unquestioned-no-2-austin-reaves-50453060",
-      "title": "What the Lakers need from their now-unquestioned No. 2: Austin Reaves",
-      "summary": "With Luka Doncic on a historic pace and LeBron James gone, the Lakers and Reaves both know Reaves' role must expand for the team to have a chance to contend.",
-      "published": "2026-12-07T14:23:52.000Z",
-      "updated": "2026-12-07T14:23:52.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50453060/los-angeles-lakers-austin-reaves-luka-doncic-nba",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1206/reaves_16x9.jpg",
-        "alt": "Group of Lakers players together, Reaves, center, hugging Whybulle, left.",
-        "credit": "Alonzo Adams-Imagn Images"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50710141",
-      "slug": "wizards-win-for-first-time-under-caporn-hand-knicks-5th-straight-loss-50710141",
-      "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
-      "summary": "The Wizards won for the first time under interim head coach Adam Caporn, handing the defending champion Knicks their fifth straight loss.",
-      "published": "2026-12-07T14:00:21.000Z",
-      "updated": "2026-12-07T14:00:21.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1207/r1756670_600x400_3-2.jpg",
-        "alt": "Towns [600x400]",
-        "credit": "Photo by Sarah Stier/Getty Images"
-      },
-      "teams": [
-        "New York Knicks",
-        "Washington Wizards"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50711577",
-      "slug": "luka-doncic-battles-through-calf-contusion-steers-lakers-win-over-thunde-50711577",
-      "title": "Luka Doncic battles through calf contusion, steers Lakers' win over Thunder",
-      "summary": "Playing through a right calf contusion, Los Angeles Lakers star Luka Doncic had 27 points and made a key defensive stop in Sunday's 117-113 road victory over the Oklahoma City Thunder, all while finishing the game with a heavy wrap on his right calf.",
-      "published": "2026-12-07T13:52:20.000Z",
-      "updated": "2026-12-07T13:52:20.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1207/r1756749_600x600_1-1.jpg",
-        "alt": "Luka Doncic [600x600]",
-        "credit": "Getty Images"
-      },
-      "teams": [
-        "Los Angeles Lakers",
-        "Oklahoma City Thunder"
       ],
       "matchup": null
     }
