@@ -4,9 +4,225 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-26T16:44:37.167Z",
+  "generatedAt": "2026-12-27T17:13:44.826Z",
   "count": 180,
   "items": [
+    {
+      "id": "50889353",
+      "slug": "bulls-caleb-wilson-shakes-off-rust-adjusts-to-bench-role-in-return-from-50889353",
+      "title": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
+      "summary": "Bulls rookie Caleb Wilson scored eight points in his return from a broken hand, coming off the bench for what he believes was the first time since middle school.",
+      "published": "2026-12-27T16:59:31.000Z",
+      "updated": "2026-12-27T16:59:31.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury",
+      "author": "Jamal Collier",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1227/r1764523_2_600x400_3-2.jpg",
+        "alt": "Caleb Wilson [600x400]",
+        "credit": "Photo by Gary Dineen/NBAE via Getty Images"
+      },
+      "teams": [
+        "Chicago Bulls"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50889647",
+      "slug": "grizzlies-remain-comfortable-on-road-cruise-past-clippers-122-100-50889647",
+      "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
+      "summary": "Cam Spencer scored 20 points with 11 assists and Taylor Hendricks added a career high 23 points off the bench as the Memphis Grizzlies continued their road prowess with a 122-100 victory over the Los Angeles Clippers on Saturday night.",
+      "published": "2026-12-27T06:13:33.000Z",
+      "updated": "2026-12-27T06:13:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910194",
+      "author": null,
+      "image": null,
+      "teams": [
+        "LA Clippers",
+        "Memphis Grizzlies"
+      ],
+      "matchup": "Memphis Grizzlies @ LA Clippers"
+    },
+    {
+      "id": "50888189",
+      "slug": "pistons-john-collins-exits-with-ankle-injury-adding-to-teams-injury-woes-50888189",
+      "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
+      "published": "2026-12-27T04:31:40.000Z",
+      "updated": "2026-12-27T04:31:40.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
+      "author": "Jamal Collier",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1227/r1764490_600x400_3-2.jpg",
+        "alt": "John Collins [600x400]",
+        "credit": "AP Photo/Talia Sprague"
+      },
+      "teams": [
+        "Detroit Pistons"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50888973",
+      "slug": "cooper-flagg-has-41-points-15-assists-as-mavericks-rally-past-suns-117-1-50888973",
+      "title": "Cooper Flagg has 41 points, 15 assists as Mavericks rally past Suns 117-109",
+      "summary": "Cooper Flagg had 41 points and 15 assists as the Dallas Mavericks rallied from a 14-point deficit late in the third quarter to beat the Phoenix Suns 117-109 on Saturday night.",
+      "published": "2026-12-27T04:15:47.000Z",
+      "updated": "2026-12-27T04:15:47.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910193",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Dallas Mavericks",
+        "Phoenix Suns"
+      ],
+      "matchup": "Phoenix Suns @ Dallas Mavericks"
+    },
+    {
+      "id": "50888837",
+      "slug": "joe-hits-key-3-pointer-finishes-with-season-best-28-points-as-pistons-to-50888837",
+      "title": "Joe hits key 3-pointer, finishes with season-best 28 points as Pistons top Bulls 115-106",
+      "summary": "Isaiah Joe hit a key 3-pointer and scored a season-best 28 points as the Detroit Pistons held off the Chicago Bulls for a 115-106 victory Saturday night.",
+      "published": "2026-12-27T03:52:32.000Z",
+      "updated": "2026-12-27T03:52:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910192",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Chicago Bulls",
+        "Detroit Pistons"
+      ],
+      "matchup": "Detroit Pistons @ Chicago Bulls"
+    },
+    {
+      "id": "50888467",
+      "slug": "desmond-bane-scores-29-anthony-black-has-18-to-lead-orlando-to-94-84-com-50888467",
+      "title": "Desmond Bane scores 29, Anthony Black has 18 to lead Orlando to 94-84 comeback win over Toronto",
+      "summary": "Desmond Bane had 29 points, and Anthony Black had 18 points with seven rebounds to spark Orlando to a 94-84 comeback win over Toronto on Saturday night.",
+      "published": "2026-12-27T02:55:32.000Z",
+      "updated": "2026-12-27T02:55:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910191",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Orlando Magic",
+        "Toronto Raptors"
+      ],
+      "matchup": "Toronto Raptors @ Orlando Magic"
+    },
+    {
+      "id": "50888194",
+      "slug": "julius-randle-scores-33-leads-nets-to-113-110-win-over-pelicans-50888194",
+      "title": "Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
+      "summary": "Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night.",
+      "published": "2026-12-27T02:07:32.000Z",
+      "updated": "2026-12-27T02:07:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910190",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Brooklyn Nets",
+        "New Orleans Pelicans"
+      ],
+      "matchup": "New Orleans Pelicans @ Brooklyn Nets"
+    },
+    {
+      "id": "50887889",
+      "slug": "pacers-beat-the-jazz-118-114-as-pascal-siakam-scores-20-50887889",
+      "title": "Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
+      "summary": "Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah's comeback attempt to slip past the Jazz 118-114 on Saturday.",
+      "published": "2026-12-27T01:10:32.000Z",
+      "updated": "2026-12-27T01:10:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910189",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Utah Jazz",
+        "Indiana Pacers"
+      ],
+      "matchup": "Indiana Pacers @ Utah Jazz"
+    },
+    {
+      "id": "50886862",
+      "slug": "pistons-cunningham-knee-to-miss-at-least-two-more-weeks-50886862",
+      "title": "Pistons' Cunningham (knee) to miss at least two more weeks",
+      "summary": "Pistons star Cade Cunningham will miss at least two more weeks while he recovers from right knee tendinopathy, the team announced Saturday.",
+      "published": "2026-12-27T00:28:33.000Z",
+      "updated": "2026-12-27T00:28:33.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks",
+      "author": "Jamal Collier",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0428/r1650278_600x400_3-2.jpg",
+        "alt": "Cade Cunningham [600x400]",
+        "credit": "Mike Watters-Imagn Images"
+      },
+      "teams": [
+        "Detroit Pistons"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50887073",
+      "slug": "naz-reid-scores-season-high-31-points-hits-late-go-ahead-basket-as-horne-50887073",
+      "title": "Naz Reid scores season-high 31 points, hits late go-ahead basket as Hornets edge Hawks 111-107",
+      "summary": "Naz Reid scored a season-high 31 points, including the go-ahead basket with 1:05 to play, and the Charlotte Hornets won for the seventh time in eight games with a 111-107 victory over the Atlanta Hawks on Saturday.",
+      "published": "2026-12-26T23:11:32.000Z",
+      "updated": "2026-12-26T23:11:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910188",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Atlanta Hawks",
+        "Charlotte Hornets"
+      ],
+      "matchup": "Charlotte Hornets @ Atlanta Hawks"
+    },
+    {
+      "id": "50885757",
+      "slug": "travel-weary-trent-held-scoreless-in-debut-with-blazers-50885757",
+      "title": "Travel-weary Trent held scoreless in debut with Blazers",
+      "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks.",
+      "published": "2026-12-26T22:18:25.000Z",
+      "updated": "2026-12-26T22:18:25.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2017/0802/r239027_600x400_3-2.jpg",
+        "alt": "Portland Trail Blazers logo [600x400]",
+        "credit": "Steve Dykes-USA TODAY Sports"
+      },
+      "teams": [
+        "Portland Trail Blazers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50886223",
+      "slug": "dybantsa-and-riley-lead-the-wizards-to-a-123-113-win-over-trail-blazers-50886223",
+      "title": "Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
+      "summary": "AJ Dybantsa scored 25 points, Will Riley and Alex Sarr added 24 apiece, and the Washington Wizards beat the Portland Trail Blazers 123-113 on Saturday.",
+      "published": "2026-12-26T20:43:33.000Z",
+      "updated": "2026-12-26T20:43:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910187",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Washington Wizards",
+        "Portland Trail Blazers"
+      ],
+      "matchup": "Portland Trail Blazers @ Washington Wizards"
+    },
     {
       "id": "50850095",
       "slug": "nba-christmas-games-reasons-for-hope-concern-for-10-contenders-50850095",
@@ -3286,237 +3502,6 @@
         "San Antonio Spurs"
       ],
       "matchup": "San Antonio Spurs @ Cleveland Cavaliers"
-    },
-    {
-      "id": "50795368",
-      "slug": "trail-blazers-damian-lillard-says-he-doesnt-have-blood-clot-50795368",
-      "title": "Trail Blazers' Damian Lillard says he doesn't have blood clot",
-      "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
-      "published": "2026-12-16T05:34:42.000Z",
-      "updated": "2026-12-16T05:34:42.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1216/r1760584_600x400_3-2.jpg",
-        "alt": "Damian Lillard [600x400]",
-        "credit": "Jaime Valdez-Imagn Images"
-      },
-      "teams": [
-        "Portland Trail Blazers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50791460",
-      "slug": "sources-nba-fitness-panel-reviewing-damian-lillard-over-possible-new-blo-50791460",
-      "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-      "summary": "Damian Lillard is under review by the NBA's Fitness to Play panel over the possibility of a new blood clot in his right calf, sources told ESPN.",
-      "published": "2026-12-16T03:42:05.000Z",
-      "updated": "2026-12-16T03:42:05.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
-      "author": "Shams Charania",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1120/r1748447_1296x729_16-9.jpg",
-        "alt": "Damian Lillard [1296x729]",
-        "credit": "Jeff Hanisch-Imagn Images"
-      },
-      "teams": [
-        "Portland Trail Blazers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50792077",
-      "slug": "sources-nikola-jokic-is-nuggets-only-untouchable-in-trade-talks-50792077",
-      "title": "Sources: Nikola Jokic is Nuggets' only untouchable in trade talks",
-      "summary": "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster.",
-      "published": "2026-12-15T21:37:32.000Z",
-      "updated": "2026-12-15T21:37:32.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
-      "author": "Anthony Slater",
-      "image": null,
-      "teams": [
-        "Denver Nuggets"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50790760",
-      "slug": "lakers-say-they-intend-to-hold-charter-communications-to-contract-50790760",
-      "title": "Lakers say they intend to hold Charter Communications to contract",
-      "summary": "The Lakers told Charter Communications that its plan \"to broadcast games and collect revenue from those broadcasts while stopping all payments amounts to theft.\"",
-      "published": "2026-12-15T20:08:59.000Z",
-      "updated": "2026-12-15T20:08:59.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
-      "author": "Ramona Shelburne",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
-        "alt": "Lakers logo  [1296x729]",
-        "credit": "Jevone Moore/Icon Sportswire via Getty Images"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50790557",
-      "slug": "sources-jazz-rookie-peterson-out-1-2-weeks-with-groin-injury-50790557",
-      "title": "Sources: Jazz rookie Peterson out 1-2 weeks with groin injury",
-      "summary": "Utah Jazz rookie guard Darryn Peterson is expected to miss one to two weeks due to a strained groin, sources told ESPN.",
-      "published": "2026-12-15T17:49:46.000Z",
-      "updated": "2026-12-15T17:49:46.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50790557/sources-jazz-rookie-peterson-1-2-weeks-groin-injury",
-      "author": "Tim MacMahon",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1019/r1732867_600x400_3-2.jpg",
-        "alt": "101926 Darryn Peterson [600x400]",
-        "credit": "Chris Gardner/ Getty Images"
-      },
-      "teams": [
-        "Utah Jazz"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50789313",
-      "slug": "run-it-back-u-s-vs-world-format-returning-for-2027-nba-all-star-game-50789313",
-      "title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
-      "summary": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday.",
-      "published": "2026-12-15T15:54:01.000Z",
-      "updated": "2026-12-15T15:54:01.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1215/r1760319_600x400_3-2.jpg",
-        "alt": "2027 NBA All Star Logo Phoenix [600x400]",
-        "credit": "Kate Frese/NBAE via Getty Images"
-      },
-      "teams": [],
-      "matchup": null
-    },
-    {
-      "id": "50789260",
-      "slug": "brunson-wins-ap-male-athlete-of-year-after-leading-knicks-to-1st-title-s-50789260",
-      "title": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
-      "summary": "Jalen Brunson became just the sixth NBA player to be voted the Associated Press Male Athlete of the Year after his outstanding play led the Knicks to their first championship since 1973.",
-      "published": "2026-12-15T15:18:02.000Z",
-      "updated": "2026-12-15T15:18:02.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1122/r1749349_600x400_3-2.jpg",
-        "alt": "Jalen Brunson [600x400]",
-        "credit": "David Berding/Getty Images"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50786859",
-      "slug": "cedric-cowards-44-point-breakout-game-fuels-grizzlies-impresses-warriors-50786859",
-      "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
-      "summary": "On the same night Warriors star Stephen Curry reached 40 points for the 79th time in his illustrious career, second-year Grizzlies guard Cedric Coward outdueled him with 44 points of his own in a 135-129 win.",
-      "published": "2026-12-15T13:41:56.000Z",
-      "updated": "2026-12-15T13:41:56.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors",
-      "author": "Anthony Slater",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1215/r1760211_600x400_3-2.jpg",
-        "alt": "Cedric Coward  [600x400]",
-        "credit": "Petre Thomas/Imagn Images"
-      },
-      "teams": [
-        "Memphis Grizzlies",
-        "Golden State Warriors"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50788614",
-      "slug": "baylor-scheierman-scores-25-celtics-roll-past-wizards-in-134-103-spoil-a-50788614",
-      "title": "Baylor Scheierman scores 25, Celtics roll past Wizards in 134-103, spoil AJ Dybantsa's return",
-      "summary": "Baylor Scheierman scored 25 points and had a career-high 14 rebounds, and the NBA Cup champion Boston Celtics won their sixth straight game, beating the Washington Wizards 134-103 on Monday night.",
-      "published": "2026-12-15T12:20:57.000Z",
-      "updated": "2026-12-15T12:20:57.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910107",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Boston Celtics",
-        "Washington Wizards"
-      ],
-      "matchup": "Washington Wizards @ Boston Celtics"
-    },
-    {
-      "id": "50786333",
-      "slug": "lamelo-ball-scores-29-in-return-from-ankle-sprain-as-timberwolves-edge-j-50786333",
-      "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-      "summary": "LaMelo Ball had 29 points and seven assists in his return after missing seven games with a left ankle sprain, leading the Minnesota Timberwolves to a 119-115 victory over the Utah Jazz on Monday night.",
-      "published": "2026-12-15T06:21:35.000Z",
-      "updated": "2026-12-15T06:21:35.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910113",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Utah Jazz",
-        "Minnesota Timberwolves"
-      ],
-      "matchup": "Minnesota Timberwolves @ Utah Jazz"
-    },
-    {
-      "id": "50785573",
-      "slug": "rockets-coach-ime-udoka-ejected-after-yelling-at-officials-50785573",
-      "title": "Rockets coach Ime Udoka ejected after yelling at officials",
-      "summary": "Houston coach Ime Udoka was ejected Monday in the second quarter of the club's loss to the New York Knicks.",
-      "published": "2026-12-15T06:19:26.000Z",
-      "updated": "2026-12-15T06:19:26.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50785573/rockets-coach-ime-udoka-ejected-yelling-officials",
-      "author": "Michael C. Wright",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1215/r1760183_600x400_3-2.jpg",
-        "alt": "261214 Udoka [600x400]",
-        "credit": "AP Photo/Karen Warren"
-      },
-      "teams": [
-        "Houston Rockets",
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50786748",
-      "slug": "ryan-rollins-p-j-washington-ejected-after-altercation-in-bucks-mavs-50786748",
-      "title": "Ryan Rollins, P.J. Washington ejected after altercation in Bucks-Mavs",
-      "summary": "Milwaukee guard Ryan Rollins and Dallas forward P.J. Washington were ejected after an altercation that started under the basket and spilled across the sideline.",
-      "published": "2026-12-15T06:10:47.000Z",
-      "updated": "2026-12-15T06:10:47.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50786748/rollins-washington-ejected-altercation-bucks-mavs",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1215/r1760210_600x400_3-2.jpg",
-        "alt": "Rollins [600x400]",
-        "credit": "Photo by Stacy Revere/Getty Images"
-      },
-      "teams": [
-        "Milwaukee Bucks",
-        "Dallas Mavericks"
-      ],
-      "matchup": null
     }
   ]
 }
