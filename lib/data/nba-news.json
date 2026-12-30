@@ -4,9 +4,473 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-29T18:27:19.963Z",
+  "generatedAt": "2026-12-30T22:42:39.927Z",
   "count": 180,
   "items": [
+    {
+      "id": "50923142",
+      "slug": "rockets-kevin-durant-fred-vanvleet-to-sit-out-wednesday-against-warriors-50923142",
+      "title": "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
+      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
+      "published": "2026-12-30T21:59:24.000Z",
+      "updated": "2026-12-30T21:59:24.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors",
+      "author": "Michael C. Wright",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1224/r1763853_1296x729_16-9.jpg",
+        "alt": "Kevin Durant [1296x729]",
+        "credit": "AP Photo/Chris Szagola"
+      },
+      "teams": [
+        "Houston Rockets"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50922635",
+      "slug": "76ers-rule-out-lebron-embiid-vs-suns-brown-no-longer-on-injury-report-50922635",
+      "title": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
+      "published": "2026-12-30T21:12:28.000Z",
+      "updated": "2026-12-30T21:12:28.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
+        "alt": "LeBron James #23 and Joel Embiid #21 of the Philadelphia 76ers confer against the Chicago Bulls during the first half at United Center on November 08, 2026 in Chicago, Illinois.",
+        "credit": "Michael Reaves/Getty Images"
+      },
+      "teams": [
+        "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50913007",
+      "slug": "nba-power-rankings-where-all-30-teams-stand-entering-2027-with-spurs-at-50913007",
+      "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+      "published": "2026-12-30T19:10:28.000Z",
+      "updated": "2026-12-30T19:10:28.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+      "author": "NBA Insiders",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/261230_nba_power_rankings_new_16x9_576x324.jpg",
+        "alt": "Jayson Tatum, Anthony Davis & Victor Wembanyama",
+        "credit": "ESPN"
+      },
+      "teams": [
+        "Atlanta Hawks",
+        "Boston Celtics",
+        "Miami Heat",
+        "Philadelphia 76ers",
+        "Detroit Pistons",
+        "Orlando Magic",
+        "New York Knicks",
+        "Cleveland Cavaliers",
+        "Toronto Raptors",
+        "Chicago Bulls",
+        "Indiana Pacers",
+        "Brooklyn Nets",
+        "Washington Wizards",
+        "Charlotte Hornets",
+        "Milwaukee Bucks",
+        "San Antonio Spurs",
+        "Los Angeles Lakers",
+        "Houston Rockets",
+        "Minnesota Timberwolves",
+        "Memphis Grizzlies",
+        "Dallas Mavericks",
+        "Portland Trail Blazers",
+        "Denver Nuggets",
+        "Oklahoma City Thunder",
+        "Golden State Warriors",
+        "Phoenix Suns",
+        "New Orleans Pelicans",
+        "Utah Jazz",
+        "LA Clippers",
+        "Sacramento Kings"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50920333",
+      "slug": "malik-beasley-sued-for-1-7-million-over-unpaid-debt-50920333",
+      "title": "Malik Beasley sued for $1.7 million over unpaid debt",
+      "summary": "Former NBA player Malik Beasley, who is awaiting sentencing next year after pleading guilty to wire fraud conspiracy, has been sued by a sports finance company over an unpaid debt.",
+      "published": "2026-12-30T18:27:44.000Z",
+      "updated": "2026-12-30T18:27:44.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
+      "author": "David Purdum",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/r1765637_1296x729_16-9.jpg",
+        "alt": "261209 malik beasley photo [1296x729]",
+        "credit": "AP Photo/Larry Neumeister"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50920834",
+      "slug": "sacramento-kings-offer-apology-for-misspelled-spongebob-squarepants-merc-50920834",
+      "title": "Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch",
+      "summary": "The Kings will issue correctly spelled merch of the giveaway to fans.",
+      "published": "2026-12-30T18:02:13.000Z",
+      "updated": "2026-12-30T18:02:13.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50920834/sacramento-kings-spongebob-squarepants-spongebo",
+      "author": "Kalan Hooks",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/r1765681_608x342_16-9.jpg",
+        "alt": "Kings [608x342]",
+        "credit": "Juan Ocampo/NBAE via Getty Images"
+      },
+      "teams": [
+        "Sacramento Kings"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50914629",
+      "slug": "feds-damon-jones-sought-to-replace-chauncey-billups-as-face-of-poker-sch-50914629",
+      "title": "Feds: Damon Jones sought to replace Chauncey Billups as 'face' of poker scheme",
+      "summary": "Damon Jones offered to replace Chauncey Billups as the celebrity \"face\" to lure wealthy players to rigged poker games, according to a federal sentencing memo.",
+      "published": "2026-12-30T17:36:42.000Z",
+      "updated": "2026-12-30T17:36:42.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
+      "author": "David Purdum",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1216/r1760564_600x400_3-2.jpg",
+        "alt": "Damon Jones [600x400]",
+        "credit": "AP Photo/Yuki Iwamura"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50918248",
+      "slug": "lebron-defers-to-sixers-front-office-touts-draymond-greens-value-to-cont-50918248",
+      "title": "LeBron defers to Sixers' front office, touts Draymond Green's value to contenders",
+      "summary": "LeBron James deferred to the 76ers' front office when asked about the possibility of Draymond Green joining Philadelphia if the Wizards waive him.",
+      "published": "2026-12-30T16:23:02.000Z",
+      "updated": "2026-12-30T16:23:02.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/r1765536_600x400_3-2.jpg",
+        "alt": "LeBron James [600x400]",
+        "credit": "Ed Szczepanski-Imagn Images"
+      },
+      "teams": [
+        "Philadelphia 76ers",
+        "Washington Wizards"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50028196",
+      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "published": "2026-12-30T15:18:48.000Z",
+      "updated": "2026-12-30T15:18:48.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "author": "ESPN staff",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0331/r1636636_608x342_16-9.jpg",
+        "alt": "Draymond [608x342] - Copy",
+        "credit": "Kevin Jairaj/Imagn Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50910184",
+      "slug": "2026-27-nba-season-biggest-storylines-award-predictions-projected-standi-50910184",
+      "title": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
+      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
+      "published": "2026-12-30T13:19:30.000Z",
+      "updated": "2026-12-30T13:19:30.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
+      "author": "NBA Insiders",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1229/r1765283_608x342_16-9.jpg",
+        "alt": "Wemby Celts [608x342]",
+        "credit": "Photo by Brian Babineau/NBAE via Getty Images"
+      },
+      "teams": [
+        "Atlanta Hawks",
+        "Boston Celtics",
+        "Philadelphia 76ers",
+        "Miami Heat",
+        "Detroit Pistons",
+        "Orlando Magic",
+        "New York Knicks",
+        "Cleveland Cavaliers",
+        "Indiana Pacers",
+        "Charlotte Hornets",
+        "Toronto Raptors",
+        "Chicago Bulls",
+        "Brooklyn Nets",
+        "Washington Wizards",
+        "Milwaukee Bucks",
+        "San Antonio Spurs",
+        "Los Angeles Lakers",
+        "Houston Rockets",
+        "Minnesota Timberwolves",
+        "Memphis Grizzlies",
+        "Dallas Mavericks",
+        "Denver Nuggets",
+        "Oklahoma City Thunder",
+        "Portland Trail Blazers",
+        "Phoenix Suns",
+        "Golden State Warriors",
+        "Utah Jazz",
+        "New Orleans Pelicans",
+        "LA Clippers",
+        "Sacramento Kings"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50918357",
+      "slug": "luka-doncic-returns-to-lineup-in-style-scores-40-as-lakers-knock-off-roc-50918357",
+      "title": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+      "summary": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
+      "published": "2026-12-30T13:00:49.000Z",
+      "updated": "2026-12-30T13:00:49.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+      "author": "Dave McMenamin",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/r1765537_3_600x400_3-2.jpg",
+        "alt": "Luka Doncic [600x400]",
+        "credit": "Jayne Kamin-Oncea-Imagn Images"
+      },
+      "teams": [
+        "Los Angeles Lakers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50917713",
+      "slug": "damian-lillard-scores-24-after-missing-time-due-to-calf-blood-clot-conce-50917713",
+      "title": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
+      "summary": "Damian Lillard scored 24 points in 26 minutes to lead the Trail Blazers to a 132-118 win over the Nets on Tuesday night after missing the last 14 games.",
+      "published": "2026-12-30T12:37:01.000Z",
+      "updated": "2026-12-30T12:37:01.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
+      "author": null,
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/r1765533_600x400_3-2.jpg",
+        "alt": "Damian Lillard [600x400]",
+        "credit": "Amanda Loman/AP"
+      },
+      "teams": [
+        "Portland Trail Blazers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50916901",
+      "slug": "cooper-flagg-hurts-arm-caps-39-point-triple-double-in-mavs-win-over-heat-50916901",
+      "title": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
+      "summary": "Cooper Flagg drew postgame raves from Heat coach Erik Spoelstra after using his injured right arm to set up a 3-pointer and complete a 39-point triple-double in the Mavericks' win.",
+      "published": "2026-12-30T12:31:10.000Z",
+      "updated": "2026-12-30T12:31:10.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
+      "author": "Tim MacMahon",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/r1765515_600x400_3-2.jpg",
+        "alt": "Cooper Flagg [600x400]",
+        "credit": "Stacy Revere/Getty Images"
+      },
+      "teams": [
+        "Dallas Mavericks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50916749",
+      "slug": "cooper-flagg-scores-39-in-2nd-triple-double-as-mavs-beat-heat-115-99-aft-50916749",
+      "title": "Cooper Flagg scores 39 in 2nd triple-double as Mavs beat Heat 115-99 after nearly losing big lead",
+      "summary": "Cooper Flagg scored 39 points in his second career triple-double, and the Dallas Mavericks hung on for a 115-99 victory over the Miami Heat on Tuesday night after losing most of a 26-point lead in the second half.",
+      "published": "2026-12-30T07:19:32.000Z",
+      "updated": "2026-12-30T07:19:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910214",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Dallas Mavericks",
+        "Miami Heat"
+      ],
+      "matchup": "Miami Heat @ Dallas Mavericks"
+    },
+    {
+      "id": "50917792",
+      "slug": "luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rocke-50917792",
+      "title": "Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113",
+      "summary": "Luka Doncic had 40 points and 10 assists in his dynamic return from a two-game injury absence, leading the Los Angeles Lakers to a 131-113 victory over the Houston Rockets on Tuesday night.",
+      "published": "2026-12-30T06:19:33.000Z",
+      "updated": "2026-12-30T06:19:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910219",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Los Angeles Lakers",
+        "Houston Rockets"
+      ],
+      "matchup": "Houston Rockets @ Los Angeles Lakers"
+    },
+    {
+      "id": "50917699",
+      "slug": "daimian-lillard-scores-24-points-in-return-as-trail-blazers-beat-nets-13-50917699",
+      "title": "Daimian Lillard scores 24 points in return as Trail Blazers beat Nets 132-118",
+      "summary": "Damian Lillard scored 24 points in 26 minutes to lead the Portland Trail Blazers to a 132-118 win over the Brooklyn Nets on Tuesday night after",
+      "published": "2026-12-30T06:02:41.000Z",
+      "updated": "2026-12-30T06:02:41.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910217",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Portland Trail Blazers",
+        "Brooklyn Nets"
+      ],
+      "matchup": "Brooklyn Nets @ Portland Trail Blazers"
+    },
+    {
+      "id": "50917434",
+      "slug": "lebron-james-triple-double-leads-the-76ers-past-the-kings-128-85-50917434",
+      "title": "LeBron James' triple-double leads the 76ers past the Kings 128-85",
+      "summary": "LeBron James had a triple-double in his final game as a 41-year-old and the Philadelphia 76ers rolled to a 128-85 victory over the struggling...",
+      "published": "2026-12-30T05:34:35.000Z",
+      "updated": "2026-12-30T05:34:35.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910218",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Sacramento Kings",
+        "Philadelphia 76ers"
+      ],
+      "matchup": "Philadelphia 76ers @ Sacramento Kings"
+    },
+    {
+      "id": "50917257",
+      "slug": "naz-reids-double-double-powers-streaking-hornets-past-magic-102-79-for-5-50917257",
+      "title": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory",
+      "summary": "Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.",
+      "published": "2026-12-30T05:10:33.000Z",
+      "updated": "2026-12-30T05:10:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910212",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Charlotte Hornets",
+        "Orlando Magic"
+      ],
+      "matchup": "Orlando Magic @ Charlotte Hornets"
+    },
+    {
+      "id": "47987750",
+      "slug": "which-nba-players-have-the-most-triple-doubles-of-all-time-47987750",
+      "title": "Which NBA players have the most triple-doubles of all time?",
+      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
+      "published": "2026-12-30T05:03:23.000Z",
+      "updated": "2026-12-30T05:03:23.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+      "author": "Keith Jenkins",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
+        "alt": "Russell Westbrook",
+        "credit": "Scott Audette/NBAE via Getty Images"
+      },
+      "teams": [],
+      "matchup": null
+    },
+    {
+      "id": "50916473",
+      "slug": "gilgeous-alexander-scores-40-as-thunder-beat-bucks-116-104-in-his-return-50916473",
+      "title": "Gilgeous-Alexander scores 40 as Thunder beat Bucks 116-104 in his return from injury",
+      "summary": "Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle and the Oklahoma City Thunder beat the Milwaukee Bucks 116-104 on Tuesday night.",
+      "published": "2026-12-30T03:47:32.000Z",
+      "updated": "2026-12-30T03:47:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910216",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Oklahoma City Thunder",
+        "Milwaukee Bucks"
+      ],
+      "matchup": "Milwaukee Bucks @ Oklahoma City Thunder"
+    },
+    {
+      "id": "50916445",
+      "slug": "wembanyama-returns-from-ankle-injury-to-lead-spurs-past-grizzlies-123-10-50916445",
+      "title": "Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104",
+      "summary": "Victor Wembanyama had 25 points, nine rebounds and seven blocks on Tuesday night as the San Antonio Spurs built a big first-half lead and coasted to their sixth straight victory with a 123-104 win over the Memphis Grizzlies.",
+      "published": "2026-12-30T03:42:41.000Z",
+      "updated": "2026-12-30T03:42:41.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910215",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Memphis Grizzlies",
+        "San Antonio Spurs"
+      ],
+      "matchup": "San Antonio Spurs @ Memphis Grizzlies"
+    },
+    {
+      "id": "50915951",
+      "slug": "kelly-oubre-jr-hits-game-winning-3-as-pacers-rally-past-clippers-120-118-50915951",
+      "title": "Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118",
+      "summary": "Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles Clippers 120-118 on Tuesday night.",
+      "published": "2026-12-30T02:59:32.000Z",
+      "updated": "2026-12-30T02:59:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910213",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Indiana Pacers",
+        "LA Clippers"
+      ],
+      "matchup": "LA Clippers @ Indiana Pacers"
+    },
+    {
+      "id": "50915907",
+      "slug": "nickeil-alexander-walker-helps-hawks-to-112-111-win-over-bulls-with-17-p-50915907",
+      "title": "Nickeil Alexander-Walker helps Hawks to 112-111 win over Bulls with 17-point fourth quarter",
+      "summary": "Nickeil Alexander-Walker scored 28 points, Dyson Daniels had 18 points and 15 rebounds, and the Atlanta Hawks beat the visiting Chicago Bulls 112-111 on Tuesday night.",
+      "published": "2026-12-30T02:50:33.000Z",
+      "updated": "2026-12-30T02:50:33.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910211",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Atlanta Hawks",
+        "Chicago Bulls"
+      ],
+      "matchup": "Chicago Bulls @ Atlanta Hawks"
+    },
     {
       "id": "50911182",
       "slug": "blazers-damian-lillard-to-return-after-missing-time-due-to-blood-clot-co-50911182",
@@ -240,24 +704,6 @@
       "teams": [
         "Golden State Warriors"
       ],
-      "matchup": null
-    },
-    {
-      "id": "50028196",
-      "slug": "nba-buzz-latest-on-trades-news-roster-moves-and-intel-for-the-2026-27-se-50028196",
-      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-      "published": "2026-12-28T19:33:03.000Z",
-      "updated": "2026-12-28T19:33:03.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "author": "ESPN staff",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1015/r1731334_608x342_16-9.jpg",
-        "alt": "Karl-Anthony Towns [608x342]",
-        "credit": "Kyle Ross-Imagn Images"
-      },
-      "teams": [],
       "matchup": null
     },
     {
@@ -909,24 +1355,6 @@
         "Denver Nuggets"
       ],
       "matchup": "Denver Nuggets @ Golden State Warriors"
-    },
-    {
-      "id": "47987750",
-      "slug": "which-nba-players-have-the-most-triple-doubles-of-all-time-47987750",
-      "title": "Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "published": "2026-12-26T06:09:04.000Z",
-      "updated": "2026-12-26T06:09:04.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
-      "author": "Keith Jenkins",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/0220/r1617781_608x342_16-9.jpg",
-        "alt": "Russell Westbrook",
-        "credit": "Scott Audette/NBAE via Getty Images"
-      },
-      "teams": [],
-      "matchup": null
     },
     {
       "id": "50881903",
@@ -3112,361 +3540,6 @@
         "Oklahoma City Thunder"
       ],
       "matchup": null
-    },
-    {
-      "id": "50825914",
-      "slug": "naz-reid-26-games-into-hornets-tenure-wants-to-stay-in-charlotte-50825914",
-      "title": "Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte",
-      "summary": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte.",
-      "published": "2026-12-19T13:06:03.000Z",
-      "updated": "2026-12-19T13:06:03.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1219/r1761893_1296x729_16-9.jpg",
-        "alt": "261202 naz reid photo [1296x729]",
-        "credit": "Bob DeChiara/Imagn Images"
-      },
-      "teams": [
-        "Charlotte Hornets"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50823672",
-      "slug": "doncic-reaves-combine-for-77-points-again-in-lakers-131-116-win-over-tim-50823672",
-      "title": "Doncic, Reaves combine for 77 points again in Lakers' 131-116 win over Timberwolves",
-      "summary": "Luka Doncic had 42 points, Austin Reaves added 35 — again — and the Los Angeles Lakers held off the Minnesota Timberwolves for the second straight game, 131-116 on Friday night.",
-      "published": "2026-12-19T04:02:32.000Z",
-      "updated": "2026-12-19T04:02:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910142",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Minnesota Timberwolves",
-        "Los Angeles Lakers"
-      ],
-      "matchup": "Los Angeles Lakers @ Minnesota Timberwolves"
-    },
-    {
-      "id": "50823861",
-      "slug": "achiuwa-sabonis-double-doubles-power-the-kings-to-a-123-112-win-over-the-50823861",
-      "title": "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans",
-      "summary": "Domantas Sabonis had 22 point and 18 rebounds, and Precious Achiuwa added 21 points and 11 boards as the Sacramento Kings beat the New Orleans Pelicans 123-112 on Friday night.",
-      "published": "2026-12-19T04:00:33.000Z",
-      "updated": "2026-12-19T04:00:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910143",
-      "author": null,
-      "image": null,
-      "teams": [
-        "New Orleans Pelicans",
-        "Sacramento Kings"
-      ],
-      "matchup": "Sacramento Kings @ New Orleans Pelicans"
-    },
-    {
-      "id": "50823850",
-      "slug": "powells-24-points-helps-bulls-hold-off-wembanyama-harper-for-111-107-vic-50823850",
-      "title": "Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak",
-      "summary": "Norman Powell scored 24 points including Chicago's final six as the Bulls held on to beat San Antonio 111-107 on Friday and snap the Spurs' six-game win streak.",
-      "published": "2026-12-19T03:59:33.000Z",
-      "updated": "2026-12-19T03:59:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910144",
-      "author": null,
-      "image": null,
-      "teams": [
-        "San Antonio Spurs",
-        "Chicago Bulls"
-      ],
-      "matchup": "Chicago Bulls @ San Antonio Spurs"
-    },
-    {
-      "id": "50823743",
-      "slug": "pistons-snap-3-game-skid-with-118-109-win-over-cavaliers-50823743",
-      "title": "Pistons snap 3-game skid with 118-109 win over Cavaliers",
-      "summary": "Ausar Thompson had 18 points and 13 rebounds and the Detroit Pistons beat the Cleveland Cavaliers 118-109 Friday night.",
-      "published": "2026-12-19T03:53:45.000Z",
-      "updated": "2026-12-19T03:53:45.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910138",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Detroit Pistons",
-        "Cleveland Cavaliers"
-      ],
-      "matchup": "Cleveland Cavaliers @ Detroit Pistons"
-    },
-    {
-      "id": "50823651",
-      "slug": "devin-booker-scores-34-as-the-suns-beat-short-handed-bucks-119-113-for-t-50823651",
-      "title": "Devin Booker scores 34 as the Suns beat short-handed Bucks 119-113 for third straight win",
-      "summary": "Devin Booker scored 34 points and the Phoenix Suns overcame Dillon Brooks’ early exit to beat the short-handed Milwaukee Bucks 119-113 on Friday night and earn their third consecutive win.",
-      "published": "2026-12-19T03:41:34.000Z",
-      "updated": "2026-12-19T03:41:34.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910141",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Milwaukee Bucks",
-        "Phoenix Suns"
-      ],
-      "matchup": "Phoenix Suns @ Milwaukee Bucks"
-    },
-    {
-      "id": "50823649",
-      "slug": "sengun-has-25-points-seven-assists-as-rockets-rout-grizzlies-131-104-50823649",
-      "title": "Sengun has 25 points, seven assists as Rockets rout Grizzlies 131-104",
-      "summary": "Alperen Sengun had 25 points and seven assists, Marcus Smart added 22 points and the Houston Rockets dominated Memphis from the start for a 131-104 victory over the Grizzlies on Friday night.",
-      "published": "2026-12-19T03:41:33.000Z",
-      "updated": "2026-12-19T03:41:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910140",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Memphis Grizzlies",
-        "Houston Rockets"
-      ],
-      "matchup": "Houston Rockets @ Memphis Grizzlies"
-    },
-    {
-      "id": "50823626",
-      "slug": "antetokounmpo-scores-30-heat-ease-past-banged-up-clippers-117-106-50823626",
-      "title": "Antetokounmpo scores 30, Heat ease past banged-up Clippers 117-106",
-      "summary": "Giannis Antetokounmpo scored 30 points and grabbed 14 rebounds, Bam Adebayo added 18 points and 10 rebounds, and the Miami Heat erased an early double-digit deficit to beat the Los Angeles Clippers 117-106 on Friday night.",
-      "published": "2026-12-19T03:37:45.000Z",
-      "updated": "2026-12-19T03:37:45.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910134",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Miami Heat",
-        "LA Clippers"
-      ],
-      "matchup": "LA Clippers @ Miami Heat"
-    },
-    {
-      "id": "50823516",
-      "slug": "jalen-suggs-scores-a-career-high-45-as-the-magic-beat-the-nets-101-97-50823516",
-      "title": "Jalen Suggs scores a career-high 45 as the Magic beat the Nets 101-97",
-      "summary": "Jalen Suggs scored a career-high 45 points including the go-ahead basket with 50 seconds to play and four free throws in the final 30 seconds, and the Orlando Magic held on for a 101-97 win over the Brooklyn Nets on Friday night.",
-      "published": "2026-12-19T03:30:33.000Z",
-      "updated": "2026-12-19T03:30:33.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910137",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Brooklyn Nets",
-        "Orlando Magic"
-      ],
-      "matchup": "Orlando Magic @ Brooklyn Nets"
-    },
-    {
-      "id": "50823398",
-      "slug": "tatum-scores-35-celtics-hit-season-high-28-3-pointers-in-144-129-rout-of-50823398",
-      "title": "Tatum scores 35, Celtics hit season-high 28 3-pointers in 144-129 rout of Jazz",
-      "summary": "Jayson Tatum had 35 points and 11 assists, the Celtics connected on a season-high 28 3-pointers and Boston increased its season-high win streak to eight games with a 144-129 win over the Utah Jazz on Friday night.",
-      "published": "2026-12-19T03:11:32.000Z",
-      "updated": "2026-12-19T03:11:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910136",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Boston Celtics",
-        "Utah Jazz"
-      ],
-      "matchup": "Utah Jazz @ Boston Celtics"
-    },
-    {
-      "id": "50823328",
-      "slug": "quickley-scores-season-high-30-points-as-raptors-snap-3-game-skid-beat-w-50823328",
-      "title": "Quickley scores season-high 30 points as Raptors snap 3-game skid, beat Warriors 115-112",
-      "summary": "RJ Barrett scored the go-ahead basket with 51 seconds remaining in the fourth quarter, Immanuel Quickley had a season-high 30 points and the Toronto Raptors snapped a three-game losing streak by beating the Golden State Warriors 115-112 on Friday...",
-      "published": "2026-12-19T03:04:32.000Z",
-      "updated": "2026-12-19T03:04:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910139",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Toronto Raptors",
-        "Golden State Warriors"
-      ],
-      "matchup": "Golden State Warriors @ Toronto Raptors"
-    },
-    {
-      "id": "50823205",
-      "slug": "brunson-misfires-at-the-line-and-the-wizards-hold-on-for-a-108-105-win-o-50823205",
-      "title": "Brunson misfires at the line and the Wizards hold on for a 108-105 win over the Knicks",
-      "summary": "Jalen Brunson missed a pair of free throws with 9.5 seconds remaining, and the Washington Wizards held on for a 108-105 victory over the New York Knicks on Friday night.",
-      "published": "2026-12-19T02:43:35.000Z",
-      "updated": "2026-12-19T02:43:35.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910135",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Washington Wizards",
-        "New York Knicks"
-      ],
-      "matchup": "New York Knicks @ Washington Wizards"
-    },
-    {
-      "id": "50823059",
-      "slug": "hornets-hit-23-3-pointers-to-beat-thunder-121-109-for-4th-straight-win-50823059",
-      "title": "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win",
-      "summary": "Grayson Allen scored 28 points, Ryan Kalbrenner had 16 points and 13 rebounds off the bench and the Charlotte Hornets made a season-high 23 3-pointers to beat the Oklahoma City Thunder 121-109 on Friday night for their fourth straight win.",
-      "published": "2026-12-19T02:27:34.000Z",
-      "updated": "2026-12-19T02:27:34.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910133",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Charlotte Hornets",
-        "Oklahoma City Thunder"
-      ],
-      "matchup": "Oklahoma City Thunder @ Charlotte Hornets"
-    },
-    {
-      "id": "50820283",
-      "slug": "sources-pacers-tyrese-haliburton-to-miss-extended-time-with-hamstring-st-50820283",
-      "title": "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain",
-      "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-      "published": "2026-12-18T20:16:55.000Z",
-      "updated": "2026-12-18T20:16:55.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-      "author": "Jamal Collier",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1217/r1760994_600x400_3-2.jpg",
-        "alt": "Tyrese Haliburton [600x400]",
-        "credit": "Photo by Adam Pantozzi/NBAE via Getty Images"
-      },
-      "teams": [
-        "Indiana Pacers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50810263",
-      "slug": "why-luka-doncics-dominance-is-historic-but-dangerous-50810263",
-      "title": "Why Luka Doncic's dominance is historic -- but dangerous",
-      "summary": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?",
-      "published": "2026-12-18T11:56:33.000Z",
-      "updated": "2026-12-18T11:56:33.000Z",
-      "kind": "Story",
-      "url": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
-      "author": "Dave McMenamin",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1217/r1761247_576x324_16-9.jpg",
-        "alt": "Luka -- McMenamin lede [576x324]",
-        "credit": "David Berding/Getty Images"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50814303",
-      "slug": "nuggets-david-adelman-feels-sting-of-trading-away-friend-aaron-gordon-50814303",
-      "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
-      "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
-      "published": "2026-12-18T11:51:30.000Z",
-      "updated": "2026-12-18T11:51:30.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1218/r1761412_2_600x400_3-2.jpg",
-        "alt": "David Adelman, Aaron Gordon [600x400]",
-        "credit": "Christopher Hanewinckel-Imagn Images"
-      },
-      "teams": [
-        "Denver Nuggets"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50816045",
-      "slug": "joel-embiid-shines-with-30-declares-im-not-getting-traded-after-sixers-w-50816045",
-      "title": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
-      "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
-      "published": "2026-12-18T11:20:19.000Z",
-      "updated": "2026-12-18T11:20:19.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
-      "author": "Kris Rhim",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1218/r1761499_600x400_3-2.jpg",
-        "alt": "Joel Embiid [600x400]",
-        "credit": "Photo by Emilee Chinn/Getty Images"
-      },
-      "teams": [
-        "Philadelphia 76ers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50815653",
-      "slug": "alexander-walker-scores-32-hawks-rally-to-beat-nuggets-122-115-50815653",
-      "title": "Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
-      "summary": "Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 on Thursday night.",
-      "published": "2026-12-18T04:53:32.000Z",
-      "updated": "2026-12-18T04:53:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910132",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Denver Nuggets",
-        "Atlanta Hawks"
-      ],
-      "matchup": "Atlanta Hawks @ Denver Nuggets"
-    },
-    {
-      "id": "50815466",
-      "slug": "kelly-oubre-jr-scores-33-as-haliburton-leaves-early-and-pacers-rout-shor-50815466",
-      "title": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
-      "summary": "Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
-      "published": "2026-12-18T04:31:52.000Z",
-      "updated": "2026-12-18T04:31:52.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910120",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Indiana Pacers",
-        "Golden State Warriors"
-      ],
-      "matchup": "Golden State Warriors @ Indiana Pacers"
-    },
-    {
-      "id": "50814737",
-      "slug": "trail-blazers-beat-the-pacers-108-100-to-end-a-4-game-losing-streak-50814737",
-      "title": "Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
-      "summary": "Ja Morant had 21 points and 13 assists, Deni Avdija added 22 points and 10 rebounds and the Portland Trail Blazers beat the Indiana Pacers 108-100 on Thursday night to end a four-game losing streak.",
-      "published": "2026-12-18T02:55:32.000Z",
-      "updated": "2026-12-18T02:55:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910130",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Indiana Pacers",
-        "Portland Trail Blazers"
-      ],
-      "matchup": "Portland Trail Blazers @ Indiana Pacers"
     }
   ]
 }
