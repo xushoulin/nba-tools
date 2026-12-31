@@ -4,404 +4,9 @@
     "url": "https://www.espn.com/nba/scoreboard",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
   },
-  "generatedAt": "2026-12-30T22:42:40.488Z",
-  "count": 167,
+  "generatedAt": "2026-12-31T18:20:57.456Z",
+  "count": 161,
   "days": [
-    {
-      "key": "2026-12-23",
-      "games": [
-        {
-          "id": "401910172",
-          "tipoff": "2026-12-24T00:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "ATL",
-            "key": "atl",
-            "slug": "atl",
-            "name": "Atlanta Hawks",
-            "shortName": "Hawks",
-            "score": 129,
-            "winner": true
-          },
-          "away": {
-            "espnAbbr": "DET",
-            "key": "det",
-            "slug": "det",
-            "name": "Detroit Pistons",
-            "shortName": "Pistons",
-            "score": 102,
-            "winner": false
-          },
-          "venue": "State Farm Arena",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910173",
-          "tipoff": "2026-12-24T00:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "ORL",
-            "key": "orl",
-            "slug": "orl",
-            "name": "Orlando Magic",
-            "shortName": "Magic",
-            "score": 114,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "CHA",
-            "key": "cha",
-            "slug": "cha",
-            "name": "Charlotte Hornets",
-            "shortName": "Hornets",
-            "score": 129,
-            "winner": true
-          },
-          "venue": "Kia Center",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910174",
-          "tipoff": "2026-12-24T00:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "WSH",
-            "key": "was",
-            "slug": "was",
-            "name": "Washington Wizards",
-            "shortName": "Wizards",
-            "score": 112,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "CLE",
-            "key": "cle",
-            "slug": "cle",
-            "name": "Cleveland Cavaliers",
-            "shortName": "Cavaliers",
-            "score": 125,
-            "winner": true
-          },
-          "venue": "Capital One Arena",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910175",
-          "tipoff": "2026-12-24T00:30Z",
-          "state": "post",
-          "statusDetail": "Final/OT",
-          "home": {
-            "espnAbbr": "BOS",
-            "key": "bos",
-            "slug": "bos",
-            "name": "Boston Celtics",
-            "shortName": "Celtics",
-            "score": 107,
-            "winner": true
-          },
-          "away": {
-            "espnAbbr": "POR",
-            "key": "por",
-            "slug": "por",
-            "name": "Portland Trail Blazers",
-            "shortName": "Trail Blazers",
-            "score": 104,
-            "winner": false
-          },
-          "venue": "TD Garden",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910176",
-          "tipoff": "2026-12-24T00:30Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "BKN",
-            "key": "bkn",
-            "slug": "bkn",
-            "name": "Brooklyn Nets",
-            "shortName": "Nets",
-            "score": 90,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "SA",
-            "key": "sas",
-            "slug": "sas",
-            "name": "San Antonio Spurs",
-            "shortName": "Spurs",
-            "score": 94,
-            "winner": true
-          },
-          "venue": "Barclays Center",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910177",
-          "tipoff": "2026-12-24T00:30Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "MIA",
-            "key": "mia",
-            "slug": "mia",
-            "name": "Miami Heat",
-            "shortName": "Heat",
-            "score": 110,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "CHI",
-            "key": "chi",
-            "slug": "chi",
-            "name": "Chicago Bulls",
-            "shortName": "Bulls",
-            "score": 143,
-            "winner": true
-          },
-          "venue": "Kaseya Center",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910178",
-          "tipoff": "2026-12-24T00:30Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "NY",
-            "key": "nyk",
-            "slug": "nyk",
-            "name": "New York Knicks",
-            "shortName": "Knicks",
-            "score": 114,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "UTAH",
-            "key": "uta",
-            "slug": "uta",
-            "name": "Utah Jazz",
-            "shortName": "Jazz",
-            "score": 127,
-            "winner": true
-          },
-          "venue": "Madison Square Garden",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910179",
-          "tipoff": "2026-12-24T00:30Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "PHI",
-            "key": "phi",
-            "slug": "phi",
-            "name": "Philadelphia 76ers",
-            "shortName": "76ers",
-            "score": 97,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "HOU",
-            "key": "hou",
-            "slug": "hou",
-            "name": "Houston Rockets",
-            "shortName": "Rockets",
-            "score": 124,
-            "winner": true
-          },
-          "venue": "Xfinity Mobile Arena",
-          "broadcast": "Prime Video"
-        },
-        {
-          "id": "401910180",
-          "tipoff": "2026-12-24T01:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "MEM",
-            "key": "mem",
-            "slug": "mem",
-            "name": "Memphis Grizzlies",
-            "shortName": "Grizzlies",
-            "score": 141,
-            "winner": true
-          },
-          "away": {
-            "espnAbbr": "TOR",
-            "key": "tor",
-            "slug": "tor",
-            "name": "Toronto Raptors",
-            "shortName": "Raptors",
-            "score": 104,
-            "winner": false
-          },
-          "venue": "FedExForum",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910181",
-          "tipoff": "2026-12-24T01:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "MIL",
-            "key": "mil",
-            "slug": "mil",
-            "name": "Milwaukee Bucks",
-            "shortName": "Bucks",
-            "score": 96,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "MIN",
-            "key": "min",
-            "slug": "min",
-            "name": "Minnesota Timberwolves",
-            "shortName": "Timberwolves",
-            "score": 104,
-            "winner": true
-          },
-          "venue": "Fiserv Forum",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910182",
-          "tipoff": "2026-12-24T01:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "NO",
-            "key": "nop",
-            "slug": "nop",
-            "name": "New Orleans Pelicans",
-            "shortName": "Pelicans",
-            "score": 98,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "OKC",
-            "key": "okc",
-            "slug": "okc",
-            "name": "Oklahoma City Thunder",
-            "shortName": "Thunder",
-            "score": 108,
-            "winner": true
-          },
-          "venue": "Smoothie King Center",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910183",
-          "tipoff": "2026-12-24T02:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "PHX",
-            "key": "phx",
-            "slug": "phx",
-            "name": "Phoenix Suns",
-            "shortName": "Suns",
-            "score": 82,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "IND",
-            "key": "ind",
-            "slug": "ind",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": 111,
-            "winner": true
-          },
-          "venue": "Mortgage Matchup Center",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910184",
-          "tipoff": "2026-12-24T03:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "LAL",
-            "key": "lal",
-            "slug": "lal",
-            "name": "Los Angeles Lakers",
-            "shortName": "Lakers",
-            "score": 110,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "DEN",
-            "key": "den",
-            "slug": "den",
-            "name": "Denver Nuggets",
-            "shortName": "Nuggets",
-            "score": 132,
-            "winner": true
-          },
-          "venue": "crypto.com Arena",
-          "broadcast": "Prime Video"
-        },
-        {
-          "id": "401910185",
-          "tipoff": "2026-12-24T03:00Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "SAC",
-            "key": "sac",
-            "slug": "sac",
-            "name": "Sacramento Kings",
-            "shortName": "Kings",
-            "score": 111,
-            "winner": false
-          },
-          "away": {
-            "espnAbbr": "DAL",
-            "key": "dal",
-            "slug": "dal",
-            "name": "Dallas Mavericks",
-            "shortName": "Mavericks",
-            "score": 117,
-            "winner": true
-          },
-          "venue": "Golden 1 Center",
-          "broadcast": "NBA League Pass"
-        },
-        {
-          "id": "401910186",
-          "tipoff": "2026-12-24T03:30Z",
-          "state": "post",
-          "statusDetail": "Final",
-          "home": {
-            "espnAbbr": "LAC",
-            "key": "lac",
-            "slug": "lac",
-            "name": "LA Clippers",
-            "shortName": "Clippers",
-            "score": 114,
-            "winner": true
-          },
-          "away": {
-            "espnAbbr": "GS",
-            "key": "gsw",
-            "slug": "gsw",
-            "name": "Golden State Warriors",
-            "shortName": "Warriors",
-            "score": 109,
-            "winner": false
-          },
-          "venue": "Intuit Dome",
-          "broadcast": "NBA League Pass"
-        }
-      ]
-    },
     {
       "key": "2026-12-24",
       "games": []
@@ -1425,16 +1030,16 @@
         {
           "id": "401910220",
           "tipoff": "2026-12-31T00:00Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "DET",
             "key": "det",
             "slug": "det",
             "name": "Detroit Pistons",
             "shortName": "Pistons",
-            "score": null,
-            "winner": false
+            "score": 115,
+            "winner": true
           },
           "away": {
             "espnAbbr": "NO",
@@ -1442,7 +1047,7 @@
             "slug": "nop",
             "name": "New Orleans Pelicans",
             "shortName": "Pelicans",
-            "score": null,
+            "score": 97,
             "winner": false
           },
           "venue": "Little Caesars Arena",
@@ -1451,16 +1056,16 @@
         {
           "id": "401910221",
           "tipoff": "2026-12-31T00:30Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "TOR",
             "key": "tor",
             "slug": "tor",
             "name": "Toronto Raptors",
             "shortName": "Raptors",
-            "score": null,
-            "winner": false
+            "score": 113,
+            "winner": true
           },
           "away": {
             "espnAbbr": "WSH",
@@ -1468,7 +1073,7 @@
             "slug": "was",
             "name": "Washington Wizards",
             "shortName": "Wizards",
-            "score": null,
+            "score": 100,
             "winner": false
           },
           "venue": "Scotiabank Arena",
@@ -1477,15 +1082,15 @@
         {
           "id": "401910222",
           "tipoff": "2026-12-31T01:00Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "CHI",
             "key": "chi",
             "slug": "chi",
             "name": "Chicago Bulls",
             "shortName": "Bulls",
-            "score": null,
+            "score": 100,
             "winner": false
           },
           "away": {
@@ -1494,8 +1099,8 @@
             "slug": "bos",
             "name": "Boston Celtics",
             "shortName": "Celtics",
-            "score": null,
-            "winner": false
+            "score": 115,
+            "winner": true
           },
           "venue": "United Center",
           "broadcast": "NBA League Pass"
@@ -1503,16 +1108,16 @@
         {
           "id": "401910223",
           "tipoff": "2026-12-31T02:00Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "PHX",
             "key": "phx",
             "slug": "phx",
             "name": "Phoenix Suns",
             "shortName": "Suns",
-            "score": null,
-            "winner": false
+            "score": 123,
+            "winner": true
           },
           "away": {
             "espnAbbr": "PHI",
@@ -1520,7 +1125,7 @@
             "slug": "phi",
             "name": "Philadelphia 76ers",
             "shortName": "76ers",
-            "score": null,
+            "score": 117,
             "winner": false
           },
           "venue": "Mortgage Matchup Center",
@@ -1529,15 +1134,15 @@
         {
           "id": "401910224",
           "tipoff": "2026-12-31T02:00Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "UTAH",
             "key": "uta",
             "slug": "uta",
             "name": "Utah Jazz",
             "shortName": "Jazz",
-            "score": null,
+            "score": 111,
             "winner": false
           },
           "away": {
@@ -1546,8 +1151,8 @@
             "slug": "nyk",
             "name": "New York Knicks",
             "shortName": "Knicks",
-            "score": null,
-            "winner": false
+            "score": 115,
+            "winner": true
           },
           "venue": "Delta Center",
           "broadcast": "NBA League Pass"
@@ -1555,16 +1160,16 @@
         {
           "id": "401910225",
           "tipoff": "2026-12-31T03:00Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "post",
+          "statusDetail": "Final",
           "home": {
             "espnAbbr": "GS",
             "key": "gsw",
             "slug": "gsw",
             "name": "Golden State Warriors",
             "shortName": "Warriors",
-            "score": null,
-            "winner": false
+            "score": 106,
+            "winner": true
           },
           "away": {
             "espnAbbr": "HOU",
@@ -1572,7 +1177,7 @@
             "slug": "hou",
             "name": "Houston Rockets",
             "shortName": "Rockets",
-            "score": null,
+            "score": 105,
             "winner": false
           },
           "venue": "Chase Center",
@@ -1586,15 +1191,15 @@
         {
           "id": "401910226",
           "tipoff": "2026-12-31T18:00Z",
-          "state": "pre",
-          "statusDetail": "Scheduled",
+          "state": "in",
+          "statusDetail": "Q1 6:34",
           "home": {
             "espnAbbr": "CHA",
             "key": "cha",
             "slug": "cha",
             "name": "Charlotte Hornets",
             "shortName": "Hornets",
-            "score": null,
+            "score": 8,
             "winner": false
           },
           "away": {
@@ -1603,7 +1208,7 @@
             "slug": "sas",
             "name": "San Antonio Spurs",
             "shortName": "Spurs",
-            "score": null,
+            "score": 11,
             "winner": false
           },
           "venue": "Spectrum Center",
@@ -4455,6 +4060,245 @@
           },
           "venue": "Moda Center",
           "broadcast": "KUNP 16"
+        }
+      ]
+    },
+    {
+      "key": "2027-01-14",
+      "games": [
+        {
+          "id": "401910334",
+          "tipoff": "2027-01-14T19:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "SA",
+            "key": "sas",
+            "slug": "sas",
+            "name": "San Antonio Spurs",
+            "shortName": "Spurs",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "NO",
+            "key": "nop",
+            "slug": "nop",
+            "name": "New Orleans Pelicans",
+            "shortName": "Pelicans",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Accor Arena",
+          "broadcast": "Prime Video"
+        },
+        {
+          "id": "401910335",
+          "tipoff": "2027-01-15T00:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "DET",
+            "key": "det",
+            "slug": "det",
+            "name": "Detroit Pistons",
+            "shortName": "Pistons",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "DAL",
+            "key": "dal",
+            "slug": "dal",
+            "name": "Dallas Mavericks",
+            "shortName": "Mavericks",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Little Caesars Arena",
+          "broadcast": "KFAA-TV"
+        },
+        {
+          "id": "401910336",
+          "tipoff": "2027-01-15T00:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "PHI",
+            "key": "phi",
+            "slug": "phi",
+            "name": "Philadelphia 76ers",
+            "shortName": "76ers",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "BKN",
+            "key": "bkn",
+            "slug": "bkn",
+            "name": "Brooklyn Nets",
+            "shortName": "Nets",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Xfinity Mobile Arena",
+          "broadcast": "DAZN (YES)"
+        },
+        {
+          "id": "401910337",
+          "tipoff": "2027-01-15T00:30Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "NY",
+            "key": "nyk",
+            "slug": "nyk",
+            "name": "New York Knicks",
+            "shortName": "Knicks",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "MIA",
+            "key": "mia",
+            "slug": "mia",
+            "name": "Miami Heat",
+            "shortName": "Heat",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Madison Square Garden",
+          "broadcast": "NBA TV"
+        },
+        {
+          "id": "401910338",
+          "tipoff": "2027-01-15T01:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "CHI",
+            "key": "chi",
+            "slug": "chi",
+            "name": "Chicago Bulls",
+            "shortName": "Bulls",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "MIN",
+            "key": "min",
+            "slug": "min",
+            "name": "Minnesota Timberwolves",
+            "shortName": "Timberwolves",
+            "score": null,
+            "winner": false
+          },
+          "venue": "United Center",
+          "broadcast": null
+        },
+        {
+          "id": "401910339",
+          "tipoff": "2027-01-15T02:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "DEN",
+            "key": "den",
+            "slug": "den",
+            "name": "Denver Nuggets",
+            "shortName": "Nuggets",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "MEM",
+            "key": "mem",
+            "slug": "mem",
+            "name": "Memphis Grizzlies",
+            "shortName": "Grizzlies",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Ball Arena",
+          "broadcast": "DAZN MEM"
+        },
+        {
+          "id": "401910340",
+          "tipoff": "2027-01-15T02:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "UTAH",
+            "key": "uta",
+            "slug": "uta",
+            "name": "Utah Jazz",
+            "shortName": "Jazz",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "CHA",
+            "key": "cha",
+            "slug": "cha",
+            "name": "Charlotte Hornets",
+            "shortName": "Hornets",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Delta Center",
+          "broadcast": "KJZZ-TV"
+        },
+        {
+          "id": "401910341",
+          "tipoff": "2027-01-15T03:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "LAL",
+            "key": "lal",
+            "slug": "lal",
+            "name": "Los Angeles Lakers",
+            "shortName": "Lakers",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "ORL",
+            "key": "orl",
+            "slug": "orl",
+            "name": "Orlando Magic",
+            "shortName": "Magic",
+            "score": null,
+            "winner": false
+          },
+          "venue": "crypto.com Arena",
+          "broadcast": "NBA TV"
+        },
+        {
+          "id": "401910342",
+          "tipoff": "2027-01-15T03:00Z",
+          "state": "pre",
+          "statusDetail": "Scheduled",
+          "home": {
+            "espnAbbr": "SAC",
+            "key": "sac",
+            "slug": "sac",
+            "name": "Sacramento Kings",
+            "shortName": "Kings",
+            "score": null,
+            "winner": false
+          },
+          "away": {
+            "espnAbbr": "LAC",
+            "key": "lac",
+            "slug": "lac",
+            "name": "LA Clippers",
+            "shortName": "Clippers",
+            "score": null,
+            "winner": false
+          },
+          "venue": "Golden 1 Center",
+          "broadcast": "ClipperVision"
         }
       ]
     }

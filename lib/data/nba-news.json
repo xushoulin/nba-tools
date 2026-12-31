@@ -4,16 +4,154 @@
     "url": "https://www.espn.com/nba/",
     "feed": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=50"
   },
-  "generatedAt": "2026-12-30T22:42:39.927Z",
+  "generatedAt": "2026-12-31T18:20:56.965Z",
   "count": 180,
   "items": [
     {
+      "id": "50849986",
+      "slug": "the-biggest-on-court-nba-trends-to-watch-in-2027-including-kevin-durants-50849986",
+      "title": "The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
+      "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
+      "published": "2026-12-31T12:03:57.000Z",
+      "updated": "2026-12-31T12:03:57.000Z",
+      "kind": "Story",
+      "url": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
+      "author": "Zach Kram",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1230/nba_trade_16x9.jpg",
+        "alt": "NBA Trade deadline",
+        "credit": "Getty Images"
+      },
+      "teams": [
+        "Philadelphia 76ers",
+        "Chicago Bulls",
+        "Houston Rockets",
+        "Boston Celtics"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50927691",
+      "slug": "sixers-jaylen-brown-regrets-not-backing-vj-edgecombe-after-devin-bookers-50927691",
+      "title": "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+      "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
+      "published": "2026-12-31T08:16:43.000Z",
+      "updated": "2026-12-31T08:16:43.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe",
+      "author": "Kris Rhim",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1231/r1765976_600x400_3-2.jpg",
+        "alt": "VJ Edgecombe [600x400]",
+        "credit": "AP Photo/Darryl Webb"
+      },
+      "teams": [
+        "Philadelphia 76ers",
+        "Phoenix Suns"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50927071",
+      "slug": "warriors-expect-anthony-davis-to-practice-friday-make-debut-saturday-vs-50927071",
+      "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+      "summary": "The Warriors expect Anthony Davis to debut Saturday against the Nets, team sources told ESPN, and Stephen Curry could also return from a knee injury.",
+      "published": "2026-12-31T06:58:51.000Z",
+      "updated": "2026-12-31T06:58:51.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
+      "author": "Anthony Slater",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1229/r1765307_600x400_3-2.jpg",
+        "alt": "Zach Kram [600x400]",
+        "credit": "Photo by Maddie Meyer/Getty Images"
+      },
+      "teams": [
+        "Golden State Warriors"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50927537",
+      "slug": "celtics-cap-perfect-december-with-victory-over-bulls-50927537",
+      "title": "Celtics cap perfect December with victory over Bulls",
+      "summary": "The Celtics capped a perfect December (12-0) by defeating the Bulls 115-100 on Wednesday night.",
+      "published": "2026-12-31T06:43:21.000Z",
+      "updated": "2026-12-31T06:43:21.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50927537/celtics-cap-perfect-december-victory-bulls",
+      "author": "Jamal Collier",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1231/r1765973_600x600_1-1.jpg",
+        "alt": "Tatum  [600x600]",
+        "credit": "Michael Reaves/Getty Images"
+      },
+      "teams": [
+        "Boston Celtics"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50927438",
+      "slug": "knicks-coach-mike-brown-ejected-felt-disrespected-after-ref-turned-his-b-50927438",
+      "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
+      "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call.",
+      "published": "2026-12-31T06:33:37.000Z",
+      "updated": "2026-12-31T06:33:37.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
+      "author": "ESPN News Services",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/1231/r1765974_600x400_3-2.jpg",
+        "alt": "Mike Brown [600x400]",
+        "credit": "AP Photo/Tyler Tate"
+      },
+      "teams": [
+        "New York Knicks"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50927180",
+      "slug": "knicks-rally-past-jazz-for-115-111-victory-brown-ejected-in-third-50927180",
+      "title": "Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
+      "summary": "Karl-Anthony Towns had 20 points, 14 rebounds, and eight assists to help the New York Knicks rally for a 115-111 victory over the Utah Jazz on Wednesday night.",
+      "published": "2026-12-31T05:53:32.000Z",
+      "updated": "2026-12-31T05:53:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910224",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Utah Jazz",
+        "New York Knicks"
+      ],
+      "matchup": "New York Knicks @ Utah Jazz"
+    },
+    {
+      "id": "50927322",
+      "slug": "brandin-podziemski-scores-26-points-as-warriors-hold-off-rockets-106-105-50927322",
+      "title": "Brandin Podziemski scores 26 points as Warriors hold off Rockets 106-105",
+      "summary": "Brandin Podziemski scored 26 points with six 3-pointers before leaving with a left hip issue, Brandon Williams converted a go-ahead three-point play with 5:57 remaining and made a layup the next time down on the way to 18 points, and the Golden...",
+      "published": "2026-12-31T05:51:32.000Z",
+      "updated": "2026-12-31T05:51:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910225",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Golden State Warriors",
+        "Houston Rockets"
+      ],
+      "matchup": "Houston Rockets @ Golden State Warriors"
+    },
+    {
       "id": "50923142",
-      "slug": "rockets-kevin-durant-fred-vanvleet-to-sit-out-wednesday-against-warriors-50923142",
-      "title": "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
-      "published": "2026-12-30T21:59:24.000Z",
-      "updated": "2026-12-30T21:59:24.000Z",
+      "slug": "rockets-kevin-durant-fred-vanvleet-sit-out-loss-to-warriors-50923142",
+      "title": "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors",
+      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) didn't play in Wednesday's loss to the Warriors.",
+      "published": "2026-12-31T05:33:20.000Z",
+      "updated": "2026-12-31T05:33:20.000Z",
       "kind": "HeadlineNews",
       "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors",
       "author": "Michael C. Wright",
@@ -29,11 +167,11 @@
     },
     {
       "id": "50922635",
-      "slug": "76ers-rule-out-lebron-embiid-vs-suns-brown-no-longer-on-injury-report-50922635",
-      "title": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
-      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
-      "published": "2026-12-30T21:12:28.000Z",
-      "updated": "2026-12-30T21:12:28.000Z",
+      "slug": "76ers-rule-out-lebron-james-joel-embiid-ahead-of-loss-to-suns-50922635",
+      "title": "76ers rule out LeBron James, Joel Embiid ahead of loss to Suns",
+      "summary": "The 76ers were without LeBron James and Joel Embiid for Wednesday's 123-117 loss at the Suns as the team continues to manage the two former MVPs' health this season.",
+      "published": "2026-12-31T05:31:52.000Z",
+      "updated": "2026-12-31T05:31:52.000Z",
       "kind": "HeadlineNews",
       "url": "https://www.espn.com/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns",
       "author": "Kris Rhim",
@@ -44,6 +182,94 @@
       },
       "teams": [
         "Philadelphia 76ers"
+      ],
+      "matchup": null
+    },
+    {
+      "id": "50927075",
+      "slug": "booker-bridges-help-suns-hold-off-james-less-76ers-123-117-50927075",
+      "title": "Booker, Bridges help Suns hold off James-less 76ers, 123-117",
+      "summary": "Colin Gillespie and Devin Booker made 3-pointers in the final minute to lift the Phoenix Suns past Philadelphia, 123-117 on Wednesday night with LeBron James sitting out for the 76ers on his 42nd birthday.",
+      "published": "2026-12-31T04:52:45.000Z",
+      "updated": "2026-12-31T04:52:45.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910223",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Phoenix Suns",
+        "Philadelphia 76ers"
+      ],
+      "matchup": "Philadelphia 76ers @ Phoenix Suns"
+    },
+    {
+      "id": "50926487",
+      "slug": "pritchard-george-and-tatum-lead-celtics-to-13th-straight-win-115-100-ove-50926487",
+      "title": "Pritchard, George and Tatum lead Celtics to 13th straight win, 115-100 over Bulls",
+      "summary": "Payton Pritchard scored 27 points off the bench, Paul George added 25, and the Boston Celtics held off the Chicago Bulls 115-100 on Wednesday for their 13th straight regular-season win.",
+      "published": "2026-12-31T03:51:32.000Z",
+      "updated": "2026-12-31T03:51:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910222",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Chicago Bulls",
+        "Boston Celtics"
+      ],
+      "matchup": "Boston Celtics @ Chicago Bulls"
+    },
+    {
+      "id": "50926154",
+      "slug": "rj-barrett-scores-season-high-35-points-as-raptors-beat-short-handed-wiz-50926154",
+      "title": "RJ Barrett scores season-high 35 points as Raptors beat short-handed Wizards 113-100",
+      "summary": "RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 on Wednesday night.",
+      "published": "2026-12-31T03:18:32.000Z",
+      "updated": "2026-12-31T03:18:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910221",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Toronto Raptors",
+        "Washington Wizards"
+      ],
+      "matchup": "Washington Wizards @ Toronto Raptors"
+    },
+    {
+      "id": "50925871",
+      "slug": "pistons-hand-the-pelicans-their-9th-straight-loss-115-97-50925871",
+      "title": "Pistons hand the Pelicans their 9th straight loss, 115-97",
+      "summary": "Isaiah Joe scored 20 points and the Detroit Pistons handed the New Orleans Pelicans their ninth straight loss, 115-97 on Wednesday night.",
+      "published": "2026-12-31T02:47:32.000Z",
+      "updated": "2026-12-31T02:47:32.000Z",
+      "kind": "Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910220",
+      "author": null,
+      "image": null,
+      "teams": [
+        "Detroit Pistons",
+        "New Orleans Pelicans"
+      ],
+      "matchup": "New Orleans Pelicans @ Detroit Pistons"
+    },
+    {
+      "id": "50923822",
+      "slug": "pistons-center-jalen-duren-returns-from-injury-vs-pelicans-50923822",
+      "title": "Pistons center Jalen Duren returns from injury vs. Pelicans",
+      "summary": "Pistons center Jalen Duren returned from a six-game absence to play 16 minutes in Wednesday night's 115-97 win over the New Orleans Pelicans.",
+      "published": "2026-12-31T02:41:53.000Z",
+      "updated": "2026-12-31T02:41:53.000Z",
+      "kind": "HeadlineNews",
+      "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans",
+      "author": "Vincent Goodwill",
+      "image": {
+        "url": "https://a.espncdn.com/photo/2026/0227/r1620886_600x400_3-2.jpg",
+        "alt": "Andscape Jalen Duren [600x400]",
+        "credit": "Mike Mulholland/Getty Images"
+      },
+      "teams": [
+        "Detroit Pistons"
       ],
       "matchup": null
     },
@@ -3307,237 +3533,6 @@
       "teams": [
         "Denver Nuggets",
         "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50832043",
-      "slug": "nba-bucks-guilty-of-circumventing-cap-with-gary-trent-jr-s-deal-50832043",
-      "title": "NBA: Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
-      "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks.",
-      "published": "2026-12-20T14:38:43.000Z",
-      "updated": "2026-12-20T14:38:43.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
-      "author": "Jamal Collier",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1218/r1761651_600x400_3-2.jpg",
-        "alt": "Milwaukee Bucks guard Gary Trent Jr. (5) plays in the first half of an NBA basketball game Jan. 11, 2026, in Denver.",
-        "credit": "AP Photo/David Zalubowski, File"
-      },
-      "teams": [
-        "Milwaukee Bucks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50835272",
-      "slug": "in-final-outing-as-teenager-cooper-flagg-pours-in-48-points-in-mavericks-50835272",
-      "title": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
-      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
-      "published": "2026-12-20T12:45:55.000Z",
-      "updated": "2026-12-20T12:45:55.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-      "author": "Tim MacMahon",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1220/r1762249_600x600_1-1.jpg",
-        "alt": "Cooper Flagg [600x600]",
-        "credit": "Getty Images"
-      },
-      "teams": [
-        "Dallas Mavericks",
-        "Chicago Bulls"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50834991",
-      "slug": "reaves-scores-27-lakers-beat-nuggets-without-doncic-114-106-50834991",
-      "title": "Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
-      "summary": "Austin Reaves scored 27 points, and the short-handed Los Angeles Lakers spoiled the debut of three Denver players with a 114-106 win over the Nuggets on Saturday night.",
-      "published": "2026-12-20T05:03:32.000Z",
-      "updated": "2026-12-20T05:03:32.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910148",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Denver Nuggets",
-        "Los Angeles Lakers"
-      ],
-      "matchup": "Los Angeles Lakers @ Denver Nuggets"
-    },
-    {
-      "id": "50834348",
-      "slug": "flagg-scores-season-high-48-in-final-game-as-a-teen-leading-the-maverick-50834348",
-      "title": "Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107",
-      "summary": "Cooper Flagg scored a season-high 48 points in his final game as a teenager, three short of his NBA high, as the Dallas Mavericks beat the Chicago Bulls 128-107 on Saturday night.",
-      "published": "2026-12-20T04:57:44.000Z",
-      "updated": "2026-12-20T04:57:44.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910147",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Dallas Mavericks",
-        "Chicago Bulls"
-      ],
-      "matchup": "Chicago Bulls @ Dallas Mavericks"
-    },
-    {
-      "id": "50833859",
-      "slug": "alexander-walker-has-24-points-as-hawks-hold-on-for-99-91-win-to-end-mag-50833859",
-      "title": "Alexander-Walker has 24 points as Hawks hold on for 99-91 win to end Magic's hot streak on road",
-      "summary": "Nickeil Alexander-Walker scored 24 points and the Atlanta Hawks held off Orlando's fourth-quarter comeback for a 99-91 win on Saturday night to snap the Magic's streak of six consecutive road wins.",
-      "published": "2026-12-20T02:45:34.000Z",
-      "updated": "2026-12-20T02:45:34.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910146",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Atlanta Hawks",
-        "Orlando Magic"
-      ],
-      "matchup": "Orlando Magic @ Atlanta Hawks"
-    },
-    {
-      "id": "50829165",
-      "slug": "nuggets-newcomers-to-make-team-debut-vs-lakers-doncic-ruled-out-50829165",
-      "title": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
-      "summary": "Denver's newly acquired trio of veterans are set to make their Nuggets debuts Saturday night against the Lakers.",
-      "published": "2026-12-20T02:26:59.000Z",
-      "updated": "2026-12-20T02:26:59.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1219/r1762038_600x400_3-2.jpg",
-        "alt": "Hachimura [600x400]",
-        "credit": "Jerome Miron-Imagn Images"
-      },
-      "teams": [
-        "Denver Nuggets",
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50833461",
-      "slug": "toumani-camaras-eight-points-in-ot-help-trail-blazers-end-hornets-4-game-50833461",
-      "title": "Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108",
-      "summary": "Ja Morant scored a season-high 31 points, Toumani Camara scored eight of his 23 points in overtime and the Portland Trail Blazers overcame a 12-point second-half deficit and beat the Charlotte Hornets 119-108 on Saturday night.",
-      "published": "2026-12-20T02:01:41.000Z",
-      "updated": "2026-12-20T02:01:41.000Z",
-      "kind": "Recap",
-      "url": "https://www.espn.com/nba/recap?gameId=401910145",
-      "author": null,
-      "image": null,
-      "teams": [
-        "Charlotte Hornets",
-        "Portland Trail Blazers"
-      ],
-      "matchup": "Portland Trail Blazers @ Charlotte Hornets"
-    },
-    {
-      "id": "50830798",
-      "slug": "sources-knicks-coaches-staffers-have-now-all-received-rings-50830798",
-      "title": "Sources: Knicks coaches, staffers have now all received rings",
-      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
-      "published": "2026-12-19T23:20:21.000Z",
-      "updated": "2026-12-19T23:20:21.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1219/r1762119_600x400_3-2.jpg",
-        "alt": "Knicks rings [600x400]",
-        "credit": "Photo by Jesse D. Garrabrant/NBAE via Getty Images"
-      },
-      "teams": [
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50829048",
-      "slug": "thunder-lose-ajay-mitchell-for-season-with-torn-acl-mcl-50829048",
-      "title": "Thunder lose Ajay Mitchell for season with torn ACL, MCL",
-      "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
-      "published": "2026-12-19T20:33:18.000Z",
-      "updated": "2026-12-19T20:33:18.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
-      "author": "Tim MacMahon",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1219/r1761820_600x400_3-2.jpg",
-        "alt": "Ajay Mitchell [600x400]",
-        "credit": "Photo by Jared C. Tilton/Getty Images"
-      },
-      "teams": [
-        "Oklahoma City Thunder"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50824076",
-      "slug": "lakers-matisse-thybulle-misses-second-half-vs-wolves-with-right-knee-con-50824076",
-      "title": "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion",
-      "summary": "Lakers forward Matisse Thybulle suffered a right knee contusion and missed the second half of Friday's win over the Timberwolves.",
-      "published": "2026-12-19T14:40:45.000Z",
-      "updated": "2026-12-19T14:40:45.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50824076/lakers-matisse-thybulle-injures-knee-win-timberwolves",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1019/r1733118_600x400_3-2.jpg",
-        "alt": "Matisse [600x400]",
-        "credit": "Adam Pantozzi/NBAE via Getty Images"
-      },
-      "teams": [
-        "Los Angeles Lakers"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50825105",
-      "slug": "mike-brown-calls-out-starting-five-after-inconsistent-knicks-lose-to-wiz-50825105",
-      "title": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-      "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards.",
-      "published": "2026-12-19T14:17:05.000Z",
-      "updated": "2026-12-19T14:17:05.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
-      "author": "Vincent Goodwill",
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1219/r1761876_600x600_1-1.jpg",
-        "alt": "Mike Brown [600x600]",
-        "credit": "Imagn Images"
-      },
-      "teams": [
-        "Washington Wizards",
-        "New York Knicks"
-      ],
-      "matchup": null
-    },
-    {
-      "id": "50822800",
-      "slug": "injury-ravaged-thunders-ajay-mitchell-carried-off-with-apparent-leg-inju-50822800",
-      "title": "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury",
-      "summary": "Already thin entering Friday's game against the Hornets, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter.",
-      "published": "2026-12-19T13:38:47.000Z",
-      "updated": "2026-12-19T13:38:47.000Z",
-      "kind": "HeadlineNews",
-      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
-      "author": null,
-      "image": {
-        "url": "https://a.espncdn.com/photo/2026/1219/r1761820_600x400_3-2.jpg",
-        "alt": "Ajay Mitchell [600x400]",
-        "credit": "Photo by Jared C. Tilton/Getty Images"
-      },
-      "teams": [
-        "Oklahoma City Thunder"
       ],
       "matchup": null
     }
